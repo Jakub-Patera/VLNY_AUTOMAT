@@ -4,7 +4,7 @@ import json
 from datetime import datetime
 from typing import List, Dict, Any
 
-DB_PATH = os.path.join("data", "automation.db")
+DB_PATH = os.getenv("DB_PATH", "/app/data/automation.db")
 EXPORT_DIR = "exports"
 
 # Ensure data directory exists
