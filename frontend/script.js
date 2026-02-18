@@ -52,6 +52,95 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentTranscript = null;
     let currentFullText = "";
 
+    // --- AUTHENTICATION LOGIC ---
+    const loginOverlay = document.getElementById('login-overlay');
+    const loginForm = document.getElementById('login-form');
+    const loginError = document.getElementById('login-error');
+    const logoutBtn = document.getElementById('logout-btn');
+
+    function checkAuth() {
+        const token = localStorage.getItem('token');
+        if (!token) {
+            showLogin();
+        } else {
+            if (loginOverlay) loginOverlay.classList.add('hidden');
+            if (logoutBtn) logoutBtn.classList.remove('hidden');
+            // Initial load after auth
+            loadDashboard();
+            refreshAutomationList();
+        }
+    }
+
+    function showLogin() {
+        if (loginOverlay) loginOverlay.classList.remove('hidden');
+        if (logoutBtn) logoutBtn.classList.add('hidden');
+    }
+
+    async function handleLogin(e) {
+        e.preventDefault();
+        const usernameInput = document.getElementById('username');
+        const passwordInput = document.getElementById('password');
+
+        try {
+            const formData = new FormData();
+            formData.append('username', usernameInput.value);
+            formData.append('password', passwordInput.value);
+
+            const response = await fetch('/token', {
+                method: 'POST',
+                body: formData
+            });
+
+            if (!response.ok) throw new Error('Invalid credentials');
+
+            const data = await response.json();
+            localStorage.setItem('token', data.access_token);
+
+            // Clear form
+            passwordInput.value = '';
+            loginError.classList.add('hidden');
+
+            checkAuth();
+        } catch (error) {
+            console.error(error);
+            loginError.classList.remove('hidden');
+        }
+    }
+
+    function logout() {
+        localStorage.removeItem('token');
+        checkAuth();
+    }
+
+    async function authenticatedFetch(url, options = {}) {
+        const token = localStorage.getItem('token');
+        if (!token) {
+            showLogin();
+            throw new Error('No token');
+        }
+
+        const headers = options.headers || {};
+        // Ensure headers uses Authorization
+        const authHeaders = {
+            ...headers,
+            'Authorization': `Bearer ${token}`
+        };
+        options.headers = authHeaders;
+
+        const response = await fetch(url, options);
+
+        if (response.status === 401) {
+            logout();
+            throw new Error('Unauthorized');
+        }
+
+        return response;
+    }
+
+    if (loginForm) loginForm.addEventListener('submit', handleLogin);
+    if (logoutBtn) logoutBtn.addEventListener('click', logout);
+    // --- END AUTH LOGIC ---
+
     // Handle selection
     if (selectBtn) {
         selectBtn.addEventListener('click', () => {
@@ -105,7 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
         showNameInput.value = file.name.replace(/\.[^/.]+$/, ""); // Pre-fill with filename without extension
 
         try {
-            const response = await fetch('/transcribe', {
+            const response = await authenticatedFetch('/transcribe', {
                 method: 'POST',
                 body: formData
             });
@@ -182,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
         analyzeBtn.innerText = "Analyzuji...";
 
         try {
-            const response = await fetch('/analyze', {
+            const response = await authenticatedFetch('/analyze', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ transcript: currentTranscript })
@@ -298,7 +387,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Dashboard Logic
     async function loadDashboard() {
         try {
-            const response = await fetch('/stats/global');
+            const response = await authenticatedFetch('/stats/global');
             const data = await response.json();
 
             if (data.top_keywords.length === 0) {
@@ -335,7 +424,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         searchResults.innerHTML = '<p>Vyhledávám...</p>';
         try {
-            const response = await fetch('/search', {
+            const response = await authenticatedFetch('/search', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ query })
@@ -363,7 +452,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     async function refreshAutomationList() {
         try {
-            const response = await fetch('/automation/list');
+            const response = await authenticatedFetch('/automation/list');
             if (!response.ok) throw new Error("Nelze načíst historii");
             const data = await response.json();
 
@@ -419,7 +508,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         try {
             console.log('Fetching detail...');
-            const response = await fetch(`/automation/detail?filename=${encodeURIComponent(filename)}`);
+            const response = await authenticatedFetch(`/automation/detail?filename=${encodeURIComponent(filename)}`);
             if (!response.ok) throw new Error("Nelze načíst detail");
 
             const data = await response.json();
@@ -612,16 +701,18 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Initial load
-    loadDashboard();
-    refreshAutomationList();
+    checkAuth();
 
     // Poll every 30 seconds
     setInterval(() => {
-        // Refresh only if tab is active to save resources
+        // Refresh only if tab is active to save resources AND we are logged in
         const dashboardTab = document.getElementById('dashboard-tab');
         const repoTab = document.getElementById('repository-tab');
+        const token = localStorage.getItem('token');
 
-        if (dashboardTab && dashboardTab.classList.contains('active')) loadDashboard();
-        if (repoTab && repoTab.classList.contains('active')) refreshAutomationList();
+        if (token) {
+            if (dashboardTab && dashboardTab.classList.contains('active')) loadDashboard();
+            if (repoTab && repoTab.classList.contains('active')) refreshAutomationList();
+        }
     }, 30000);
 });

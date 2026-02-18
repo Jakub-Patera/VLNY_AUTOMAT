@@ -3,7 +3,8 @@ import shutil
 import uuid
 import asyncio
 import requests
-from fastapi import FastAPI, UploadFile, File, HTTPException, BackgroundTasks
+from datetime import datetime, timedelta
+from fastapi import FastAPI, UploadFile, File, HTTPException, BackgroundTasks, Depends, status
 from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from .transcriber import Transcriber, simplify_transcript
@@ -30,6 +31,7 @@ app = FastAPI()
 async def startup_event():
     print("Checking for necessary migrations...")
     migrate_json_to_db()
+    ensure_default_user()
 
 # Enable CORS
 app.add_middleware(
@@ -54,6 +56,18 @@ os.makedirs(EXPORT_DIR, exist_ok=True)
 from pydantic import BaseModel
 from typing import List, Optional
 
+from fastapi.security import OAuth2PasswordRequestForm
+from .auth import (
+    Token, 
+    User, 
+    get_current_user, 
+    create_access_token, 
+    verify_password, 
+    get_user_by_username, 
+    ACCESS_TOKEN_EXPIRE_MINUTES,
+    ensure_default_user
+)
+
 class TranscriptItem(BaseModel):
     text: str
     start: float
@@ -61,8 +75,30 @@ class TranscriptItem(BaseModel):
 class AnalysisRequest(BaseModel):
     transcript: List[TranscriptItem]
 
+@app.post("/token", response_model=Token)
+async def login_for_access_token(form_data: OAuth2PasswordRequestForm = Depends()):
+    user = get_user_by_username(form_data.username)
+    if not user or not verify_password(form_data.password, user["hashed_password"]):
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Incorrect username or password",
+            headers={"WWW-Authenticate": "Bearer"},
+        )
+    access_token_expires = timedelta(minutes=ACCESS_TOKEN_EXPIRE_MINUTES)
+    access_token = create_access_token(
+        data={"sub": user["username"]}, expires_delta=access_token_expires
+    )
+    return {"access_token": access_token, "token_type": "bearer"}
+
+@app.get("/users/me", response_model=User)
+async def read_users_me(current_user: User = Depends(get_current_user)):
+    return current_user
+
 @app.post("/transcribe")
-async def transcribe_audio(file: UploadFile = File(...)):
+async def transcribe_audio(
+    file: UploadFile = File(...), 
+    current_user: User = Depends(get_current_user)
+):
     # Create a unique filename
     file_id = str(uuid.uuid4())
     extension = file.filename.split(".")[-1]
@@ -100,7 +136,10 @@ async def process_audio_file(file_path: str, original_filename: str):
     }
 
 @app.post("/analyze")
-async def analyze_text(request: AnalysisRequest):
+async def analyze_text(
+    request: AnalysisRequest,
+    current_user: User = Depends(get_current_user)
+):
     try:
         print("Analyzing transcript via Gemini...")
         # Convert Pydantic items back to dicts for analyzer
@@ -244,7 +283,7 @@ async def start_automation():
     asyncio.create_task(automation_loop())
 
 @app.get("/automation/list")
-def list_automated_files():
+def list_automated_files(current_user: User = Depends(get_current_user)):
     # Fetch from SQLite DB instead of file system for consistency
     import sqlite3
     conn = sqlite3.connect("automation.db")
@@ -269,7 +308,7 @@ def list_automated_files():
     return {"files": files}
 
 @app.get("/stats/global")
-def get_stats():
+def get_stats(current_user: User = Depends(get_current_user)):
     # Use DB for stats
     return get_global_stats()
 
@@ -277,13 +316,13 @@ class SearchRequest(BaseModel):
     query: str
 
 @app.post("/search")
-def search(request: SearchRequest):
+def search(request: SearchRequest, current_user: User = Depends(get_current_user)):
     # Use DB FTS5 search
     results = search_episodes(request.query)
     return {"results": results}
 
 @app.get("/automation/detail")
-def get_automation_detail(filename: str):
+def get_automation_detail(filename: str, current_user: User = Depends(get_current_user)):
     # Fetch from DB
     data = get_episode_detail(filename)
     if data:

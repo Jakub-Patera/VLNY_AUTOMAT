@@ -1,10 +1,12 @@
 services:
   app:
-    build: .
+    build:
+      context: .
+      network: host
     container_name: vlny-automat
     restart: unless-stopped
     ports:
-      - "8000:8000"
+      - "8200:8000"
     volumes:
       - ./automation.db:/app/automation.db
       - ./uploads:/app/uploads

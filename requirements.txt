@@ -12,3 +12,5 @@ aiohttp
 numpy
 opencv-python-headless
 ffmpeg-python
+python-jose[cryptography]
+passlib[bcrypt]

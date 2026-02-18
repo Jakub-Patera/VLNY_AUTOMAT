@@ -12,10 +12,31 @@
 </head>
 
 <body>
+    <!-- Login Overlay -->
+    <div id="login-overlay" class="login-overlay">
+        <div class="login-box glass-panel">
+            <h2>Přihlášení</h2>
+            <p>Pro přístup do systému se prosím přihlaste.</p>
+            <form id="login-form">
+                <div class="input-group">
+                    <input type="text" id="username" placeholder="Uživatelské jméno" required />
+                </div>
+                <div class="input-group mt-2">
+                    <input type="password" id="password" placeholder="Heslo" required />
+                </div>
+                <button type="submit" class="btn-primary full-width mt-2">Přihlásit se</button>
+                <div id="login-error" class="error-msg hidden">Chybné údaje</div>
+            </form>
+        </div>
+    </div>
+
     <div class="glass-bg"></div>
     <div class="container">
         <header>
-            <p>Vítá Vás</p>
+            <div class="header-top">
+                <p>Vítá Vás</p>
+                <button id="logout-btn" class="btn-small btn-secondary hidden">Odhlásit</button>
+            </div>
             <h1 class="logo">ROBO<span>ROBERT</span></h1>
             <p class="subtitle">Chytrý přepis a analýza audia pomocí AI</p>
         </header>

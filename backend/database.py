@@ -49,6 +49,16 @@ def init_db():
         )
     ''')
         
+    # NEW: Users table for auth
+    cursor.execute('''
+        CREATE TABLE IF NOT EXISTS users (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            username TEXT UNIQUE NOT NULL,
+            hashed_password TEXT NOT NULL,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        )
+    ''')
+
     conn.commit()
     conn.close()
 
@@ -241,6 +251,31 @@ def migrate_json_to_db():
                 print(f"Failed to migrate {filename}: {e}")
                 
     print(f"Migration completed. Processed {count} files.")
+
+
+
+def create_user(username, hashed_password):
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    try:
+        cursor.execute('INSERT INTO users (username, hashed_password) VALUES (?, ?)', (username, hashed_password))
+        conn.commit()
+        return True
+    except sqlite3.IntegrityError:
+        return False
+    finally:
+        conn.close()
+
+def get_user_by_username(username):
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('SELECT username, hashed_password FROM users WHERE username = ?', (username,))
+    row = cursor.fetchone()
+    conn.close()
+    
+    if row:
+        return {"username": row[0], "hashed_password": row[1]}
+    return None
 
 # Initialize on import
 init_db()
