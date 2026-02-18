@@ -73,8 +73,19 @@ def is_processed(file_url, filename=None):
     args = [file_url]
     
     if filename:
+        # 1. Exact match (incoming filename, e.g. "video.mp4")
         query += ' OR file_name = ?'
         args.append(filename)
+        
+        base_name = os.path.splitext(filename)[0]
+        
+        # 2. Match stem in DB (e.g. record is "video")
+        query += ' OR file_name = ?'
+        args.append(base_name)
+        
+        # 3. Match with any extension in DB (e.g. record is "video.mp3")
+        query += ' OR file_name LIKE ?'
+        args.append(f"{base_name}.%")
         
     cursor.execute(query, tuple(args))
     result = cursor.fetchone()
@@ -260,7 +271,8 @@ def migrate_json_to_db():
                     
                 # Ensure filename inside JSON matches (or use filename from disk)
                 if "filename" not in data:
-                    data["filename"] = filename.replace("_analysis.json", ".mp3") # Fallback
+                    # Strip extension completely for migration to be format-agnostic
+                    data["filename"] = filename.replace("_analysis.json", "") 
                 
                 insert_episode(data)
                 
