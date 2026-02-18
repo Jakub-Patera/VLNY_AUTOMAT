@@ -1,6 +1,6 @@
 version: "3.9"
 
-sservices:
+services:
   app:
     build: .
     container_name: vlny-automat
