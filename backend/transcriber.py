@@ -21,11 +21,9 @@ class Transcriber:
                 with open(file_path, "rb") as file:
                     buffer_data = file.read()
 
-                # Deepgram v5.x uses client.listen.v1.media.transcribe_file
-                # Standard options are passed as keyword arguments
-                # Using nova-2 with explicit Czech language for better results
+                # Deepgram v3/v5 compatibility: raw client expects bytes for request body
                 return self.client.listen.v1.media.transcribe_file(
-                    request={"buffer": buffer_data},
+                    request=buffer_data,
                     model="nova-2",
                     language="cs",
                     smart_format=True,
