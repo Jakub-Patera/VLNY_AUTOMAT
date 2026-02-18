@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VLNY AUTOMAT | AI Audio Transcriber</title>
+    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="glass-bg"></div>
+    <div class="container">
+        <header>
+            <p>Vítá Vás</p>
+            <h1 class="logo">ROBO<span>ROBERT</span></h1>
+            <p class="subtitle">Chytrý přepis a analýza audia pomocí AI</p>
+        </header>
+
+        <main>
+            <section id="upload-section" class="card">
+                <div class="upload-zone" id="drop-zone">
+                    <nav class="tabs">
+                        <button class="tab-btn active" data-tab="dashboard">Dashboard</button>
+                        <button class="tab-btn" data-tab="repository">Archiv</button>
+                        <button class="tab-btn" data-tab="upload">Nahrávání</button>
+                    </nav>
+
+                    <main class="container">
+                        <!-- TAB 1: DASHBOARD -->
+                        <section id="dashboard-tab" class="tab-content active">
+                            <div class="card">
+                                <h3>Top 20 Klíčových slov</h3>
+                                <div id="keywords-cloud" class="keywords-list">
+                                    <p class="placeholder-text">Načítám data...</p>
+                                </div>
+                            </div>
+
+                            <div class="card mt-2">
+                                <h3>Vyhledávání</h3>
+                                <div class="input-group">
+                                    <input type="text" id="search-input" placeholder="Hledat v přepisech..." />
+                                    <button id="search-btn" class="btn-primary">Hledat</button>
+                                </div>
+                                <div id="search-results" class="mt-2"></div>
+                            </div>
+                        </section>
+
+                        <!-- TAB 2: ARCHIV -->
+                        <section id="repository-tab" class="tab-content">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3>Archiv epizod</h3>
+                                    <button class="btn-small btn-secondary"
+                                        id="refresh-automation-btn">Aktualizovat</button>
+                                </div>
+                                <div id="automation-list" class="scrollable full-height">
+                                    <p class="placeholder-text">Načítám historii...</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- TAB 3: UPLOAD (Původní logika) -->
+                        <section id="upload-tab" class="tab-content">
+                            <div id="upload-section" class="card">
+                                <h2>Nahrát soubor</h2>
+                                <div class="upload-area" id="drop-zone">
+                                    <p>Přetáhněte sem audio/video soubor nebo klikněte pro výběr</p>
+                                    <input type="file" id="file-input" accept="audio/*,video/*" hidden>
+                                    <button class="btn-primary"
+                                        onclick="document.getElementById('file-input').click()">Vybrat soubor</button>
+                                </div>
+                                <div id="progress-container" class="hidden">
+                                    <p>Zpracovávám...</p>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" id="progress-fill"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="status-section" class="card hidden">
+                                <h3>Status</h3>
+                                <div id="status-steps">
+                                    <p id="step-upload" class="step pending">Nahrávání souboru...</p>
+                                    <p id="step-transcribe" class="step pending">Přepis (Deepgram)...</p>
+                                    <p id="step-analyze" class="step pending">Analýza (Gemini)...</p>
+                                </div>
+                            </div>
+
+                            <div id="result-section" class="card hidden">
+                                <div class="card-header">
+                                    <h3>Výsledek</h3>
+                                    <div class="actions">
+                                        <button class="btn-small" id="download-btn">Stáhnout TXT</button>
+                                        <button class="btn-small" id="download-csv-btn">Stáhnout .CSV</button>
+                                    </div>
+                                </div>
+
+                                <div class="input-group mt-2">
+                                    <label for="show-name">Název pořadu:</label>
+                                    <input type="text" id="show-name" placeholder="Např. VLNY Podcast" />
+                                </div>
+
+                                <div class="results-grid">
+                                    <div class="result-box">
+                                        <h4>Kapitoly</h4>
+                                        <div id="chapters-list"></div>
+                                    </div>
+                                    <div class="result-box">
+                                        <h4>Klíčová slova</h4>
+                                        <div id="keywords-list"></div>
+                                    </div>
+                                </div>
+
+                                <div class="transcript-box">
+                                    <h4>Přepis</h4>
+                                    <div id="transcript-text" class="scrollable"></div>
+                                </div>
+
+                                <div class="actions mt-2">
+                                    <button class="btn-secondary" id="new-btn">Nové nahrávání</button>
+                                    <button class="btn-primary" id="analyze-btn">Spustit AI Analýzu</button>
+                                </div>
+                            </div>
+                        </section>
+                    </main>
+
+                    <footer>
+                        <p>&copy; 2026 VLNY AUTOMAT</p>
+                    </footer>
+                </div>
+            </section>
+        </main>
+
+
+        <!-- Detail Modal (Moved to root) -->
+        <div id="detail-modal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="modal-title">Detail epizody</h2>
+                    <span class="close-modal">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-meta">
+                        <p><strong>Podcast:</strong> <span id="modal-podcast"></span></p>
+                        <p><strong>Epizoda:</strong> <span id="modal-episode"></span></p>
+                        <p><strong>Soubor:</strong> <span id="modal-filename"></span></p>
+                    </div>
+
+                    <div class="results-grid">
+                        <div class="result-box full-width">
+                            <h4>Shrnutí rozhovoru</h4>
+                            <div id="modal-summary" class="text-content"></div>
+                        </div>
+                    </div>
+
+                    <div class="results-grid">
+                        <div class="result-box full-width">
+                            <h4>Hlavní myšlenky</h4>
+                            <div id="modal-highlights" class="highlights-grid"></div>
+                        </div>
+                    </div>
+
+                    <div class="results-grid">
+                        <div class="result-box">
+                            <h4>Kapitoly</h4>
+                            <div id="modal-chapters"></div>
+                        </div>
+                        <div class="result-box">
+                            <h4>Klíčová slova</h4>
+                            <div id="modal-keywords"></div>
+                        </div>
+                    </div>
+
+                    <div class="transcript-box">
+                        <h4>Přepis</h4>
+                        <div id="modal-transcript" class="scrollable"></div>
+                    </div>
+
+                    <div class="actions mt-2">
+                        <button class="btn-primary" id="modal-download-txt">Stáhnout TXT</button>
+                        <button class="btn-secondary" id="modal-download-csv">Stáhnout CSV</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js?v=5"></script>
+</body>
+
+</html>

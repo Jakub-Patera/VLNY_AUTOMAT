@@ -1,0 +1,246 @@
+import sqlite3
+import os
+import json
+from datetime import datetime
+from typing import List, Dict, Any
+
+DB_PATH = "automation.db"
+EXPORT_DIR = "exports"
+
+def init_db():
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    
+    # Existing table for tracking processed files
+    cursor.execute('''
+        CREATE TABLE IF NOT EXISTS processed_files (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            file_url TEXT UNIQUE,
+            file_name TEXT,
+            podcast_name TEXT,
+            episode_title TEXT,
+            status TEXT,
+            created_at TIMESTAMP
+        )
+    ''')
+    
+    # NEW: Table for storing full analysis data
+    cursor.execute('''
+        CREATE TABLE IF NOT EXISTS episodes (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            filename TEXT UNIQUE,
+            podcast TEXT,
+            episode TEXT,
+            created_at TIMESTAMP,
+            json_data TEXT
+        )
+    ''')
+    
+    # NEW: Virtual table for FTS5 search
+    # Recreate table to ensure correct schema (standard FTS5, no external content)
+    cursor.execute("DROP TABLE IF EXISTS episodes_fts")
+    cursor.execute('''
+        CREATE VIRTUAL TABLE episodes_fts USING fts5(
+            title,
+            summary,
+            highlights,
+            transcript,
+            keywords
+        )
+    ''')
+        
+    conn.commit()
+    conn.close()
+
+def is_processed(file_url):
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('SELECT id FROM processed_files WHERE file_url = ?', (file_url,))
+    result = cursor.fetchone()
+    conn.close()
+    return result is not None
+
+def mark_as_processed(file_url, file_name, podcast_name, episode_title, status="completed"):
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    try:
+        cursor.execute('''
+            INSERT INTO processed_files (file_url, file_name, podcast_name, episode_title, status, created_at)
+            VALUES (?, ?, ?, ?, ?, ?)
+        ''', (file_url, file_name, podcast_name, episode_title, status, datetime.now()))
+        conn.commit()
+    except sqlite3.IntegrityError:
+        pass
+    finally:
+        conn.close()
+
+# --- New Functions for Search & content ---
+
+def insert_episode(data: Dict[str, Any]):
+    """Insert or update episode analysis in DB and update FTS index."""
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    
+    filename = data.get("filename")
+    podcast = data.get("podcast", "")
+    episode_title = data.get("episode", "")
+    json_str = json.dumps(data, ensure_ascii=False)
+    
+    # Prepare text for FTS
+    analysis = data.get("analysis", {})
+    summary = analysis.get("summary", "")
+    
+    highlights_text = ""
+    for h in analysis.get("highlights", []):
+        highlights_text += f"{h.get('title', '')} {h.get('perex', '')} "
+        
+    transcript_text = ""
+    # Support both simplifed list of dicts and raw text if needed
+    if isinstance(data.get("transcript"), list):
+        transcript_text = " ".join([t.get("text", "") for t in data["transcript"]])
+    
+    keywords_text = " ".join(analysis.get("keywords", []))
+    
+    try:
+        # Upsert into episodes table
+        cursor.execute('''
+            INSERT INTO episodes (filename, podcast, episode, created_at, json_data)
+            VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT(filename) DO UPDATE SET
+                podcast=excluded.podcast,
+                episode=excluded.episode,
+                json_data=excluded.json_data,
+                created_at=excluded.created_at
+        ''', (filename, podcast, episode_title, datetime.now(), json_str))
+        
+        episode_id = cursor.lastrowid
+        if not episode_id:
+             # If update happened, fetch ID
+             cursor.execute('SELECT id FROM episodes WHERE filename = ?', (filename,))
+             episode_id = cursor.fetchone()[0]
+             
+        # Update FTS index
+        # FTS5 external content tables need manual sync triggers or manual updates.
+        # Here we just delete and re-insert for simplicity as update frequency is low.
+        cursor.execute('DELETE FROM episodes_fts WHERE rowid = ?', (episode_id,))
+        cursor.execute('''
+            INSERT INTO episodes_fts (rowid, title, summary, highlights, transcript, keywords)
+            VALUES (?, ?, ?, ?, ?, ?)
+        ''', (episode_id, episode_title, summary, highlights_text, transcript_text, keywords_text))
+        
+        conn.commit()
+        print(f"saved to DB: {filename}")
+        
+    except Exception as e:
+        print(f"Error inserting episode to DB: {e}")
+    finally:
+        conn.close()
+
+def search_episodes(query: str) -> List[Dict[str, Any]]:
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    
+    # FTS5 Match query
+    # We select from FTS but join with main table to get metadata
+    # highlight() function adds <b> tags around matches
+    try:
+        cursor.execute('''
+            SELECT 
+                e.filename, 
+                e.podcast, 
+                e.episode, 
+                snippet(episodes_fts, 3, '<b>', '</b>', '...', 64) as preview
+            FROM episodes_fts f
+            JOIN episodes e ON f.rowid = e.id
+            WHERE episodes_fts MATCH ? 
+            ORDER BY rank
+            LIMIT 50
+        ''', (query,))
+        
+        results = []
+        for row in cursor.fetchall():
+            results.append({
+                "filename": row[0],
+                "podcast": row[1],
+                "episode": row[2],
+                "preview": row[3]
+            })
+            
+        return results
+    except Exception as e:
+        print(f"Search error: {e}")
+        return []
+    finally:
+        conn.close()
+
+def get_global_stats():
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    
+    # Verify count
+    cursor.execute('SELECT COUNT(*) FROM episodes')
+    total = cursor.fetchone()[0]
+    
+    # To get keywords we still need to parse JSONs or store keywords in a separate table.
+    # For now, let's iterate over JSONs in DB (faster than files)
+    cursor.execute('SELECT json_data FROM episodes')
+    
+    from collections import Counter
+    keyword_counter = Counter()
+    
+    for row in cursor.fetchall():
+        try:
+            data = json.loads(row[0])
+            keywords = data.get("analysis", {}).get("keywords", [])
+            for k in keywords:
+                keyword_counter[k] += 1
+        except:
+            pass
+            
+    conn.close()
+    
+    top_keywords = [{"text": k, "count": v} for k, v in keyword_counter.most_common(20)]
+    return {
+        "total_episodes": total,
+        "top_keywords": top_keywords
+    }
+
+def get_episode_detail(filename: str):
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('SELECT json_data FROM episodes WHERE filename = ?', (filename,))
+    row = cursor.fetchone()
+    conn.close()
+    
+    if row:
+        return json.loads(row[0])
+    return None
+
+def migrate_json_to_db():
+    """Reads all JSON files from global EXPORT_DIR and inserts them into DB."""
+    if not os.path.exists(EXPORT_DIR):
+        print("Export dir not found, skipping migration.")
+        return
+        
+    print("Starting migration of JSON files to DB...")
+    count = 0
+    for filename in os.listdir(EXPORT_DIR):
+        if filename.endswith("_analysis.json"):
+            try:
+                path = os.path.join(EXPORT_DIR, filename)
+                with open(path, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                    
+                # Ensure filename inside JSON matches (or use filename from disk)
+                if "filename" not in data:
+                    data["filename"] = filename.replace("_analysis.json", ".mp3") # Fallback
+                
+                insert_episode(data)
+                count += 1
+            except Exception as e:
+                print(f"Failed to migrate {filename}: {e}")
+                
+    print(f"Migration completed. Processed {count} files.")
+
+# Initialize on import
+init_db()

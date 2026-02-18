@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    container_name: vlny-automat
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./automation.db:/app/automation.db
+      - ./uploads:/app/uploads
+      - ./exports:/app/exports
+      - ./.env:/app/.env
+    environment:
+      - PYTHONUNBUFFERED=1

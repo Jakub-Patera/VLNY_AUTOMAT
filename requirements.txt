@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+deepgram-sdk>=3.0.0
+python-dotenv
+python-multipart
+aiofiles
+google-generativeai
+moviepy
+requests
+sqlalchemy
+aiohttp
+numpy
+opencv-python-headless
+ffmpeg-python

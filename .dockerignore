@@ -1,0 +1,25 @@
+# Git
+.git
+.gitignore
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.so
+
+# Environment
+.env
+.DS_Store
+
+# Data & Exports (Should be mounted, not copied initially into image if dynamic)
+# But copying initial structure is fine, just exclude large files
+uploads/*
+exports/*
+automation.db
+automation.bak.db
+
+# Docker
+docker-compose.yml
+Dockerfile
+.dockerignore
