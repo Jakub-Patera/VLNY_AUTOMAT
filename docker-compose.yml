@@ -1,9 +1,8 @@
-version: "3.9"
-
 services:
   app:
     build:
       context: .
+      network: host
     container_name: vlny-automat
     restart: unless-stopped
     ports:
