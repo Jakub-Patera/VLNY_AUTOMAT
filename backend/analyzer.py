@@ -51,11 +51,17 @@ class Analyzer:
 
         # Try these models in order.
         # gemini-1.5-flash is the current standard for high-volume tasks.
+        # Try these models in order.
+        # Prioritize 1.5 Flash as it is stable and fast.
         models_to_try = [
-            'gemini-3-flash-preview', # User requested
-            'gemini-2.0-flash-exp',   # Latest 2.0
-            'gemini-1.5-flash',       # Stable 1.5
+            'gemini-1.5-flash',
+            'gemini-1.5-flash-001',
+            'gemini-1.5-flash-002',
             'gemini-1.5-pro',
+            'gemini-1.5-pro-001',
+            'gemini-1.5-pro-002',
+            'gemini-2.0-flash-exp',
+            'gemini-2.0-flash', 
         ]
         
         import time

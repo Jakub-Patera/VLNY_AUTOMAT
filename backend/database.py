@@ -65,10 +65,18 @@ def init_db():
     conn.commit()
     conn.close()
 
-def is_processed(file_url):
+def is_processed(file_url, filename=None):
     conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
-    cursor.execute('SELECT id FROM processed_files WHERE file_url = ?', (file_url,))
+    
+    query = 'SELECT id FROM processed_files WHERE file_url = ?'
+    args = [file_url]
+    
+    if filename:
+        query += ' OR file_name = ?'
+        args.append(filename)
+        
+    cursor.execute(query, tuple(args))
     result = cursor.fetchone()
     conn.close()
     return result is not None
@@ -239,8 +247,14 @@ def migrate_json_to_db():
     count = 0
     for filename in os.listdir(EXPORT_DIR):
         if filename.endswith("_analysis.json"):
+            path = os.path.join(EXPORT_DIR, filename)
+            
+            # Skip empty files
+            if os.path.getsize(path) == 0:
+                print(f"Skipping empty file during migration: {filename}")
+                continue
+                
             try:
-                path = os.path.join(EXPORT_DIR, filename)
                 with open(path, "r", encoding="utf-8") as f:
                     data = json.load(f)
                     
@@ -249,7 +263,20 @@ def migrate_json_to_db():
                     data["filename"] = filename.replace("_analysis.json", ".mp3") # Fallback
                 
                 insert_episode(data)
+                
+                # ALSO mark as processed in `processed_files` to prevent re-download/re-process
+                # We don't have the original URL, so we use a placeholder or check if filename exists
+                mark_as_processed(
+                    file_url=f"migrated://{filename}", # Placeholder URL
+                    file_name=data.get("filename", filename),
+                    podcast_name=data.get("podcast", "Unknown"),
+                    episode_title=data.get("episode", "Unknown"),
+                    status="migrated"
+                )
+                
                 count += 1
+            except json.JSONDecodeError:
+                print(f"Skipping corrupted JSON file: {filename}")
             except Exception as e:
                 print(f"Failed to migrate {filename}: {e}")
                 

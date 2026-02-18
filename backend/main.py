@@ -3,6 +3,7 @@ import shutil
 import uuid
 import asyncio
 import requests
+from contextlib import asynccontextmanager
 from datetime import datetime, timedelta
 from fastapi import FastAPI, UploadFile, File, HTTPException, BackgroundTasks, Depends, status
 from fastapi.staticfiles import StaticFiles
@@ -24,14 +25,20 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-app = FastAPI()
-
-# Run DB Migration on Startup
-@app.on_event("startup")
-async def startup_event():
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # Startup logic
     print("Checking for necessary migrations...")
     migrate_json_to_db()
     ensure_default_user()
+    
+    # Start automation in background
+    asyncio.create_task(automation_loop())
+    
+    yield
+    # Shutdown logic (if any) can go here
+
+app = FastAPI(lifespan=lifespan)
 
 # Enable CORS
 app.add_middleware(
@@ -175,7 +182,7 @@ async def automation_loop():
                 podcast = file['podcast_name']
                 episode = file['episode_title']
 
-                if is_processed(url):
+                if is_processed(url, filename):
                     continue
 
                 print(f"📦 Automation: Found new file: {filename} in {podcast}")
@@ -277,10 +284,7 @@ async def automation_loop():
         # Check every 5 minutes
         await asyncio.sleep(300)
 
-@app.on_event("startup")
-async def start_automation():
-    # Run automation in background
-    asyncio.create_task(automation_loop())
+
 
 @app.get("/automation/list")
 def list_automated_files(current_user: User = Depends(get_current_user)):
