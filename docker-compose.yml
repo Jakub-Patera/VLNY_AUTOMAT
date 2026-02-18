@@ -1,8 +1,10 @@
+version: "3.9"
+
 services:
   app:
+    network_mode: bridge
     build:
       context: .
-      network: host
     container_name: vlny-automat
     restart: unless-stopped
     ports:
