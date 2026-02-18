@@ -4,8 +4,11 @@ import json
 from datetime import datetime
 from typing import List, Dict, Any
 
-DB_PATH = "automation.db"
+DB_PATH = os.path.join("data", "automation.db")
 EXPORT_DIR = "exports"
+
+# Ensure data directory exists
+os.makedirs("data", exist_ok=True)
 
 def init_db():
     conn = sqlite3.connect(DB_PATH)

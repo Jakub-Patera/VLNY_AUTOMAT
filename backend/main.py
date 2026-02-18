@@ -286,7 +286,8 @@ async def start_automation():
 def list_automated_files(current_user: User = Depends(get_current_user)):
     # Fetch from SQLite DB instead of file system for consistency
     import sqlite3
-    conn = sqlite3.connect("automation.db")
+    from .database import DB_PATH
+    conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
     # Check if episodes table exists to be safe during migration
     try:
