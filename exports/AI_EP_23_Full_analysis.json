@@ -1,0 +1,2074 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "Vnímání umělé inteligence v justici mě trochu vyděsilo. Je potřeba být na AI připraven",
+  "filename": "AI_EP_23_Full.mp4",
+  "transcript": [
+    {
+      "start": 0.32,
+      "text": "Ahoj a vítejte u dalšího dílu našeho podcastu na 3 AI, který je součástí studia"
+    },
+    {
+      "start": 5.68,
+      "text": "vlny. Všechny naše díly a spoustu dalšího super obsahu najdete na stránkách w.vl.cz. Dneska tady"
+    },
+    {
+      "start": 11.84,
+      "text": "se mnou jako vždycky Alex. Ahoj. Ahoj. Ale není sám, nejsme sami. Pozvání do našeho"
+    },
+    {
+      "start": 18.925,
+      "text": "podcastu přijal I pan doktor Roman Horáček, zakladatel centra pro digitalizaci a umělou inteligenci v"
+    },
+    {
+      "start": 25.884998,
+      "text": "Justice aliast Sand Day, což je projekt, který vyhrál ocenění v kategorii projekt roku 2025"
+    },
+    {
+      "start": 33.79,
+      "text": "v rámci osobnosti AI. Je to tak? Ano, je to tak zdravím všechny. Perfektní den."
+    },
+    {
+      "start": 39.47,
+      "text": "Tak pojďme si na začátek dát takový krátký představení, a protože jsme podcast umělý inteligenci,"
+    },
+    {
+      "start": 44.925003,
+      "text": "tak jak už je u nás zvykem, tak jsme vaše jméno zadali do AI, konkrétně"
+    },
+    {
+      "start": 50.045002,
+      "text": "chatu GPT verze 52, která na vás udělá takovou rešerši. Takže mám tady 4 body,"
+    },
+    {
+      "start": 55.739998,
+      "text": "který bych zmínil, schválně, jestli mi potvrdíte, že to umělá inteligence zvládla správně. Tak co"
+    },
+    {
+      "start": 61.42,
+      "text": "si AI myslíš, že ví právě o vás? Pan doktor Hromhohráček, místopředse předseda vrchního soudu"
+    },
+    {
+      "start": 67.26,
+      "text": "v Praze civilní úsek soudce s hlubokým zájmem o propojení práva a moderních technologiích justicici."
+    },
+    {
+      "start": 73.534996,
+      "text": "Potvrdil byste? Tak tady musím říct, že začátek je dobrý, ano potvrzují, protože od začátku"
+    },
+    {
+      "start": 80.095,
+      "text": "vlastně od doby studia se zabývám technologickými věcmi. Už vlastně ta moje diplomová práce, která"
+    },
+    {
+      "start": 87.02,
+      "text": "byla na právnické fakultě, se týkala využití počítačů v právní praxi, což v té době"
+    },
+    {
+      "start": 92.3,
+      "text": "ty počítače byly teda tedy v rozporu teprve. Perfektní. Druhý bod zakladatel a hlavní Hybatel,"
+    },
+    {
+      "start": 99.445,
+      "text": "Sandai, neboli ještě jednou centra pro digitalizaci a umělou inteligenci justici. Také umělá inteligence pracuje"
+    },
+    {
+      "start": 106.245,
+      "text": "správně? Výborně 2.0 pro AI, tak uvidíme, jak budou vypadat další dva body. Aktivně propaguje"
+    },
+    {
+      "start": 112.9,
+      "text": "digitalizaci České justice včetně bezpečného využívání AI a zároveň upozorňuje na etické a právní limity"
+    },
+    {
+      "start": 118.82,
+      "text": "tohoto procesu. To je také správně a zdůraznil bych, že ta propagace se mi někdy"
+    },
+    {
+      "start": 125.225006,
+      "text": "daří a někdy jde, kdy se mi to daří méně. Perfektní, je tam si určitě"
+    },
+    {
+      "start": 128.585,
+      "text": "popovídáme. No a poslední bod upozorňuje, že bez jasných pravidel může být AI nástrojem pro"
+    },
+    {
+      "start": 134.74501,
+      "text": "zneužití soudních řízeních jako tvorba faležích důkazů, vytvoních AI nebo to, že český soudní systém"
+    },
+    {
+      "start": 141.98999,
+      "text": "zatím není na AI rizika úplně plně připravenej? A to bylo nakonec a to bylo"
+    },
+    {
+      "start": 146.47,
+      "text": "na tom to nejdůležitější, protože vlastně proč jsem celé to centrum pro digitalizace umělou inteligence"
+    },
+    {
+      "start": 152.815,
+      "text": "dával dohromady, byl právě 10 poslední bod, který podle mě z mého pohledu je 10"
+    },
+    {
+      "start": 157.77501,
+      "text": "bod, který je kritický z hlediska justiční sítě. Perfektní, což nás přivádí právě k tomu"
+    },
+    {
+      "start": 164.015,
+      "text": "projektu. Byl byste, mohl byste ho trochu představit, jak to celé funguje, proč to vzniklo,"
+    },
+    {
+      "start": 170.31,
+      "text": "to už se trochu nastínil? Ano, správně to umělá inteligence napovídala, takže napovídala správně. Jako"
+    },
+    {
+      "start": 175.98999,
+      "text": "pokud se týká toho centra pro digitalizace umělou inteligenci v justicici, Už z toho samotného"
+    },
+    {
+      "start": 182.605,
+      "text": "názvu je zřejmé, že se to netýká obecně problémů digitalizace a umělé inteligence, ale speciálně"
+    },
+    {
+      "start": 189.805,
+      "text": "se zaměřujeme na justiční procesy. Ty justiční procesy mají určitá svá specifika, pokud použili tenhle"
+    },
+    {
+      "start": 196.205,
+      "text": "tento pojem, ty specifika fakticky jsou dána tím, že ta justice sama o sobě je"
+    },
+    {
+      "start": 201.51001,
+      "text": "konzervativní. To znamená, my jsme se snažili tu konzervativnost a proti tomu 10 obrovský rozvoj"
+    },
+    {
+      "start": 208.39,
+      "text": "digitálních technologií, které mu dochází v poslední době zejména ve vztahu k těm novým nástroj"
+    },
+    {
+      "start": 213.415,
+      "text": "umělé inteligence nějakým způsobem přenést do té justiční sféry. Ta justiční sféry, jako jsem uváděl,"
+    },
+    {
+      "start": 219.975,
+      "text": "je konzervativní, to znamená, ty změny jsou relativně pomalé, ale na druhou stranu právě 10"
+    },
+    {
+      "start": 225.42,
+      "text": "bod, o kterém jste mluvil nahoře naposledy, nebo mluvila o ně umělá inteligence, 10 bod"
+    },
+    {
+      "start": 229.74,
+      "text": "číslo 4, ty etické aspekty a sociální aspekty, ty mají obrovský význam. To znamená, to"
+    },
+    {
+      "start": 235.34,
+      "text": "centrum jako takové má primárně se zabývat nikoliv tou technologickou částí problémů, to znamená, implementace"
+    },
+    {
+      "start": 241.365,
+      "text": "těch nových nástrojů, nových technologií, nových IT systémů, ale má se zabývat těmi otázkami etickými,"
+    },
+    {
+      "start": 249.125,
+      "text": "sociologickými a částečně I právními. Perfektní. Takže pojďme hned na první otázku, ať to trochu"
+    },
+    {
+      "start": 256.59,
+      "text": "přiblížíme našim posluchačům, že jo. Kdyby dneska vyšlo najevo, že nějaký soudce při svém rozsudku"
+    },
+    {
+      "start": 262.11002,
+      "text": "si pomáhal Chat GPT, je to za vás problém, nebo je to na pochvalu výborně"
+    },
+    {
+      "start": 267.15,
+      "text": "moderní forma rešerše. Jak se na to stavíte, jak se na to koukáte? No, opět"
+    },
+    {
+      "start": 273.545,
+      "text": "ty odpovědi jsou správně, akorát tam vždycky rozhodují ta míra využití těch nových nástrojů. Pokud"
+    },
+    {
+      "start": 280.745,
+      "text": "10 soudce to použije k rešeržní činnosti, ty rešeržní výsledky potom s náležitým způsobem zpracuje."
+    },
+    {
+      "start": 286.96002,
+      "text": "To znamená, ne, že je bez jakékoliv kontroly převezme do toho rozhodnutí, tak samozřejmě 10"
+    },
+    {
+      "start": 292.88,
+      "text": "postup je správné. To znamená, funguje to tak, že 10 soudce má využívat moderní nástroje,"
+    },
+    {
+      "start": 296.65836,
+      "text": "protože mu to ulehčuje práci, zkvalitňuje protože mu to ulehčuje práci, zkvalitňuje tu práci a"
+    },
+    {
+      "start": 300.39502,
+      "text": "zrychluje tu práci. Pokud to použije tím způsobem jako při hledání receptuptu na k večeři,"
+    },
+    {
+      "start": 306.155,
+      "text": "tak 10 výsledek bude špatné a bude to mít veliký vliv na to rozhodnutí. Já"
+    },
+    {
+      "start": 310.69,
+      "text": "tuším, že už se něco podobného stalo, že mysle nešlo teda od soudců, ale od"
+    },
+    {
+      "start": 315.97,
+      "text": "kriminalistů, že použili právě Chat GPT k tomu, aby si ověřili nějaký to obvinění, tuším,"
+    },
+    {
+      "start": 323.01,
+      "text": "v té bitcoinové kauze, že se jednalo o toho recidevistu, který ty bitcoiny schraňoval, tak"
+    },
+    {
+      "start": 330.905,
+      "text": "že tam použil nějaký, že tam 10 Chat GPT napsal nějaký zákon, který vůbec neexistuje."
+    },
+    {
+      "start": 338.53998,
+      "text": "Já myslím, že to dostává více případech. Samozřejmě ono to vždycky vyplave v těch případech,"
+    },
+    {
+      "start": 342.53998,
+      "text": "které jsou jako mediálně zajímavé, ale jinak obecně se dá říct, že jak na straně"
+    },
+    {
+      "start": 347.81998,
+      "text": "třeba advokaci, tak na straně té justice, se určitě tyhle nástroje používají, protože nám to"
+    },
+    {
+      "start": 352.69998,
+      "text": "zlehčuje a zpříjemňuje práci. Jak už jsem říkal, jako jde o to, aby 10 nástroje"
+    },
+    {
+      "start": 357.495,
+      "text": "byly používány jako s náležititou kvalitou. To znamená, 10 výsledek se musí zkontrolovat. Vy jste"
+    },
+    {
+      "start": 363.415,
+      "text": "zmínil 10 případ té policie, který byl medializován právě v souvislosti s těmi bitcoinovými problémy."
+    },
+    {
+      "start": 369.40997,
+      "text": "Nebyl to jediný případ. V poslední doby můžou uvádět teda konkrétně na území České republiky"
+    },
+    {
+      "start": 374.21,
+      "text": "třeba ústavní soud jednomu advokáovi, při podání ústavní stížnosti, udělil pokutu pořádkovou právě za to,"
+    },
+    {
+      "start": 380.93,
+      "text": "že citoval v té Judykatře, judikáty, které byly neexistující a pravděpodobně k tomu použil některý"
+    },
+    {
+      "start": 386.48502,
+      "text": "z těchto nástrojů, jo. Takže to, že se to děje, o tom měla jsem bytostně"
+    },
+    {
+      "start": 391.685,
+      "text": "přesvědčen, děje se to, ty nástroje se využívají, není to ale absolutně špatně, je to"
+    },
+    {
+      "start": 396.165,
+      "text": "naopak dobře, ale otázka je jako kvalita práce s těmi nástroji a ta pokulhává, pokulhává"
+    },
+    {
+      "start": 402.87,
+      "text": "kvalita práce, ne, ne samotné to využití. Proč to říkám takhle komplikovaně? 10 důvod je"
+    },
+    {
+      "start": 408.47,
+      "text": "10, protože si myslím, že může do jejich situaci, že to auto, jako ta justice"
+    },
+    {
+      "start": 415.185,
+      "text": "a auto oboru se bavíme, že to jako zavrhne jako a priori, un block, jako"
+    },
+    {
+      "start": 419.745,
+      "text": "něco, co je špatně. Ono to špatně není. Prostě 10 nástroj existuje, používat se bude."
+    },
+    {
+      "start": 424.145,
+      "text": "My tomu stejně nezabráme a otázka je, abychom zabránili těm excesům, o kterých se právě"
+    },
+    {
+      "start": 429.0,
+      "text": "teď bavíme. Máte pocit, že by AI mohla do budoucna přispět nějakou mírou k určitému"
+    },
+    {
+      "start": 436.68,
+      "text": "justimu omylu a kdo by potom dnes nějakou tu zodpovědnost za 10, za 10 rozsudek?"
+    },
+    {
+      "start": 442.17502,
+      "text": "Tak to je úplně ta nejjednodušší otázka, vždycky tam je 10 soudce, protože 10 kdo"
+    },
+    {
+      "start": 446.095,
+      "text": "je podepsané pod tím rozhodnutím 10 nesetu odpovědnost, že k tomu přispívají už ty nástroje,"
+    },
+    {
+      "start": 453.695,
+      "text": "ne AI, ale technologické, dneska to asi je taky Reima věc. Tady není problém v"
+    },
+    {
+      "start": 459.79,
+      "text": "tom použit těch nových nástrojů a problém je v dostupnosti těch nástrojů. Ty AI nástroje"
+    },
+    {
+      "start": 464.03,
+      "text": "dneska jsou tak levné a tak relativně kvalitní, že jejich dostupnost je výrazně větší. To"
+    },
+    {
+      "start": 471.535,
+      "text": "znamená, ty lidi s tím více pracují. Pracují s tím nejenom v těch oblastech, kde"
+    },
+    {
+      "start": 474.89502,
+      "text": "se to předpokládalo v těch IT, ale pracují I v těch oblastech těch práva. To"
+    },
+    {
+      "start": 480.815,
+      "text": "znamená, jak ty soucit, tak ta administrativa s tím prostě pracuje při překladech s tím"
+    },
+    {
+      "start": 485.88,
+      "text": "pracuje. Pracuje se s tím při zpracování, já nevím, vypísků z nějakého jednání, které má"
+    },
+    {
+      "start": 493.72,
+      "text": "3 hodiny, udělá se z toho záznam z jednání. Takže to využití jako je správné"
+    },
+    {
+      "start": 499.075,
+      "text": "a ta odpovědnost vždycky bude na tom, na tom soudci. To ne žádný nástroj, nezbavíte"
+    },
+    {
+      "start": 505.075,
+      "text": "o povinnosti toho soudce ani v případech, o kterých se možná budeme bavit. A to"
+    },
+    {
+      "start": 508.83502,
+      "text": "jsou situace, kdy možná bude docházet časem a teď spíš se v nějakých už trošku"
+    },
+    {
+      "start": 513.795,
+      "text": "jako scifisférách, bude docházet k tomu, že určité typy sporu bude rozhodovat výlušně 10 stroj,"
+    },
+    {
+      "start": 518.89,
+      "text": "budu použili 10 pojem stroj pro ty nástroje AI, takže nevím, jestli jste poslední doby"
+    },
+    {
+      "start": 524.81,
+      "text": "dostali pokutu za špatné parkování a jo, a víte, že tam bylo napsáno robot, kdo"
+    },
+    {
+      "start": 528.97003,
+      "text": "to vyřizuje, takže ono to přesně, to už Ono se to vlastně dneska děje v"
+    },
+    {
+      "start": 533.125,
+      "text": "Praze. Já myslel, že právě třeba u těch, pokud za rychlost, že tam musí být"
+    },
+    {
+      "start": 538.325,
+      "text": "zákona 10 lidský prvek, že to někdo vlastně kontroluje a vím, že v Británii to"
+    },
+    {
+      "start": 543.94,
+      "text": "právě zavedli, že to je automaticky, že tam je stroj, kterej to kontroluje, takže ta"
+    },
+    {
+      "start": 548.5,
+      "text": "pokuta vám přijde druhej den a že tady to vlastně jako brzdí to pokuování těch"
+    },
+    {
+      "start": 553.13995,
+      "text": "řidičů. A teď to už funguje teda u pokut za parkováníování automaticky. Jo. Já vím,"
+    },
+    {
+      "start": 558.085,
+      "text": "že určitá, ty určité typy správních rozhodnutí stoprocentně připravuje ty podklady pro vydání toho rozhodnutí,"
+    },
+    {
+      "start": 565.04504,
+      "text": "připravuje nějaký automatizovaný systém, nechci to nazývat AI systém, ale automatizovaný systém, ta pokud je"
+    },
+    {
+      "start": 570.645,
+      "text": "zpracována, technologicky je připraven 10 dopis. Potom, jestli to odklikne nějaká konkrétní oprávněna úřední osoba,"
+    },
+    {
+      "start": 576.38,
+      "text": "jak se tomu říká podle správního řádu, to už je spíš jako technologická záležitost. Takže"
+    },
+    {
+      "start": 580.62,
+      "text": "je tam vždycky ta lidská kontrola. A my se bavíme ale o situaci, kdy tam"
+    },
+    {
+      "start": 585.26,
+      "text": "ta lidská kontrola vůbec nebude. To znamená, bude to chodit opravdu zcela stoprocentně automatizované bez"
+    },
+    {
+      "start": 590.315,
+      "text": "dotykurické ruky a teď je to vlastně ta otázka zas až tak komplikovaná není, protože"
+    },
+    {
+      "start": 596.475,
+      "text": "je to otázka spíš jako, jako když to řeknu, jak se používá v těch běžném"
+    },
+    {
+      "start": 600.315,
+      "text": "mluvit se na výkon, jo. Prostě některé úkony jsou tak neohrožující ty principy toho práva"
+    },
+    {
+      "start": 606.53,
+      "text": "a spravedlnosti, že vlastně může klidně dojít k tomu, že tu, 10 ta věc se"
+    },
+    {
+      "start": 611.49005,
+      "text": "může dělat automatizované, automatiózně, protože proti tomu rozhodnutí toho stroje bude odvolání, kde už to"
+    },
+    {
+      "start": 617.555,
+      "text": "bude přezkoumáte ta lidská ruka. A myslím si, že tomu, kdo se nevyhneme. To je"
+    },
+    {
+      "start": 621.63495,
+      "text": "prostě přirozená jako ekonomice těch procesů. Tak jaká to je v jiných sférách života. Já"
+    },
+    {
+      "start": 628.115,
+      "text": "jsem četl třeba v Číně, tam už šli ještě trošku teda dál, že právě ty"
+    },
+    {
+      "start": 633.75995,
+      "text": "soudci vlastně dostali, a oni vždycky to dělají formou těch PoCček, že vždycky začnou v"
+    },
+    {
+      "start": 640.72,
+      "text": "nějakým Cantonu jedno, když se 10 systém ověří, tak to rozšířím na celou Čínu A"
+    },
+    {
+      "start": 645.965,
+      "text": "že některým tom kantonu právě ty soudci dostali k dispozici jakého asistenta a 10 vychází"
+    },
+    {
+      "start": 652.04504,
+      "text": "z těch předchozích rozsudků a vlastně připravuje celý 10 případ a připravím I jakoby návrh"
+    },
+    {
+      "start": 659.25,
+      "text": "toho, jak by měl 10 soudce rozhodnout, takže, a právě jsou to jako I různý"
+    },
+    {
+      "start": 664.21,
+      "text": "jako složitější ty řízení"
+    },
+    {
+      "start": 667.49,
+      "text": "třeba, nevím, co, jako o nějaký majetek nebo tak, takže tam se s tím moc"
+    },
+    {
+      "start": 674.63495,
+      "text": "nepářují činění a ono to asi vychází z toho režimu, jaký je."
+    },
+    {
+      "start": 682.235,
+      "text": "To, že vlastně někde vám předpřipraví to rozhodnutí, jako já v tomhle nejsem až takový"
+    },
+    {
+      "start": 686.71497,
+      "text": "jako skeptik, jo, musím říct, že využití těchto nástrojů je obrovský ulehčení práce. 10 soudce,"
+    },
+    {
+      "start": 694.72,
+      "text": "nebo 10 asistent soudce vlastně stráví převáženou část práce tou rešerši činností. On prostě rešeršišuje"
+    },
+    {
+      "start": 701.895,
+      "text": "ty předcházející případy. Pokud tohle bysme nahradili strojovým zpracováním, ale nějak, jak bych můj měl"
+    },
+    {
+      "start": 707.735,
+      "text": "použít oficiálně, tak si myslím, že to špatně není, protože prostě, jestli mu ty souhrný"
+    },
+    {
+      "start": 712.53503,
+      "text": "předcházejících věcí připraví stroj, anebo to připraví asistent a 10 zou, co pak z toho"
+    },
+    {
+      "start": 716.99,
+      "text": "vychází při té hledání té správné cesty, je výrazná úspora práce. Dneska je to opravdu"
+    },
+    {
+      "start": 723.31,
+      "text": "mechanická záležitost, kde v nějakém databáovém systému typu hledám a najdu, něco najdu, vytisknu to,"
+    },
+    {
+      "start": 730.39496,
+      "text": "zpracuju to, před připravím to, pokud jsem v pozici asistenta souceno, pokud jsem v pozici"
+    },
+    {
+      "start": 734.795,
+      "text": "soudce. A to je obrovská úspora z práce. Takže jako nasazování těchhle nových technologií na"
+    },
+    {
+      "start": 740.39496,
+      "text": "tyhle procesy je správně. To si myslím, že je cesta jako správným směrem. Otázka je,"
+    },
+    {
+      "start": 746.21,
+      "text": "jestli vám budou dávat to doporučení a to, že vám budou dávat doporučení, taky není"
+    },
+    {
+      "start": 750.77,
+      "text": "špatně, ale špatně je, pokud 10 soudce je, bude zase jenom bezhlavěřídávat. Přesně tak. A"
+    },
+    {
+      "start": 758.205,
+      "text": "to musíme počítat vlastně při zpracování těchhle systémů, nebo při používání těch systémů musíme počítat"
+    },
+    {
+      "start": 762.925,
+      "text": "s tím, že ti lidé přirozeně jsou jako lenvý. To znamená, musí tam být nějaká"
+    },
+    {
+      "start": 769.245,
+      "text": "nástroj, které zabrání tomu, aby 10 člověk to jenom automaticky odklikával to, co před připraví"
+    },
+    {
+      "start": 774.87,
+      "text": "10 stroj, protože 10 vliv té lidské kontroly by vlastně ztratil smysl. To by tam"
+    },
+    {
+      "start": 779.82996,
+      "text": "bylo formálně, ale ne reálně. A my potřebujeme by to tam bylo reálně. To znamená,"
+    },
+    {
+      "start": 783.50995,
+      "text": "my musíme vlastně naučit ty soudce pracovat s těmi nástroji tak, aby si uvědomovali, že"
+    },
+    {
+      "start": 787.965,
+      "text": "to není jenom o to odklikání toho předpřipraveného rozhodnutí, tak jste se na to zmiňoval,"
+    },
+    {
+      "start": 792.04504,
+      "text": "ale že to je o skutečné kontrole toho návrhu. Protože pak teprve ty problémy jako"
+    },
+    {
+      "start": 798.04504,
+      "text": "nebudou existovat. Pokud to bude fungovat tak, že bude mít jednoduchý nástroj, před připraví rozhodnutí,"
+    },
+    {
+      "start": 803.86,
+      "text": "no, tak v tomhle jsem trošku jako skepti a myslím si, že ta lidská trasa"
+    },
+    {
+      "start": 807.38,
+      "text": "obecně asi je spíš jako línější, to je, jak se říká, o to veškerého pokroku,"
+    },
+    {
+      "start": 812.02,
+      "text": "že jo. Takže vlastně nepředpoklápokládám, jako že by někdo tam před těch 170 stránek to"
+    },
+    {
+      "start": 818.54504,
+      "text": "rozhodnutí třeba v trestní věci a zkontroovala všechny údaje, které jsou tam. Já myslím, že"
+    },
+    {
+      "start": 822.865,
+      "text": "se to dít nebude a musíme s tím počítat. Musíme počítat s tím, že se"
+    },
+    {
+      "start": 825.905,
+      "text": "to dít nebude a musíme počítat s tím, že by to mělo vliv na to"
+    },
+    {
+      "start": 829.66504,
+      "text": "rozhodnutí, protože pak by to skutečně bylo jenom strojové rozhodnutí, pardon, byť formálně by to"
+    },
+    {
+      "start": 834.94995,
+      "text": "bylo pod lidskou kontrolou, ale v reálu by to bylo jenom strojové rozhodnutí, a to"
+    },
+    {
+      "start": 838.63,
+      "text": "není dobře. Perfektní. My se v našem podcastu zaměříme hodně na tu generativní umělou inteligenci,"
+    },
+    {
+      "start": 844.77496,
+      "text": "10 fenomén posledních, řekněme, tří let. Máme tady často odborníky, které jsou skvělé ve tvorbě"
+    },
+    {
+      "start": 850.375,
+      "text": "obrázku, videí. Před vámi tady byl Ondra, kolega tady se specializuje na video. Pojďme se"
+    },
+    {
+      "start": 856.7033,
+      "text": "mrknout trochu na ty Deep fakeky, nebo vyvabrikovaný, potenciální fabrikovaný důkazy. Máte pocit, že dneska"
+    },
+    {
+      "start": 863.12994,
+      "text": "jsou české soudy schopný rozpeze na 10 fakeovej, nebo Deep fake, nebo vyvabrikovaný důkaz od"
+    },
+    {
+      "start": 870.32996,
+      "text": "toho reálného"
+    },
+    {
+      "start": 873.155,
+      "text": "a jestli vlastně v tom už nějakým způsobem nemáme problém, který musíme řešit? No, máme"
+    },
+    {
+      "start": 879.075,
+      "text": "v tom problém a určitě ho máme, akorát možná v na případech o něm nevíme."
+    },
+    {
+      "start": 883.47504,
+      "text": "To znamená, jako to není odpověď jako na právníka, nebo na soudce. To je odpověď"
+    },
+    {
+      "start": 889.25995,
+      "text": "jako obecně na tu společnost. Dneska společnost obecně není schopná poznat tyhle technologie, nebo jejich"
+    },
+    {
+      "start": 894.06,
+      "text": "použití a z výsledky těch technologií. Já jsem zkoušel jenom"
+    },
+    {
+      "start": 899.945,
+      "text": "umělou inteligenci jsem se snažil odhalit umělou inteligenci, takže jsem vzal svůj text, který byl"
+    },
+    {
+      "start": 904.265,
+      "text": "skutečně jako historicky starý, to znamená, nemohu být někdy součástí umělé inteligence jako zdrojů a"
+    },
+    {
+      "start": 909.385,
+      "text": "dal jsem ho do toho checkru, aby mě zkontrolovali, jestli to je zasaženo vygenerováno umělou"
+    },
+    {
+      "start": 914.67,
+      "text": "inteligenci a řeklo mi to, že 85 pravděpodobnost, že to je umělá inteligence, jako 10"
+    },
+    {
+      "start": 919.62994,
+      "text": "produkt umělé inteligence. Takže je vidět, že kvalita těch Fiel checkru, nebo jak se toho"
+    },
+    {
+      "start": 924.11,
+      "text": "nazývá, 10 program, totiž konkrétně ani nevím, jako není jako vysoká. To znamená, jako není"
+    },
+    {
+      "start": 929.205,
+      "text": "cesta odhalovat umělou inteligenci, umělou inteligenci, to si myslím, že tudy cesta nevede. Spíš si"
+    },
+    {
+      "start": 934.48505,
+      "text": "myslím, že cesta není ani v represi, to znamená, že to není tak, jako že"
+    },
+    {
+      "start": 938.405,
+      "text": "budeme dávat obrovské pokuty za to, že někde někdo použije ve svůj prospěch důkaz, který"
+    },
+    {
+      "start": 943.58,
+      "text": "si vyrobil, bavíme ji se o dokazováním a zaměřujeme tu diskuze na dokazování, ale myslím"
+    },
+    {
+      "start": 948.94,
+      "text": "si, že jako strašně důležitá je ta prevence. To znamená, že důležité je, aby ty"
+    },
+    {
+      "start": 953.82,
+      "text": "lidi si uvědomili, že tohle se dělat nemá. Možná to je taková naivní moje představa,"
+    },
+    {
+      "start": 957.995,
+      "text": "ale myslím si, že jiná cesta, jinou cestou to jako nemůže vést správnému cíli, protože"
+    },
+    {
+      "start": 962.795,
+      "text": "jinak to bude souboj dvou nástrojů, který jednu chvíli bude jeden lepší, druhou chvíli bude"
+    },
+    {
+      "start": 967.755,
+      "text": "druhý lepší a my budeme tomu věřit. A to není 10 správný, jako správný směr."
+    },
+    {
+      "start": 974.4,
+      "text": "Dneska když se podíváte, tak použití těch nástrojů třeba ve svůj prospěch. To znamená, že"
+    },
+    {
+      "start": 979.44,
+      "text": "mám nezřetelnou fotku a tu fotku vylepším, aby byla čitelná, Prostřednictvím toho nástroji umělo inteligence"
+    },
+    {
+      "start": 987.735,
+      "text": "jako podobně to je přípustné použití, v hlediska dokazování před soudy. A problém je v"
+    },
+    {
+      "start": 992.855,
+      "text": "tom, že já to musím říct k tomu soudu. Musím 10 soud upozornit na to,"
+    },
+    {
+      "start": 996.695,
+      "text": "že tady v tomhle tom případě 10 důkaz je dotčen těmito nástroji a je na"
+    },
+    {
+      "start": 1003.48,
+      "text": "soudu, aby se posoudili se negativně, nebo pozitivně. Ale nesmíme, nesmí to skončit tak, což"
+    },
+    {
+      "start": 1010.36,
+      "text": "mám pocit, že k tomu v mnoha případech směřujeme, že to bude souboj znaleckých posudku,"
+    },
+    {
+      "start": 1015.125,
+      "text": "že každá listina, která bude předložena soudu, 10 druhá strana řekne, co je vygenerováno umělou"
+    },
+    {
+      "start": 1020.16504,
+      "text": "inteligenci a my na každou listina bude dělat znalecký posudek. No to přece není jako,"
+    },
+    {
+      "start": 1024.5651,
+      "text": "to není cesta, jo, to je cesta do pekel, protože pak to řízení neskončí vlastně"
+    },
+    {
+      "start": 1029.11,
+      "text": "ani smysl a vlastně nedostaneme k tomu problému, protože budeme jenom zkoumat a na každou"
+    },
+    {
+      "start": 1033.19,
+      "text": "listě ho dávat znalecký posudek, což trvá měsíce, takové znalecký zkoumání. Jestli ta listěna byla"
+    },
+    {
+      "start": 1045.2251,
+      "text": "se dostaneme k té samotnému dokazování ohodnocení důkazů. Takže tudy cesta určitě nevede. Já si"
+    },
+    {
+      "start": 1051.8651,
+      "text": "vlastně jsem si říkal v poslední době, když vidím 10 pokrok, který třeba udělali ty"
+    },
+    {
+      "start": 1056.91,
+      "text": "difusné modely, tak jestli vůbec sebrat ještě jako důkaz třeba fotografie, nebo to video, protože"
+    },
+    {
+      "start": 1065.015,
+      "text": "já bych vždycky, než bych byl nějaký 31 dista, možná nějaký to parkování, ale říkám"
+    },
+    {
+      "start": 1071.655,
+      "text": "si jako v případě, že bych se dostal do té situace, tak první, co bych"
+    },
+    {
+      "start": 1076.295,
+      "text": "řekl, hele a nechci bych mu dávat návod, to je AI vygenerovaný. A dokaž mi"
+    },
+    {
+      "start": 1081.65,
+      "text": "jako, já tomu nevěřím, to je AI vygenerovaný. A vlastně se to, jak vy jste"
+    },
+    {
+      "start": 1088.05,
+      "text": "říkal, nelze to odhalit, ty nástroje v zásadě nefungují. My jsme tady už různý odborníky"
+    },
+    {
+      "start": 1094.645,
+      "text": "a nikdo nám vlastně neřekl, že by to nějak fungovalo."
+    },
+    {
+      "start": 1099.925,
+      "text": "Takže a nedopadne to nakonec tak, že opravdu třeba tu video vlastně bude vyřazené jako"
+    },
+    {
+      "start": 1104.7251,
+      "text": "nějaký možný důkaz? Já myslím, že ne. Já myslím, že tohle jsme už vlastně, takhle,"
+    },
+    {
+      "start": 1110.8401,
+      "text": "když už až úplně od začátku. To, že se něco používá a falšuje, není nic"
+    },
+    {
+      "start": 1115.56,
+      "text": "nového. To jako falšovali se už chamrapy o restičky, řešilo se podpisy falešní, falešní listiny."
+    },
+    {
+      "start": 1119.6934,
+      "text": "Teď máme akorát 10, jako 10 problém je sofistikovanější, máme akorát 10, jako 10 problém"
+    },
+    {
+      "start": 1124.145,
+      "text": "je sofistikovanější, je to jako kvalitnější, je to dostupnější. Větší množství obyvatel, tudíž těch množství"
+    },
+    {
+      "start": 1131.905,
+      "text": "zneužitých důkazů bude více, to je logické, ale spíš si myslím, že 10 problém jako"
+    },
+    {
+      "start": 1137.04,
+      "text": "je v nastavení toho"
+    },
+    {
+      "start": 1141.6799,
+      "text": "řešení ne před soudem, ale předtím. To znamená, dneska když budete uzavřít kontrakt, budete uzavřít"
+    },
+    {
+      "start": 1146.795,
+      "text": "smlouvu jakoukoliv, nějaký závazek, no tak možná už při tom uzavírání té smlouvy použijete něco,"
+    },
+    {
+      "start": 1154.0751,
+      "text": "co vám zachytí 10 stav při podpisu té smlouvy. Třeba jenom to, že jste si"
+    },
+    {
+      "start": 1158.9551,
+      "text": "to podepisovali přes, já nevím, na nějakou elektronicky, přes nějakou destičů, která zachytila ty podpisy,"
+    },
+    {
+      "start": 1164.61,
+      "text": "je typicky je to třeba v banka, který 10 podpis zachycuje, co je elektronicky. A"
+    },
+    {
+      "start": 1168.45,
+      "text": "o tom se udělá nějaký záznam ve formě souboru, který bude zahešován, nebo bude nějakým"
+    },
+    {
+      "start": 1174.85,
+      "text": "způsobem zajištěn jako digitálně. Prostě my to musíme jako to naše uvažování trošku jako změnit"
+    },
+    {
+      "start": 1180.145,
+      "text": "a ne řešit, ne, ne hledat ty problémy až jako při tom soudu, ale přitom"
+    },
+    {
+      "start": 1184.625,
+      "text": "uzavírání toho kontraktu. Já nechci si to říkám srozumitelně, ale v podstatě jde o to,"
+    },
+    {
+      "start": 1189.265,
+      "text": "že vlastně už v době, kdy budu, 10 budoucí důkaz bude vznikat, tak já už"
+    },
+    {
+      "start": 1194.4199,
+      "text": "musím počítat s tím, že bude nějakým způsobem možná použít před soudem, možná bude předmětem"
+    },
+    {
+      "start": 1199.46,
+      "text": "sporu a musím nějakým způsobem najít cestu, technickou cestu, jak zajistit jeho autenticitu, jo. To"
+    },
+    {
+      "start": 1205.54,
+      "text": "znamená, metadata typicky, prostě u toho souboru u fotky budou metadata. Já vím, že se"
+    },
+    {
+      "start": 1211.025,
+      "text": "dají změnit I ty metadata, jo, ale zase nějakým způsobem se dá na zajistit to,"
+    },
+    {
+      "start": 1214.825,
+      "text": "že 10 soubor bude k němu připojen nějaký kryptoklíč, kteří zajistí to, že když to"
+    },
+    {
+      "start": 1219.25,
+      "text": "do toho zasáhnul, tak to bude vidět v tom kryptoklíč. Takže ty nástroj deska už"
+    },
+    {
+      "start": 1223.9701,
+      "text": "jsou, my je akorát nepoužíváme. No a otázka spíš zní, jestli stát má dávat nějaký"
+    },
+    {
+      "start": 1230.69,
+      "text": "takovýto nástroj k dispozici vlastně těm lidem obecně a centralizovat to, anebo jestli to bere"
+    },
+    {
+      "start": 1236.525,
+      "text": "na té jako komerční bázi. To znamená, že tady pak budeme mít ověřovací nástroje, na"
+    },
+    {
+      "start": 1241.725,
+      "text": "vůli to takhle, kteří budou ověřovat ty naše listiny v době jejich vzniku, ne až"
+    },
+    {
+      "start": 1245.8049,
+      "text": "v době, kdy budou před soudy. Myslím si, že jiná cesta jako není. Je to"
+    },
+    {
+      "start": 1250.73,
+      "text": "zajímavé, my to tady často diskutujeme, už jsme tady měli pár právníků ohledně označování obsahu"
+    },
+    {
+      "start": 1256.33,
+      "text": "a spousta komerční známých platforem typu Open AI je Google Gameinaj už do svých výstupů"
+    },
+    {
+      "start": 1262.345,
+      "text": "ve formě grafiky a fotek jak metadata, tak jiný, ať už viditelný, nebo neviditelný znaky"
+    },
+    {
+      "start": 1268.2251,
+      "text": "pouhým okem dávají. Nicméně pořád tady jsou nástroje lehce dostupný, který používáme I my, ne"
+    },
+    {
+      "start": 1274.5901,
+      "text": "proto, abychom falšovali nějaké důkale proto, abychom si usnadnili práci při té tvorbě, které tyhle"
+    },
+    {
+      "start": 1279.55,
+      "text": "ty znaky nenesou. Jsou to open sourceové modely, který vy můžete si stáhnout, dorénovat a"
+    },
+    {
+      "start": 1284.1901,
+      "text": "já pak můžu přijít k tomu soudu, a když někdo říkám, byl jste tady a"
+    },
+    {
+      "start": 1287.63,
+      "text": "něco jste tam udělal a já říkám, ne, v tuhle chvíli mě někdo vyfotil na"
+    },
+    {
+      "start": 1292.145,
+      "text": "oslavě mojí dcery, tady je ta fotka a mám jich víc, podívejte se na to,"
+    },
+    {
+      "start": 1296.145,
+      "text": "vy nejste vlastně schopný ověřit ať už podle metadat, nebo jakýkoliv jiného dokazování, že to"
+    },
+    {
+      "start": 1301.905,
+      "text": "je, nebo není vygenerované AI. Jestli potom třeba to nebude o tom dobře, tak pokud"
+    },
+    {
+      "start": 1306.78,
+      "text": "to nelze ověřit, na tom se asi shodneme, tak to nelze předkládat jako důkazu toho"
+    },
+    {
+      "start": 1311.42,
+      "text": "soudu. Můžeme brát jenom věci, které jsou nějakým způsobem ovětelné? No, taky ta škála těch"
+    },
+    {
+      "start": 1317.9801,
+      "text": "důkazů předsou sou když se není jako jenom v těch digitálních prostředcích, jo. To znamená,"
+    },
+    {
+      "start": 1322.545,
+      "text": "když to řeknu na příkladu, dneska když půjdete si koupit roli, tak asi asi taky"
+    },
+    {
+      "start": 1326.0651,
+      "text": "nezachyujete 10 děj a přitom uzavíráte kontrakt, jo, uzavíráte závazek, je to kupní smlouva. Takže"
+    },
+    {
+      "start": 1332.22,
+      "text": "nebudete to zachycovat nějaké digitální podobě, ale pokud si budou uzavírat kontrakt, který bude v"
+    },
+    {
+      "start": 1337.5,
+      "text": "hodnotě desítek milionů, tak možná už to zvážím a možná nějaký nástroj použiji, jo. A"
+    },
+    {
+      "start": 1342.46,
+      "text": "ty soudy se budou spíš setkávat s těmi druhými situacemi, s těmi běžnými. My dneska"
+    },
+    {
+      "start": 1346.955,
+      "text": "taky nepotřebujeme ověřit podpis na každé kupní smlouvě, že když půjdete něco dělat a uzavdáte"
+    },
+    {
+      "start": 1351.755,
+      "text": "jakýkoliv závazek, tak to nechotíte si ověřovat podpisy. Ale když jdete kupovat dům, tak už"
+    },
+    {
+      "start": 1357.355,
+      "text": "tam 10 podpis, dokonce I stát po vás chce, aby byl ověřena té kupní smlouvě,"
+    },
+    {
+      "start": 1361.4349,
+      "text": "jo. Takže vlastně to je furt stejné, akorát musíme, za prvé se to přesune do"
+    },
+    {
+      "start": 1366.04,
+      "text": "té fáze při uzavírání kontraktu, už se bude muset hledat nástroj, kterým budu zajišťovat tu"
+    },
+    {
+      "start": 1372.04,
+      "text": "autenticitců toho důkazu, anebo toho jednání. To je jedna změna a druhá změna, že se"
+    },
+    {
+      "start": 1378.635,
+      "text": "nám to víc přesa do toho techničná. Dneska jsme zvyklí prostě na ty podpisy, na"
+    },
+    {
+      "start": 1382.635,
+      "text": "to nějaké razítko, na ověření. Je to takový furt jako, řeknu, ale to neříkám jako"
+    },
+    {
+      "start": 1387.835,
+      "text": "hanlivě, ale rakouskou Hersko. A hlavně si musíme uvědomit jednu změna, pokud se bavíme o"
+    },
+    {
+      "start": 1392.98,
+      "text": "dokazování před soudy, že ta změna primárně je v tom náhledu na to vnímání těch"
+    },
+    {
+      "start": 1398.26,
+      "text": "skutečností. Dneska to, co je, jak se tu taková české krásné přísloví, co je dáno,"
+    },
+    {
+      "start": 1403.54,
+      "text": "nebo co je psáno, to je dáno, že jo. A ono vlastně de facto to"
+    },
+    {
+      "start": 1406.565,
+      "text": "neplatí, dneska už to vlastně neplatí, protože vlastně jak jsme v tom digitálním světě a"
+    },
+    {
+      "start": 1410.005,
+      "text": "budeme čím dál tím víc, tak samozřejmě čím dál tím víc se budeme setkávat s"
+    },
+    {
+      "start": 1413.285,
+      "text": "těmi problémy, že my to sice budeme vědět, ale nebudeme tomu automaticky moc věřit, jo."
+    },
+    {
+      "start": 1417.885,
+      "text": "A to je problém asi spíš jako takového lidského vnímání těch skutečnosti. To se netýká"
+    },
+    {
+      "start": 1422.16,
+      "text": "jenom práva, to se týká všech těch okolností. Taky dneska, když vidím nějakou fotku, tak"
+    },
+    {
+      "start": 1427.2,
+      "text": "si říkám, výborně a nenapadne mě první, že to je fake. První mě napadne, že"
+    },
+    {
+      "start": 1432.24,
+      "text": "jsem rád, že teda, nebo nerad, že moje soused, nebo sousedka je hledat dovole unahávají,"
+    },
+    {
+      "start": 1436.485,
+      "text": "že jo, I když možná byli někde v dolní Lhotě, takže to je přesně ono,"
+    },
+    {
+      "start": 1440.325,
+      "text": "jo, to jako my to vnímáme jako, ta lidská rada se to vnímá nějakým způsobem"
+    },
+    {
+      "start": 1445.0449,
+      "text": "jako opticky, zvukově, vnímáte 10 hlas, vnímáte tu logiku toho, I ty informace a nepřemýššíme"
+    },
+    {
+      "start": 1452.8,
+      "text": "na tom, jestli zrovna to může být pravda, nebude může vypadat, I když na první"
+    },
+    {
+      "start": 1456.32,
+      "text": "pohled, v některých případech to pravda není, což je typicky fungování obsahu na sociálních sítích."
+    },
+    {
+      "start": 1462.435,
+      "text": "Ano, tam už víme, že obrovské množství to obsahuje je synteticky generováno a utváří nějakou"
+    },
+    {
+      "start": 1466.8351,
+      "text": "realitu, která ne vždycky je úplně přesná, že jo. Perfektní. Ty jsi tě něco dodat,"
+    },
+    {
+      "start": 1472.755,
+      "text": "Alexi? No, to už je hodně nepřesná, ale vlastně čistá halucinace. Já si říkám, že"
+    },
+    {
+      "start": 1479.95,
+      "text": "vlastně jako"
+    },
+    {
+      "start": 1482.91,
+      "text": "ty soudy a ta vymahatelnost toho práva, že to nějaký jako pevný bod v tom,"
+    },
+    {
+      "start": 1490.0951,
+      "text": "trošku jako nám se roztékajícím světě, světě pravdy. A my třeba vidíme, že na některých"
+    },
+    {
+      "start": 1497.935,
+      "text": "těch úřadech už dneska třeba bojujou v tom, že jim tam chodí ty 106ky automatizovaný,"
+    },
+    {
+      "start": 1503.8551,
+      "text": "že vlastně možná se teprve čeká nějaký takovej frontální útok na tu státní správu. Já"
+    },
+    {
+      "start": 1512.0599,
+      "text": "už jsem viděl v Americe někdo měl virtuálního právníka, to soudce, co teda hodně rozčílilo,"
+    },
+    {
+      "start": 1519.7949,
+      "text": "že přes nějakej hage prostě tam byla mluvící hlava, říká, co to je? To je"
+    },
+    {
+      "start": 1525.475,
+      "text": "reálná perso, nebo kdo to je, to je avat AI, to je amatér AI, úplně"
+    },
+    {
+      "start": 1529.395,
+      "text": "explodoval v to, a že vlastně ty lidi začnou 10 systém jako zahocovaly, my jsme,"
+    },
+    {
+      "start": 1536.08,
+      "text": "aby to tomu už předtím mluvili, že by se na to měl nějak připravit, vy"
+    },
+    {
+      "start": 1540.88,
+      "text": "tady se snažíte s tím něco dělat, ale je 10 systém jako, unese to, jako"
+    },
+    {
+      "start": 1547.1151,
+      "text": "to, co se na nás žene a vy to asi vidíte, když takhle o tom"
+    },
+    {
+      "start": 1550.155,
+      "text": "hezky mluvíte? No, já už jsem o tom částečně mluvil, že ho u těch u"
+    },
+    {
+      "start": 1554.395,
+      "text": "toho dokazování, nemůže to přece skončit, takže každá list na projerek znalci, aby bylo zjištěno,"
+    },
+    {
+      "start": 1558.8501,
+      "text": "jestli vůbec jako existuje, jestli existentní, natož nějakým způsobem ovlivněná, tak 10 systém se musí"
+    },
+    {
+      "start": 1563.9701,
+      "text": "změnit, musí se změnit, musí se změnit systém chápání těch důkazů, musí se změnit jako"
+    },
+    {
+      "start": 1569.89,
+      "text": "rozsah toho, jak 10 soudce vnímá tu realitu, tu skutečnost. A teď jsou tam ještě"
+    },
+    {
+      "start": 1575.415,
+      "text": "dva pohledy. Jeden pohled je vlastně v tom trestním právu, kde je úloha toho soudce,"
+    },
+    {
+      "start": 1579.735,
+      "text": "aby našel tu pravdu, tu, to on hledá pravdu, to je jeho úloha. V tom"
+    },
+    {
+      "start": 1584.055,
+      "text": "civilním řízení tam vychází z střezený účastník, protože tam je to trošku jednodušší, ale ty"
+    },
+    {
+      "start": 1587.99,
+      "text": "dopady vlastně extrémní budou právě v tom trestním řízení, že tam se to nejvíc objeví"
+    },
+    {
+      "start": 1592.23,
+      "text": "a já vždycky to, a říkám to opravdu teda smrtelně vážně, že situaci, kdy prvně"
+    },
+    {
+      "start": 1596.23,
+      "text": "člověk bude odsouzené v důsledku jako z falšovaných důkazů a jedno je si nástrojem a"
+    },
+    {
+      "start": 1600.31,
+      "text": "je, nebo něčím jiným, tak teprve se to začne řešit. A já my vlastně I"
+    },
+    {
+      "start": 1604.115,
+      "text": "v tom našem centru jsme se snažili tomuhle vyhnout jako, vyhnout se tomu, aby k"
+    },
+    {
+      "start": 1607.5549,
+      "text": "tomu vůbec jako došlo. To znamená, jako upozorňovat na to nějakým způsobem jako říkat, že,"
+    },
+    {
+      "start": 1613.395,
+      "text": "že minimálně ty soudci, kteří s tím přicházejí do styku, tak aby si uvědomili, že"
+    },
+    {
+      "start": 1618.47,
+      "text": "10 problém vůbec jako existuje, protože v tom, v té justice je prvotní problém v"
+    },
+    {
+      "start": 1623.19,
+      "text": "tom, jak už jsem říkal, což je přirozená vlastnost té justice, ta konzervativnost, tak tím,"
+    },
+    {
+      "start": 1628.07,
+      "text": "s tím souvisí I určitá, jako použili pojem zaostalost, tak tím myslím technologickou zaostalost, což"
+    },
+    {
+      "start": 1635.885,
+      "text": "je jako obrana před tím světem vy vnějším, jo, což je správně, systémově, ale nese,"
+    },
+    {
+      "start": 1640.9249,
+      "text": "jestli to s sebou tyhle problémy. To znamená, ty soudci jsou furt zvyklí a paradoxně"
+    },
+    {
+      "start": 1645.9,
+      "text": "I v tom dnešním digitzovaným světě, tak vlastně vy to pošlete mailem, nebo datovou zprávou"
+    },
+    {
+      "start": 1651.26,
+      "text": "a 10 soud to vytiskneš, že jo, 10 papír, protože prostě je 10 svět jako,"
+    },
+    {
+      "start": 1656.38,
+      "text": "jako, 10 svět je papírový, není jako virtuální digitalizované, je papírový. A ty soudci se"
+    },
+    {
+      "start": 1662.815,
+      "text": "musí vlastně jako přepnout v tom vnitřním uvažování, v tom svém vnitřním světě, že už"
+    },
+    {
+      "start": 1668.095,
+      "text": "to jako je jinak a ne to, co drží v ruce, že je vždycky pravda."
+    },
+    {
+      "start": 1671.32,
+      "text": "Pokud to neudělají, tak to bude mít tenhle dopady, o kterých se bavíme, a ty"
+    },
+    {
+      "start": 1674.6799,
+      "text": "dopady budou negativní. A tam asi to vlastně není jenom o těch soucích, ale I"
+    },
+    {
+      "start": 1680.6799,
+      "text": "o té legislativě, tam asi budou potřeba nějaký legititivně změny, aby se to nějak rozhýbalo,"
+    },
+    {
+      "start": 1688.285,
+      "text": "jak jsou na tom ty politici, jako mají tam tohleto před sebou, jako vidí to"
+    },
+    {
+      "start": 1693.405,
+      "text": "jako problém, nebo? Pokud se týká vlastně těch legislativních úprav jako nebo nutností legislativních úprav,"
+    },
+    {
+      "start": 1700.045,
+      "text": "tak tam jsou zase dva pohledy, že jo. Jeden je pohled takový ty, který se"
+    },
+    {
+      "start": 1703.41,
+      "text": "týká toho procesu před soudy. Tam si myslím, že zas, pardon, tam si myslím, že"
+    },
+    {
+      "start": 1709.65,
+      "text": "ty zásadní změny jako být ani nemusí, že my si vystačíme, co už vlastně dneska"
+    },
+    {
+      "start": 1715.01,
+      "text": "používáme z hlediska těch předpisů, procesní předpisů. A pokud se ptáte na to, jestli to"
+    },
+    {
+      "start": 1721.6951,
+      "text": "řeší politici, no, tak ty většinou řeší to, co je jako akutní. To znamená řeší"
+    },
+    {
+      "start": 1725.455,
+      "text": "třeba zneužívání fotek pro,"
+    },
+    {
+      "start": 1730.82,
+      "text": "řekl, příklad, fotka pana prezidenta, nebo pana předsedy vlády, kteří nabízí investiční produkt na stáří,"
+    },
+    {
+      "start": 1736.58,
+      "text": "že jo, určitě výhodné. Říká to, že jako jak dobře investovalo od té doby, nemuselo"
+    },
+    {
+      "start": 1741.3,
+      "text": "pracovat, je jedno, kdo to je z těch politiků. Takže tohle zneužívání, to znamená těch"
+    },
+    {
+      "start": 1745.585,
+      "text": "osobních práv, nebo osobnostních práv, ale řekl bych, že pokud se týká té úpravy jako"
+    },
+    {
+      "start": 1752.705,
+      "text": "řízení před soudy, tak můj názor je, že zásadně tomu nic nechybí, ale, a to"
+    },
+    {
+      "start": 1759.93,
+      "text": "o tom už jsem mluvil o té prevenci, tak bych tam dala určitá ustanovení, která"
+    },
+    {
+      "start": 1763.77,
+      "text": "by jako preventivně říkala, tohle se nemá dělat. Já vím, že to zní možná jako"
+    },
+    {
+      "start": 1768.25,
+      "text": "naivní představa, ale ono ta prevence mnoha připadá funguje víc než ta represe, jo, protože"
+    },
+    {
+      "start": 1772.17,
+      "text": "to represe je vždycky expost, ta prevence jaksi jako dopředu. To znamená, třeba to ustanovení,"
+    },
+    {
+      "start": 1778.255,
+      "text": "který je v některých státech v okolí. Našel jsem to do Singapuru, mám pocit, že"
+    },
+    {
+      "start": 1784.815,
+      "text": "to je I ve Spojených státech, teď si úplně nejsem, tam je to úprava stát,"
+    },
+    {
+      "start": 1787.7749,
+      "text": "takže támhle to je každému stát jinak, ale třeba taková ta úprava použiješli nástroj umělé"
+    },
+    {
+      "start": 1794.15,
+      "text": "inteligence na důkaz, který předkládá soudu a neřekneš to tomu soudu, jestli to použil, tak"
+    },
+    {
+      "start": 1798.95,
+      "text": "automaticky 10 důkaz je proti tobě, Jo. Což není vlastně něco, co by bylo moc"
+    },
+    {
+      "start": 1803.6849,
+      "text": "komplikovaný. Prostě pokud se při tom řízení jako zjistí, že tomu soudu byl předložen důkaz"
+    },
+    {
+      "start": 1809.845,
+      "text": "a nebylo, nebyl 10 soud upozorněn na to, že 10 důkaz byl ovlivněn a je"
+    },
+    {
+      "start": 1814.485,
+      "text": "jedno, jestli pozitivně nebo negativně, nástroj umělý inteligence, tak se prostě a priori to má"
+    },
+    {
+      "start": 1819.7899,
+      "text": "za to, že to je špatně a použije se to proti tomu člověku, který to,"
+    },
+    {
+      "start": 1823.95,
+      "text": "jako použiž, který to vlastně tomu soudu neřekl. A to, ta jako svým způsobem prevence,"
+    },
+    {
+      "start": 1828.99,
+      "text": "tak má obrovské dopad, protože tím vlastně I 10 důkaz, který by byl jako potřebný"
+    },
+    {
+      "start": 1833.325,
+      "text": "pro to řízení, může úplně jako zhhat použití pro toho člověka, kterého předložil, jo. Takže"
+    },
+    {
+      "start": 1838.285,
+      "text": "když budete mít jednu kupní smlouvu a že nic jiného mít v ruce nebudete jako"
+    },
+    {
+      "start": 1842.0449,
+      "text": "důkaz, tak to pro vás bude mít extrémní dopad na to řízení a tudíž jako"
+    },
+    {
+      "start": 1845.965,
+      "text": "ty advokát, jako 10 advokátní stav bude opatrnější, ti účastníci budou opatrnější a pokud mluvím"
+    },
+    {
+      "start": 1852.97,
+      "text": "o advokátech, tak samozřejmě tam jako nepředpoklápokládám, že by to děláte advokát, ale ono mu"
+    },
+    {
+      "start": 1857.37,
+      "text": "10 klient může to 10 listinu přeložit, už upraveno, 10 advokát to vlastně musí vědět,"
+    },
+    {
+      "start": 1862.115,
+      "text": "Takže ty právní řády některých okolních států, kteří už s tím mají historicky nějakou zkušenost,"
+    },
+    {
+      "start": 1867.795,
+      "text": "což jsou většinou ty rozvinutější státy, alala, Spojené státy, tak ty úpravy mají. Mají I"
+    },
+    {
+      "start": 1875.87,
+      "text": "ve vztahu třeba karvokátům, kdy v některých těch státech, které jsou součástí Spoj I států"
+    },
+    {
+      "start": 1883.63,
+      "text": "amerických, tak tam sebe mají konkrétně sankce vůči advokátům. To znamená, pokud 10 advokát tohle"
+    },
+    {
+      "start": 1890.585,
+      "text": "udělá, to znamená, předloží něco, co bylo zfalšováno, nazýváme to pracovně líp fake, tak pokud"
+    },
+    {
+      "start": 1895.945,
+      "text": "to tady předloží, tak třeba některé ty tresty, které byly ukládány, jsou skutečně až možná"
+    },
+    {
+      "start": 1901.3049,
+      "text": "jako úsměvné, úsměvné na tu naši, na to naše jako evropské prostředí, že třeba se"
+    },
+    {
+      "start": 1907.6,
+      "text": "musí jako omlouvat v televizi, nebo to musí zveřejnit na svých webových stránkách, nebo musí"
+    },
+    {
+      "start": 1912.1599,
+      "text": "jít na školení o etice, jo. Takže ty soudy, protože tam o tom rozhodují soudy"
+    },
+    {
+      "start": 1916.3999,
+      "text": "o těchhle trestech, tak vlastně de facto ty soudy v některých případech jsou jako z"
+    },
+    {
+      "start": 1920.145,
+      "text": "našeho pohledu jako úsměvné, ale funguje to, jo. To znamená to, že 10 advokát, který"
+    },
+    {
+      "start": 1925.985,
+      "text": "zneužije a vyrobí 10 Deepfakx a přípfakx a předložiho soudu, jde potom na školení etice"
+    },
+    {
+      "start": 1932.45,
+      "text": "to asi v té komunitě jako vyvolá spíš jako takový jako negativní konotace ve vztahu"
+    },
+    {
+      "start": 1937.09,
+      "text": "k němu, že jo. To znamená, možná někdy jako takový 10 na první pohled úsměvné"
+    },
+    {
+      "start": 1941.33,
+      "text": "opatření mají větší efekt než jako přísná oprava, že dostaneš 100 milionů pokuty za to,"
+    },
+    {
+      "start": 1946.5299,
+      "text": "že to uděláš, protože to si myslím, že nefunguje. Rozumím. Já bych se chtěl podívat"
+    },
+    {
+      "start": 1951.1549,
+      "text": "ještě na jedno téma, když jsme nakousli ty Spojené státy, tam už teďka jsou specializované"
+    },
+    {
+      "start": 1956.355,
+      "text": "nástroje typu třeba harwiy atd. Atd. Které míří přesně tam, kde byste zmínil, že to"
+    },
+    {
+      "start": 1961.235,
+      "text": "vlastně pomáhá a jste za to rád. Rešeše, analýza Judikatury, Rešesdenců atd. Nemří to v"
+    },
+    {
+      "start": 1967.79,
+      "text": "tenhleten moment na nějaký nahrazení soudců, nebo soudního rozhodování. Nicméně a teď ta moje otázka"
+    },
+    {
+      "start": 1973.71,
+      "text": "má dvě části, nenabourá to za A nějaký byznysovo ekonomický model té právní činy jako"
+    },
+    {
+      "start": 1981.0651,
+      "text": "takový a zároveň té personální, co tím myslím, jo. Dneska 10 systém postavený na účtovat,"
+    },
+    {
+      "start": 1986.265,
+      "text": "na práci nějakých juniorů, třeba u těch advokátů a úččtování hodinový sazby, to je 10"
+    },
+    {
+      "start": 1991.61,
+      "text": "byznysovou ekonomický model, což tohle může velice snadno nahradit právě umělá inteligence a druhá věc,"
+    },
+    {
+      "start": 1999.37,
+      "text": "kde získáme teda ty seniorní právní bez toho, aniž by si tím prošli ty juniní,"
+    },
+    {
+      "start": 2003.895,
+      "text": "což je ta personální rovnám. Jak se na to koukáte vy? Obě dvě roviny jsou"
+    },
+    {
+      "start": 2008.6951,
+      "text": "problém. Já musím říct, že to mám tu informaci jako přeneseně, protože samozřejmě u soudu"
+    },
+    {
+      "start": 2013.015,
+      "text": "my neřešíme otázku jako toho korporátu, když to řeknu, právnického, ale můžu říct informace, který"
+    },
+    {
+      "start": 2020.45,
+      "text": "vlastně jsem získal na nějaké konferenci, kde vystudovali velké advokátní kanceláře a právě tohle tam"
+    },
+    {
+      "start": 2024.93,
+      "text": "přešli, jo. Takže ty závěry jejich a to citu jako v podstatě jejich slova v"
+    },
+    {
+      "start": 2028.61,
+      "text": "nějakém zkrácený verzi, podle těch advokátů to primárně zasáhne ty střední advokátní kanceláře, tady ta"
+    },
+    {
+      "start": 2036.465,
+      "text": "změna technologická, protože ty velký si zaplatí ty nové modely a ty malý, to znamená,"
+    },
+    {
+      "start": 2042.385,
+      "text": "takový individuální advokát, 10 má osobní vztah k tomu klientovi. Vět většině připojit tam osobní"
+    },
+    {
+      "start": 2046.7819,
+      "text": "vztah, takže tam se ho to moc jako nedotkne, ale dotkne se to vlastně těch"
+    },
+    {
+      "start": 2051.05,
+      "text": "advokátních kanceláří, nebo zveřejžení advokátů, kteří nebudou mít peníze na to, aby si pořídili ty"
+    },
+    {
+      "start": 2056.01,
+      "text": "drahý sofistikovaný právní modely, který by využívali pro tu práci a mohli je dá dále"
+    },
+    {
+      "start": 2061.3152,
+      "text": "účtovat. A naopak tam je už jako menší vztah k tomu klientovi jako osobě, jo."
+    },
+    {
+      "start": 2065.875,
+      "text": "To znamená vlastně paradoxně zase, když to řeknu v tom přenesen z toho smyslu nejohroženější"
+    },
+    {
+      "start": 2069.955,
+      "text": "je ta střední třída. Jako s těmi technologickými změny je vždycky nejohroženější ta střední třída,"
+    },
+    {
+      "start": 2075.33,
+      "text": "protože ty bohatý kanceláře si prostě koupit třeba to harvy, jako kterým jste mluvil, což"
+    },
+    {
+      "start": 2079.49,
+      "text": "je opravdu jako špičkový systém určený vyloženě teda pro advokátní."
+    },
+    {
+      "start": 2084.85,
+      "text": "A tím pádem získají tu konkurenční výhodu a ty malé, ale si to nekoupí, protože"
+    },
+    {
+      "start": 2088.885,
+      "text": "to je extrémně drahý. To znamená, to předplatné je drahý, takže 10 advokát, který bude"
+    },
+    {
+      "start": 2094.245,
+      "text": "žít vlastně jako z těch normálních věcí, nebude mít tu korporátentně klientelu,"
+    },
+    {
+      "start": 2101.1301,
+      "text": "tak vlastně de facto si to podle mě nemůže zaplatit. Ale to je můj názor,"
+    },
+    {
+      "start": 2104.09,
+      "text": "jo. No a pokud se týká té personální otázky, no tak u té personální otázky,"
+    },
+    {
+      "start": 2111.77,
+      "text": "to je skutečně jako problém jako podle mě zásadní, protože ono to netýkáanou advokát, ono"
+    },
+    {
+      "start": 2116.01,
+      "text": "se to týká těch soudů. Prostě pokud tam nebude 10 Junior, tak z něj nikdy"
+    },
+    {
+      "start": 2120.125,
+      "text": "nevyroste 10 senior, jako teď myslím z hlediska toho postavení v té firmě, v tom,"
+    },
+    {
+      "start": 2124.605,
+      "text": "v tom soudu. No a my vlastně jako chceme nahrazovat ty juni, protože ta jejich"
+    },
+    {
+      "start": 2130.045,
+      "text": "práce je levná a je lehce nenahraditel těmi novými nástroji, ale teď je otázka, co"
+    },
+    {
+      "start": 2135.48,
+      "text": "s tím jako dál? To znamená, jaký bude to řešení, které bude spočívat, jako co"
+    },
+    {
+      "start": 2140.6802,
+      "text": "budou teda dělat ty juniři? Oni se vlastně naučí nejvíc na té relativně manuální práci,"
+    },
+    {
+      "start": 2145.835,
+      "text": "že jo, na té, já tomu říkám stání u kopírky, kde prostě to, a teď"
+    },
+    {
+      "start": 2150.475,
+      "text": "to zase není hadlivý kontext, ale je to o tom, že u té kopy se"
+    },
+    {
+      "start": 2153.675,
+      "text": "rozzím vždycky nejvíc věcí, že jo, jako to je známá věc, že kuchyňce a u"
+    },
+    {
+      "start": 2157.2751,
+      "text": "kopírky se rozzím nejvíc. A ono to opravdu tak je v tom životě, takže jako"
+    },
+    {
+      "start": 2162.9102,
+      "text": "každý, kdo začíná a začíná v nějaké firmě, nebo v nějaké větší korporaci, tak víš,"
+    },
+    {
+      "start": 2166.9102,
+      "text": "že jako tam to jsou zdroje těch dat, nejsou jako v tom počítače, ale u"
+    },
+    {
+      "start": 2170.27,
+      "text": "té kopírky, anebo u té kuchyňce. Takže 10 Junior to je důležitý I pro chod"
+    },
+    {
+      "start": 2175.395,
+      "text": "toho celku. No, ale otázka je, že si myslím, že ty lidi se budou muset"
+    },
+    {
+      "start": 2180.2751,
+      "text": "jako přeorientovat, a to je spíš otázka těch zaměstnavatelů než těch zaměstnanců, přeorientovat na jiný"
+    },
+    {
+      "start": 2186.3901,
+      "text": "způsob jako výchovy těch nových garrů, jo. Protože dneska to je prostě tak, že se"
+    },
+    {
+      "start": 2191.27,
+      "text": "předpokládá, že já vyrůstáám na tom, že dělám tu nejmíň, nejmíň jako náročnou práci. U"
+    },
+    {
+      "start": 2196.4702,
+      "text": "mnoha případech ta práce neodpovídá ani ty kvalifikaci, a věřit"
+    },
+    {
+      "start": 2202.985,
+      "text": "a my si prostě musíme zvyknout, že to bude jako jinak. Týká se to, jak"
+    },
+    {
+      "start": 2206.665,
+      "text": "ty advokát je, tak se to týká justice a pravděpodobně to bude tak, že ty,"
+    },
+    {
+      "start": 2211.22,
+      "text": "naopak ty senioři budou muset věnovat víc úsilí výchově těch juniorů. Dneska to nedělají, protože"
+    },
+    {
+      "start": 2217.3,
+      "text": "to nahradí vlastně ta průprava jako, jo, mechanická svým způsobem. A já si myslím, že"
+    },
+    {
+      "start": 2222.4202,
+      "text": "prostě bez toho aniž by ty senioři se vrátili ke strohuům z pohádky a začali"
+    },
+    {
+      "start": 2227.945,
+      "text": "se věnovat ty juniorům, což se dlouhodobě už neděje. Neděje se to ve velkých korporacích"
+    },
+    {
+      "start": 2233.225,
+      "text": "vůbec a vlastně v justice taky minimálně, protože když si vezmete, že soudce byť projde"
+    },
+    {
+      "start": 2238.3398,
+      "text": "nějakou přípravou, která je zákonem předepsána, tak vlastně ta jeho výchova končí tím okamžikem, kdy"
+    },
+    {
+      "start": 2244.02,
+      "text": "je jmenován soudcem. To znamená, 10 člověk je začínající, předpokládá se, že má nějakou kvalifikaci,"
+    },
+    {
+      "start": 2249.7,
+      "text": "má nějakou předpřípravu, když to řeknu, ale vlastně 10 den, kdy vstoupit do té jednací"
+    },
+    {
+      "start": 2255.665,
+      "text": "síně, tak se má za to, že dělá úplně všechno a že to dělá jako"
+    },
+    {
+      "start": 2259.105,
+      "text": "na 100 velice kvalitně, ale to přece nemůže tak někdy být, jo. To znamená, už"
+    },
+    {
+      "start": 2263.425,
+      "text": "tady ta představa jako je, je špatná. No a pak je otázka, jestli se nevrátit"
+    },
+    {
+      "start": 2267.97,
+      "text": "jako do nějakého toho mentorského systému, jo, jestli z těch starých psů, jak se tomu"
+    },
+    {
+      "start": 2273.09,
+      "text": "říkalo pracovně, by se neměli státy mentoři těch začínajících a nevěnovat se jim opravdu nějaké"
+    },
+    {
+      "start": 2280.37,
+      "text": "systémové bázi. Rozumím. Zajímavá myšlenka to nám zatím nikdo neřekl, že bychom to udělali takhle"
+    },
+    {
+      "start": 2287.0852,
+      "text": "obráceně. No, většinou jsem zatím slyšel, že, protože to se netýká evidentně jenom práva, ale"
+    },
+    {
+      "start": 2296.38,
+      "text": "víme, že se to týká třeba v první řadě teďkon programátorů a developerů juniorních, tak"
+    },
+    {
+      "start": 2305.18,
+      "text": "hodně se mluví o různým takovémto formátu toho dualina, jo, že jak se trénuje ta"
+    },
+    {
+      "start": 2310.455,
+      "text": "angličtina, nebo šachy, takže vlastně člověk bude trénovat jakoukoliv jinou práci, bude v tom vlastně"
+    },
+    {
+      "start": 2318.135,
+      "text": "tou gamfikací se v tom zlepšovat. No to možná funguje v těch technických profesí, tam"
+    },
+    {
+      "start": 2324.33,
+      "text": "to asi jde, ale já jsem jako skeptik u těch profesí, kde to je na"
+    },
+    {
+      "start": 2328.49,
+      "text": "styku jako s tím člověkem, jo, protože vemte si, že u toho soudu, ono se"
+    },
+    {
+      "start": 2332.7302,
+      "text": "to nezdá, ale v mnoha případech spíš je to taková jako částečně sociálně služba, protože"
+    },
+    {
+      "start": 2338.095,
+      "text": "jako ty lidi, pokud jsou ve sporu a přijdou k tomu soudu, tak čím je"
+    },
+    {
+      "start": 2343.615,
+      "text": "přesvědčí 10 soudce? Já si myslím, že ani takhle je tou právně argumentací, ale že"
+    },
+    {
+      "start": 2348.415,
+      "text": "je přesvědčí spíš s tím, s tím přístupem k věci. To znamená, on je přístup,"
+    },
+    {
+      "start": 2352.095,
+      "text": "jakože, že mají pocit, že ty věci rozumí, že o tom rozhodl jako spravedlivě a"
+    },
+    {
+      "start": 2357.93,
+      "text": "pochybil o tom, že 10 jako běžný obyvatel, který se ocitné předtím, jsou v tom,"
+    },
+    {
+      "start": 2361.85,
+      "text": "se rámci toho soukolí, toho soudního řízení, že vlastně nějakým způsobem jako je schopen posoudit,"
+    },
+    {
+      "start": 2366.885,
+      "text": "jestli 10 soud použil správné rozhodnutí Ústavního soudu, jo. Prostě to je pocitová záležitost, ale"
+    },
+    {
+      "start": 2372.085,
+      "text": "ona je důležitá ta pocitová záležitost, protože ta správnost není tvořena jenom těmi písemnými rozsudky,"
+    },
+    {
+      "start": 2377.98,
+      "text": "ale vy, když přijdete k tomu soudu a 10 soud se k vám bude chovat"
+    },
+    {
+      "start": 2382.14,
+      "text": "neslušně, nevkusně, bude, já nevím, se to říká štěkat na toho člověka, prostě přestanou tam"
+    },
+    {
+      "start": 2389.82,
+      "text": "fungovat takový ty interakce lidské běžné, tak si myslím, že ať 10 výsledek bude sebekvalitnější"
+    },
+    {
+      "start": 2394.575,
+      "text": "za dneska práva, tak 10 pocit, 10 člověk nebude mít pocit spravedlnosti. A v tom"
+    },
+    {
+      "start": 2399.375,
+      "text": "soudním řízení je podstatný 10 pocit spravedlnosti, to právo je až 10 nástroj, který k"
+    },
+    {
+      "start": 2403.8699,
+      "text": "tomu jako směřuje, jo. To znamená, primárně jde o to, aby ty,"
+    },
+    {
+      "start": 2409.47,
+      "text": "ty soudci měli jako empatii těm lidem, že jo. Ať jsou jim sympatický, nebo nejsou"
+    },
+    {
+      "start": 2415.15,
+      "text": "sympatický, to je prostě jako jejich práce. Takže jako tohle hraje zásadní roli. Ta odbornost"
+    },
+    {
+      "start": 2420.715,
+      "text": "je předpoklad. My trošku jsme se podle mě trošku přesunuli jako do toho, že dáváme"
+    },
+    {
+      "start": 2425.9949,
+      "text": "moc té odbornosti a zapomínáme na to, že zároveň jsme ještě lidi. A to si"
+    },
+    {
+      "start": 2429.85,
+      "text": "myslím, že třeba v té justice je problém, jo. To justice je to problém, protože"
+    },
+    {
+      "start": 2433.4502,
+      "text": "ti lidé, teď myslím, ti účastníci toho řízení, to vnímají vlastně potom z toho pohledu"
+    },
+    {
+      "start": 2438.81,
+      "text": "jako lidského, nevnímají to, že to rozhodnutí bylo kvalitní, že to rozhodnutí bylo vycizelováno všechny"
+    },
+    {
+      "start": 2444.215,
+      "text": "rozhodnutí evropských soudů. To si myslím, že to většinou lidé jako nezajímá. Samozřejmě zajímá to"
+    },
+    {
+      "start": 2449.015,
+      "text": "v korporátch sporech, ale v těch běžných spor, občanských spor si myslím, že ne. Tam"
+    },
+    {
+      "start": 2453.815,
+      "text": "10 pocit dělá 10 dojem z toho soudce a 10 dojem je většinou jako lidský,"
+    },
+    {
+      "start": 2457.975,
+      "text": "ne odborný. Protože 10, když se rozvádíte, tak máte pocit, že jako na 10 soudce,"
+    },
+    {
+      "start": 2464.99,
+      "text": "když to bude dáma, tak samozřejmě vždycky na, všichni si mysleli napovídá ty manželcece, že"
+    },
+    {
+      "start": 2469.1501,
+      "text": "jo, když to bude pán, takže pánovi A tohle s tím se musí 10 soudce"
+    },
+    {
+      "start": 2473.2449,
+      "text": "vypořádat. To, jestli jako to manželství rozvedl zdůvodnědně, nebo nedůdně, to je jiná věc, I"
+    },
+    {
+      "start": 2478.525,
+      "text": "když, tady když už jsme u toho, tak si myslím, že státu jako ani není"
+    },
+    {
+      "start": 2481.7249,
+      "text": "nic, tak moc do toho, jestli ti lidé spolu chtějí být, nebo nechtějí být. To"
+    },
+    {
+      "start": 2484.685,
+      "text": "je trošku takový přežitek z doby minulé, který by se měl taky odstranit, ale tím"
+    },
+    {
+      "start": 2489.75,
+      "text": "jenom chci říct, že je to, ta správnost není dána jenom tou jako odborností, ale"
+    },
+    {
+      "start": 2497.03,
+      "text": "I tím přístupem k věci. My se líbí, že jako u podobných témat, který tady"
+    },
+    {
+      "start": 2502.2852,
+      "text": "řešíme, ať už je technický nebo jiný, jsme, I když se bavíme o umělé inteligenci"
+    },
+    {
+      "start": 2506.445,
+      "text": "skončili víc u té lidské stránky než u té technologii samotný, což je sympatické na"
+    },
+    {
+      "start": 2512.84,
+      "text": "tom vašem projektu, že vy vlastně nechcete hastem požádal, snažíte se o nějakou prevenci, což"
+    },
+    {
+      "start": 2517.4,
+      "text": "mě přivádí možná k poslední otázce. Mezi vašimi kolegy soudci. Setkal jste se, nebo můžete"
+    },
+    {
+      "start": 2523.88,
+      "text": "zmínit nějakej mýtus, který oni mají kolem umělý inteligenci, tady třeba často zmiňují a vás"
+    },
+    {
+      "start": 2529.195,
+      "text": "překvapil, ať už je to jednoduchý, odmítání tý technologie. Hele, já chápu, je super se"
+    },
+    {
+      "start": 2535.275,
+      "text": "o to snaží, ale nás někdy neovlivní jako, řekněme, strom, říkat, no, jako nevím, možná"
+    },
+    {
+      "start": 2540.5598,
+      "text": "jo, možná ne, jo, spíš jo, tak jestli je tam něco, co vás třeba překvapilo"
+    },
+    {
+      "start": 2545.2,
+      "text": "při konverzaci s kolegy, co byste dát zmínil? No, on to byl vlastně I důvod,"
+    },
+    {
+      "start": 2550.3198,
+      "text": "proč jsme založili to centrum, protože já, když jsem začal mít takové první pochybnosti a"
+    },
+    {
+      "start": 2555.295,
+      "text": "to už já nevím třeba dva roky dozadu, o tom, jestli bychom nějakým způsobem to"
+    },
+    {
+      "start": 2559.295,
+      "text": "neměli začít řešit, tak jsem samozřejmě s těmi kolegy chodil a od některých jsem se"
+    },
+    {
+      "start": 2562.815,
+      "text": "dozvěděl větu, která byla důvodem pro to, proč jsem to začala potom dělat celé. A"
+    },
+    {
+      "start": 2567.47,
+      "text": "to bylo to, jakože my řekli, my to poznáme. A teď jsme se bavili o"
+    },
+    {
+      "start": 2571.47,
+      "text": "těch Deep fakekách, že jo. A já jsem jako v tu chvíli jsem pochopil, že"
+    },
+    {
+      "start": 2574.4302,
+      "text": "je něco úplně špatně a že je potřeba to jako zásadním způsobem změnit, protože jinak"
+    },
+    {
+      "start": 2580.045,
+      "text": "to nedopadne dobře, jo. Takže vlastně I 10 důvod, proč jsem třeba dneska tady a"
+    },
+    {
+      "start": 2584.2048,
+      "text": "proč už dva roky něco s tím děláme a snažíme se na to upozorňovat, byla"
+    },
+    {
+      "start": 2588.605,
+      "text": "vlastně ta prostá věta někde při obědě, při zpracování řízsku na talíři, která spočívá vlastně"
+    },
+    {
+      "start": 2594.27,
+      "text": "v tom, kdy já jsem jako říkal, prosím vás, jako co vy s tím budete"
+    },
+    {
+      "start": 2597.15,
+      "text": "dělat až třeba v tom trestním řízení, nebo v civilním řízení se ocitnete před tímhle"
+    },
+    {
+      "start": 2602.19,
+      "text": "jako problémem a jak ho jako vyřešíte, jo, protože jsme se snažil jako o tom"
+    },
+    {
+      "start": 2606.35,
+      "text": "diskutovat. No a v podstatě ta odpověď byla tadyta a to musím říct, že ne,"
+    },
+    {
+      "start": 2610.165,
+      "text": "že mě to vyděsilo, to já jsem to jako částečně předpokládal, ale spíš mě vyděsilo"
+    },
+    {
+      "start": 2615.605,
+      "text": "to, že vlastně jsme na tom všichni stejně. To znamená, že jsme všichni na tom"
+    },
+    {
+      "start": 2618.725,
+      "text": "stejně špatně a že 10 výsledek bude pravděpodobně, když se s tím nic nebude zásadním"
+    },
+    {
+      "start": 2624.6,
+      "text": "způsobem, je to zásadním způsobem dělat, takže 10 výsledek bude negativní. To znamená, že se"
+    },
+    {
+      "start": 2628.6802,
+      "text": "opravdu ocitneme ve světě, kdy to sklouzne buď pod úplné odmítání těch technologií, což je"
+    },
+    {
+      "start": 2635.0,
+      "text": "jedna špatná varianta, anebo druhá špatná varianta, že budeme úplně věřit těm technologiím. Ale ono"
+    },
+    {
+      "start": 2640.815,
+      "text": "ta pravda je jako vždycky někde uprostřed. Super."
+    },
+    {
+      "start": 2645.695,
+      "text": "Moc děkuju, že jste dorazil za skvělou debatu otevřený vzhled do"
+    },
+    {
+      "start": 2650.83,
+      "text": "problematiky práva, umělý inteligence a soudnictví, moc zajímavý. A díky za vaší, za vaší práci,"
+    },
+    {
+      "start": 2656.03,
+      "text": "protože to je skvělé. Ocenění si určitě zasloužíte. Perfektní, tak jo, my děkujeme, že jste"
+    },
+    {
+      "start": 2662.0283,
+      "text": "se na nás koukali, uvidíme se zase u dalšího dílu. Mějte se hezky a za"
+    },
+    {
+      "start": 2667.1484,
+      "text": "mě ahoj. Ahoj, mějte se. Ahoj."
+    }
+  ],
+  "analysis": {
+    "chapters": [
+      {
+        "title": "Úvod a představení hosta Romana Horáčka",
+        "start_time": 0.32
+      },
+      {
+        "title": "Představení centra Sandai a role AI v justici",
+        "start_time": 99.44
+      },
+      {
+        "title": "Využití ChatGPT soudci a rizika halucinací",
+        "start_time": 256.59
+      },
+      {
+        "title": "Odpovědnost soudce a automatizace jednoduchých sporů",
+        "start_time": 442.17
+      },
+      {
+        "title": "Hrozba Deepfakes a vyfabrikovaných důkazů",
+        "start_time": 844.77
+      },
+      {
+        "title": "Technické zajištění autenticity digitálních důkazů",
+        "start_time": 1141.67
+      },
+      {
+        "title": "Konzervatismus justice a legislativní výzvy",
+        "start_time": 1554.39
+      },
+      {
+        "title": "Dopad AI na právní byznys a vzdělávání juniorů",
+        "start_time": 1951.15
+      },
+      {
+        "title": "Lidský faktor, empatie a pocit spravedlnosti",
+        "start_time": 2324.33
+      },
+      {
+        "title": "Mýty o AI mezi soudci a závěrečné shrnutí",
+        "start_time": 2517.4
+      }
+    ],
+    "keywords": [
+      "umělá inteligence",
+      "justice",
+      "digitalizace",
+      "právo",
+      "Sandai",
+      "Roman Horáček",
+      "ChatGPT",
+      "Deepfake",
+      "dokazování",
+      "soudnictví",
+      "etika",
+      "legislativa",
+      "advokacie"
+    ]
+  }
+}

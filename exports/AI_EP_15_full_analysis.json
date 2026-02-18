@@ -1,0 +1,2306 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "V Googlu pochopili, že bez AI mohou přijít o všechno. Díky tomu teď v oblasti vedou",
+  "filename": "AI_EP_15_full.mp4",
+  "transcript": [
+    {
+      "start": 0.39999998,
+      "text": "Ahoj a vítejte u dalšího dílu našeho podcastu na 3AI, který je součástí studia vlny."
+    },
+    {
+      "start": 6.3199997,
+      "text": "Všechny naše díly a spoustu dalšího skvělého obsahu najdete na w.cuni.cz. Dneska tady se mnou"
+    },
+    {
+      "start": 12.4,
+      "text": "Alex. Ahoj. A není sám. Přišel za námi I Ivan kutil. Ahoj, ahoj. Díky za"
+    },
+    {
+      "start": 19.154999,
+      "text": "pozvání. Ahoj, vole"
+    },
+    {
+      "start": 22.115,
+      "text": "AI osobnost roku 2025 v kategorii vzdělávání. Gratulujeme. Díky moc. Díky Před teda bohužel nemám"
+    },
+    {
+      "start": 29.54,
+      "text": "sebou, ale vypadá stejně jako má Petra. Petra nám, to je minule přinesla. A svítí"
+    },
+    {
+      "start": 34.58,
+      "text": "krásně svítí pořád, takže Pořád svítí. Nejsou svítí, nejsou nějaké problémy s tím dobíjením z"
+    },
+    {
+      "start": 38.58,
+      "text": "toho solárodu. Nejsou, nejsou je fakt super, my jsme to pak chtěl slovo, takže jsem"
+    },
+    {
+      "start": 42.815,
+      "text": "s tím chodil po barech a svítil jsem v baru. To je perfektní. Hele, já"
+    },
+    {
+      "start": 48.815,
+      "text": "jsem si tady na tebe připravil takovou malou rešerši, pomocí uměly inteligence v rámci toho"
+    },
+    {
+      "start": 53.215,
+      "text": "úvodního představení. Takže pojďme si říct pár bodů, který si o tobě myslí, nebo myslí"
+    },
+    {
+      "start": 58.14,
+      "text": "si, že ví umělá inteligence. Tak svá mi to potvrdíš nebo vyvrátíš. Takže Ivan je"
+    },
+    {
+      "start": 63.739998,
+      "text": "spoluzakladadatel a technický ředitel firmy Apsatory, české technologické společnosti zaměřené na Google cloud AI řešení."
+    },
+    {
+      "start": 71.305,
+      "text": "Jo, to se sedí. Perfektní. A už během studií si evidentně na VŠE spolu zažil"
+    },
+    {
+      "start": 77.064995,
+      "text": "Google user Group a následně šlo vzniklo upsatory, to taky sedí? Jo, taky sedí. Perfektní."
+    },
+    {
+      "start": 82.345,
+      "text": "A poslední věc, Gratuluji patří k nejvýznamnějším odborníků na Google technologie v Česku, Google developer"
+    },
+    {
+      "start": 88.53,
+      "text": "Exper od roku 2013 a šampi Inenoveter pro Google cloud. Jediný čas tímto statusem. Jo"
+    },
+    {
+      "start": 96.005005,
+      "text": "a vlastně možná doživotní, protože Google 10 program otevřel a zase uzavřel, takže než do"
+    },
+    {
+      "start": 101.285,
+      "text": "toho stačilo stopy někdo další, takže to taková celoživotní funkce role."
+    },
+    {
+      "start": 108.97,
+      "text": "No, to je jen kvůli to běžela. Ne ne ne ne ne ne. Má různé"
+    },
+    {
+      "start": 112.649994,
+      "text": "globální programy a zkouší různé věci, takže toto byl jeden pokus, ale vlastně pak nakonec"
+    },
+    {
+      "start": 116.81,
+      "text": "si nechali 10 Google dealper expert, kde jsem od roku 2013, takže spídou touhle cestou"
+    },
+    {
+      "start": 121.61,
+      "text": "no. Perfektní. Dodává by si k tomu ještě něco, jakým třem bodu? Hele asi je"
+    },
+    {
+      "start": 126.045006,
+      "text": "tam všechno. Je zajímavé, že to docela by ty použil nějaký deepsearch, nějaký Gymina, něco"
+    },
+    {
+      "start": 132.125,
+      "text": "takového. Byla to konkrétně byl ChatGPT, ale nebyl to deepsearch. Super těch 30. Když dvojka"
+    },
+    {
+      "start": 138.79,
+      "text": "to byla myslím. Jo. Jo. Jo. Jo, jo, jako je to na tu přípravu si"
+    },
+    {
+      "start": 143.11,
+      "text": "myslím, že to je jako super a je tam asi všechno. Samozřejmě záleží, do jakého"
+    },
+    {
+      "start": 146.87,
+      "text": "detailu bychom šli, ale pokud bych se měl představit vlastně ve třech větách, tak bych"
+    },
+    {
+      "start": 150.755,
+      "text": "to možná neřekl líp. No tak já to pak pošlu, když to můžu možná. Já"
+    },
+    {
+      "start": 153.955,
+      "text": "jsem strávil. Ivan jako správný technologický inovátor přes AI řešení a Google přišel s poznámkovým"
+    },
+    {
+      "start": 160.755,
+      "text": "blokem v papíru, což je hezký."
+    },
+    {
+      "start": 164.69,
+      "text": "Pro prosím tě, ty nepoužíváš tablet nebo něco takového? Používám, já mám vlastně, poznámky mám"
+    },
+    {
+      "start": 169.33,
+      "text": "online, ale většinou mně se tou hlavou od nich strašně informací, takže já si pak"
+    },
+    {
+      "start": 174.61,
+      "text": "vždycky dávám třeba body, co k tomu by se chtěl dodat, takže to je důvod,"
+    },
+    {
+      "start": 178.505,
+      "text": "proč to jako tak mám. Spravu, když jsem skoro zapomněl psát, myslím v rukou. Občas"
+    },
+    {
+      "start": 182.66501,
+      "text": "se snažím něco napsat a zjistím, že vynechvám na písmenka nebo něco podél. No, ale"
+    },
+    {
+      "start": 187.30501,
+      "text": "já teda taky furt si dělám poznámky, je to takový hack vlastně. V té technologické"
+    },
+    {
+      "start": 193.59,
+      "text": "době se vrací zpátky. Hele, já tady mám první věc. My se dneska samozřejmě budeme"
+    },
+    {
+      "start": 198.35,
+      "text": "bavit hodně o tom Googlu logicky, protože tady máme. Strašně věcí nás zajímá, dostaneme se"
+    },
+    {
+      "start": 203.23,
+      "text": "k tomu, ale první věc, kterou tady mám poznamenanou, je, že vy jste vlastně Google"
+    },
+    {
+      "start": 208.45499,
+      "text": "cloud premiér partner a já jsem zjistil, že potenciálně, když je mi řekneš, že si"
+    },
+    {
+      "start": 214.215,
+      "text": "to pravda, že spatříte mezi top zhruba 1 partnerů jako globální na týhle úrovni. Když"
+    },
+    {
+      "start": 219.095,
+      "text": "my to je přiblizeno vlastně znamená nebo pro posluchače diváky, co si pod tím mají"
+    },
+    {
+      "start": 223.17,
+      "text": "představit, jestli je to nějaký prestižní klab? Jo, Google má nějaké 23 úrovně partnerství, o"
+    },
+    {
+      "start": 229.77,
+      "text": "které ty, když vstoupíš, tak potřebuješ splnit nějaké podmínky a na to, aby slyšel do"
+    },
+    {
+      "start": 233.85,
+      "text": "toho vyššího vlevo, tak musíš splnit přísnější podmínky, ty se počítají na úrovni velikosti týmu"
+    },
+    {
+      "start": 239.765,
+      "text": "a certifikovaných lidí, potom na úrovni třeba obratu. A vlastně když to splníš, tak Google"
+    },
+    {
+      "start": 244.405,
+      "text": "ti dát tady to partnerství. Abysme vlastně koukat na nějaký statistik, kolik těch partnerů na"
+    },
+    {
+      "start": 248.80501,
+      "text": "světě a kolik má nějaký tady to ocenění a vlastně vyšlo tady z toho, tady"
+    },
+    {
+      "start": 252.97,
+      "text": "ta část, zhruba se tady to jedno procento, to bylo někde před těmi třemi lety."
+    },
+    {
+      "start": 258.17,
+      "text": "Myslím si, že možná se to trochu změnilo, protože je víc partnerů, jiný to rozpoložení."
+    },
+    {
+      "start": 262.33002,
+      "text": "Každopádně, co možná dodává, co jako nového, tak my jsme vlastně letos získali specializaci na"
+    },
+    {
+      "start": 267.775,
+      "text": "Missionhnarning, protože Google těch partnerů má víc a tím, že má fakt jako 200 služeb"
+    },
+    {
+      "start": 272.17502,
+      "text": "od toho, že tam můžeš provozovat jako klasické databáze a infrastrukturu, tak mají samozřejmě I"
+    },
+    {
+      "start": 278.495,
+      "text": "věci kolem strojově učení. Na to ty jako zákazník, když si chceš vybrat nějakého partnera,"
+    },
+    {
+      "start": 283.82,
+      "text": "tak ledaš podle specializace a my jsme si vlastně letos udělali tu specializaci nebo, proč"
+    },
+    {
+      "start": 287.98,
+      "text": "jsme nějakým auditem, takže jsme ještě nově specializovaný na stroj učení, což vlastně dodává to,"
+    },
+    {
+      "start": 293.18,
+      "text": "že vlastně historicky nás tyhle ty věci bavili. A teďka na to máme 10 Temple,"
+    },
+    {
+      "start": 297.315,
+      "text": "že tady ta oblast nás jako zajímalo. Ok, hele spousta zajímavých věcí, spousta zajímavých certifikátů,"
+    },
+    {
+      "start": 302.035,
+      "text": "co to znamená pro běžnou firmu, teda potenciálně chce dvou vaše služby. Víš, jedna věc"
+    },
+    {
+      "start": 308.595,
+      "text": "je, že si tady přečteme Google cloud promít meet partner, ale co teď vlastně doporučuješ"
+    },
+    {
+      "start": 313.85,
+      "text": "svým klientům, abych kdo měli představu na úrovni té základní služby? Plno firem používá Google"
+    },
+    {
+      "start": 319.69,
+      "text": "a třeba neví, že by mohly mít partnera. Mě mě to začne horší, že třeba"
+    },
+    {
+      "start": 322.97,
+      "text": "používat Google a dni o tom jako nevědí. Každopádně potřebuješ, když používáš ty placené služby,"
+    },
+    {
+      "start": 328.375,
+      "text": "tak za to potřebuješ nějak způsobem platit Googlu a většina firem, když to jako nastavuje,"
+    },
+    {
+      "start": 332.45502,
+      "text": "tak se tam zadá nějakou kreditní kartu, svojí firemní atd. To známe. Teď to záleží"
+    },
+    {
+      "start": 337.96,
+      "text": "třeba na více místech, takže potom jej odejde, dohledávají faktury a vlastně nevědí, co kde"
+    },
+    {
+      "start": 341.70587,
+      "text": "jako platí. Taky známe, taky známe. Takže nevědí, že vlastně můžou platit přes nějakého partnera"
+    },
+    {
+      "start": 347.87997,
+      "text": "a 10 partner jim dodá to, že vlastně přes toho partner to platí, 10 partner"
+    },
+    {
+      "start": 352.065,
+      "text": "jim přidává nějakou přidanou hodnotu, což v našem případě, že jim vlastně pomáháme ty technologii"
+    },
+    {
+      "start": 357.345,
+      "text": "adaptovat, konzultovat, školíme jim a vlastně jim vysvětlujeme, že platí za služby, ale využívajíš to"
+    },
+    {
+      "start": 363.585,
+      "text": "třeba jenom 30, a 10 zbytek jako platí, ale nevyužívají. Takže my ji pomáháme vzdělávat"
+    },
+    {
+      "start": 368.0,
+      "text": "těmi věcmi, co mají a I těma věcmi, co přicházejí, protože těch novinek je hromada"
+    },
+    {
+      "start": 372.24002,
+      "text": "určitě víte, znáte. Takže pomáháme ty lidi kontinuálně učit a vlastně tohle to jim jako"
+    },
+    {
+      "start": 378.24002,
+      "text": "doručujeme, takže to je to, že jim vlastně pomáháme stíhat, aby tu vlastně to momo."
+    },
+    {
+      "start": 383.72498,
+      "text": "To momo."
+    },
+    {
+      "start": 386.685,
+      "text": "To, co tam ještě jako zajímavý je, že vlastně když třeba platíš, tak většinou to"
+    },
+    {
+      "start": 390.205,
+      "text": "platíš v Googlu a platíš to třeba do Irska. Možná dávám lepší je to třeba"
+    },
+    {
+      "start": 394.44498,
+      "text": "platí české firmě, která potom tady třeba odvádí daně a jsou spojené s tím nějaký"
+    },
+    {
+      "start": 398.94,
+      "text": "jiný služby, protože I další služby, nejen Google si můžeš kopii do toho lokálního partnera,"
+    },
+    {
+      "start": 402.94,
+      "text": "to spíš jako tip, že nad tímhletím se vás třeba nikdo jako ještě tolik nezamylí,"
+    },
+    {
+      "start": 407.9,
+      "text": "ale jako dávat to smysl. To je pravda, jsme byli řešili, jak podporujeme svými platbami"
+    },
+    {
+      "start": 412.995,
+      "text": "zahraniční giganty HyperSCaleresa všechny ty velké společností a takhle to zůstává tady aspoň Minimálně tak"
+    },
+    {
+      "start": 418.67502,
+      "text": "jako marže, kterou 10 partner jako my máme, tak my z toho pak financujeme náš"
+    },
+    {
+      "start": 422.435,
+      "text": "provoz a rozvoj to nám. My nejsme fokusované na to, že potřebujeme dodat nějaké projekty,"
+    },
+    {
+      "start": 427.62997,
+      "text": "ale když firmy přes nás platí Google, tak my jim potom pomáháme vlastně s tím"
+    },
+    {
+      "start": 432.34998,
+      "text": "jako rozvojem vlastně vlastně vydevidorokošky. Já bych ještě možná vrátil k trošku zpátky a ty"
+    },
+    {
+      "start": 439.685,
+      "text": "už jsi na tom vaše e založil Google, tak řekni, proč zrovna Google, proč ses"
+    },
+    {
+      "start": 445.205,
+      "text": "vybral Google? Je to kvůli tomu klajmu, don by ji evl? 10 klajmu už tam"
+    },
+    {
+      "start": 450.16498,
+      "text": "vyloženě není, ale neznamená to, že by teď Google byl evl. Každopádně Google byl a"
+    },
+    {
+      "start": 455.46,
+      "text": "je vlastně cool firma během studentských, vlastně během studií samozřejmě ještě víc, že to je"
+    },
+    {
+      "start": 460.58,
+      "text": "10 by stěnej zaměstnavatel a vlastně já jsem studoval na ČVUT, tam jsem měl jakoby"
+    },
+    {
+      "start": 464.65997,
+      "text": "10 tou technickou čas. Pak jsem šel jako na magistrá na vaše EEA vlastně na"
+    },
+    {
+      "start": 468.465,
+      "text": "nějakých přednáškách, který jdou víc třeba do té šířky než do té hloubky, tak my"
+    },
+    {
+      "start": 473.50497,
+      "text": "tam vlastně v uvozovkách otevřeli oči, že existuentský firmy, že pomáhají a vlastně v tom"
+    },
+    {
+      "start": 479.34497,
+      "text": "na jižních přednáškách jsme si vlastně všimli nebo jsme se učil o tom, jak vlastně"
+    },
+    {
+      "start": 483.65,
+      "text": "vzestup cloudových služeb, softwaru jako služby a vlastně jsme viděli, že jsou klasické firmy, ale"
+    },
+    {
+      "start": 488.13,
+      "text": "jsou I nově vznikající. A Google byl 10 nově vznikající, kterého všichni v uvozovkách v"
+    },
+    {
+      "start": 492.85,
+      "text": "té době ignorovali, protože ho brali, že prodávenou tu reklamu a zároveň to byla příležitost"
+    },
+    {
+      "start": 497.465,
+      "text": "18, protože trhju vlastně jako v začátcích. Takže ve třech lidech jsme to založili od"
+    },
+    {
+      "start": 502.425,
+      "text": "nuly bez nějakého externích investic až po to, kdy vlastně teďka máme víc lidí a"
+    },
+    {
+      "start": 507.225,
+      "text": "pomáháme I větším firmám. Perfektní. Hele, ty jsi zmiňoval, že Google samozřejmě poskytuje celou řadu"
+    },
+    {
+      "start": 513.01,
+      "text": "služeb, nižší stovky. My jsme podcast uměly inteligenci, takže v čem vidíš nějaký unikátní potenciální"
+    },
+    {
+      "start": 520.13,
+      "text": "přístup Googlu na té úrovni AI oproti konkurencicím, konkurenci, která samozřejmě je třeba ve formě"
+    },
+    {
+      "start": 527.945,
+      "text": "Microsoftu? Jo, já tam vidím nebo já jsem tam hodně jako hodně ponořený, takže ty"
+    },
+    {
+      "start": 532.865,
+      "text": "věci, co tam jakoby vidím, je, že Google je inženýrská firma, což vlastně jako na"
+    },
+    {
+      "start": 537.70996,
+      "text": "jednu stranu dobře, na jednu stranu vidíme to nikdy na těch jeho produktech, kdy ti"
+    },
+    {
+      "start": 540.99,
+      "text": "uživatelé říkají průtoku, tady dva produkty jsou podobné. Teď jako si říkáš, k čemu je"
+    },
+    {
+      "start": 545.07,
+      "text": "vlastně tohleto, ale vlastně jako technologicky to je fakt jako v filvkách Witiany, protože ty"
+    },
+    {
+      "start": 552.075,
+      "text": "základní výzkum, ty algoritmy, které jakoby vznikají, tak ty vznikají na základě nějaký vědeckéhoho přístupu"
+    },
+    {
+      "start": 557.755,
+      "text": "investic, rešerše, a to je třeba, když to jako ettion I z Olivnii, co máme"
+    },
+    {
+      "start": 563.515,
+      "text": "nějaký papaper z roku 2016 2016, 16 je vlastně, jak postavit tu architekturu těch transformuje"
+    },
+    {
+      "start": 570.49,
+      "text": "a na základě toho potom Open Jae je přisloč GPT si to tečko jeden transforer."
+    },
+    {
+      "start": 575.52997,
+      "text": "A vlastně tam podle těch technologií, které až potom někdo z venku si všimnul, to"
+    },
+    {
+      "start": 579.13,
+      "text": "je zajímavé, to by se dalo jako znetizovat. A u Google potom říká aha jasně,"
+    },
+    {
+      "start": 582.98505,
+      "text": "takže je mít taky nějak jako dostaneme, ale vlastně už to vypadá, že je 10"
+    },
+    {
+      "start": 586.10504,
+      "text": "jako pozdější, že teď jako dohání Open AI a ono s tím jako frameworkkem, SŠ"
+    },
+    {
+      "start": 590.66504,
+      "text": "jako ptajíprem technologií, jako přišel jako první. A takhle to je vidět na všech těch"
+    },
+    {
+      "start": 595.63,
+      "text": "jako vrstvách. Typicky když se podíváte na 10 jako věc, nejen toho softwaru a třeba"
+    },
+    {
+      "start": 600.82996,
+      "text": "ty infrastruktury, na čem ty velký jazykové modely běží, tak Google má vlastní datacentra, který"
+    },
+    {
+      "start": 605.70996,
+      "text": "si buduje, nějakým způsobem navrhuje a vlastně už využívají umělou inteligenci, aby mu ty datový"
+    },
+    {
+      "start": 612.30505,
+      "text": "centra sama navrhovala. To znamená, že když se bavíme třeba o nějakém chlazení, tak umělá"
+    },
+    {
+      "start": 618.22504,
+      "text": "inteligence schopná zlepšit od 0,"
+    },
+    {
+      "start": 622.62,
+      "text": "07, ale v té škále, těch úspor je to jako razantní energie a peněz. Takže"
+    },
+    {
+      "start": 627.42,
+      "text": "využívají I algoritmy k tomu hardwaru. Potom mají vlastní čipy, vlastní čipy, když se jmenují"
+    },
+    {
+      "start": 632.38,
+      "text": "tenzor proces od Urit, úplně jako proje jednoduchost, když máte nějaké výpočty, klasicky běží na"
+    },
+    {
+      "start": 638.84503,
+      "text": "nějakém procesor CPU. Když máte nějaké složitější věci, typicky nějaký hry nebo grafiku, tak ty"
+    },
+    {
+      "start": 643.965,
+      "text": "běží jinak GPU a vlastně počítání neuronových sítí běží na TPU, tenzor, procesor Uni. Tenzor"
+    },
+    {
+      "start": 650.14,
+      "text": "je vlastně jenom nějaká jednotka více dimenzování matice. Teď už zabíhám do detailu, ale kdybych"
+    },
+    {
+      "start": 656.54,
+      "text": "to Diváci už jsou ztracený. Kdybych to měl vrátit, ty, co ještě neodešli nebo nevypli,"
+    },
+    {
+      "start": 661.02,
+      "text": "tak je to hezký jako při vodorovným tisknutí knihy. Představte si, jak potřebujete vytisknout knihu"
+    },
+    {
+      "start": 667.66504,
+      "text": "a CPU tiskne po jednotlivých písmenkakách. CPU to tiskne po jednotlivejch řádcích a TiPU vlastně"
+    },
+    {
+      "start": 676.05,
+      "text": "tiskne celé stránky. Takže vlastně takhle projeduchost jako spočítá, kolik těch operací musí udělat ty"
+    },
+    {
+      "start": 683.17,
+      "text": "jednotlivý, CPU a GPU, tak vlastně tu TiPU ty jednotlivý a to je vlastně ta"
+    },
+    {
+      "start": 687.25,
+      "text": "výhoda rychlosti, a proto ty modely můžou být v takový škále pro miliardu uživatelů a"
+    },
+    {
+      "start": 692.71497,
+      "text": "nebo můžou být k dispozici zdarma nebo můžou být k dispozici levnější nebo ty model"
+    },
+    {
+      "start": 697.915,
+      "text": "můžou být kvalitnější. Takže zajímavý 10 hardware a pak samozřejmě ty věci nad tím, že"
+    },
+    {
+      "start": 702.15497,
+      "text": "je tam nějaká softwarová vrstva, že už pravděpodobně ta data o Googlu máš a je"
+    },
+    {
+      "start": 706.85004,
+      "text": "to jednodušší to propojit atd. Takže tohle beru jako tu hlavní, tu výhodu v těch"
+    },
+    {
+      "start": 711.33,
+      "text": "věcí, které třeba jako uživatel běžně, nevidíš. Jasně. Ty už to zmínil, že Google byl"
+    },
+    {
+      "start": 717.73004,
+      "text": "u těch začátku umělý inteligence, diváci asi znají, DeepMind a Alfa Go, to je takové"
+    },
+    {
+      "start": 725.10504,
+      "text": "jako milník vůbec celého AI,"
+    },
+    {
+      "start": 730.065,
+      "text": "ale něco se stalo. Vlastně poslední roky byl Google v té AI takový otloukánek. My"
+    },
+    {
+      "start": 737.2,
+      "text": "jsme se z toho o tom I párkrát bavili, tam byl 10 Barrt, to bylo"
+    },
+    {
+      "start": 744.08,
+      "text": "trošku neštěstí, že jsme se to zkoušel používat, nešlo to. A teď vlastně poslední tři"
+    },
+    {
+      "start": 750.59503,
+      "text": "čtvrtěroce se stalo něco, já nevím vlastně čím to je, možná kombinace těchto faktorů, kteří"
+    },
+    {
+      "start": 756.835,
+      "text": "tady popisuješ, kdy opravdu to vypadá, že Google utíká ve všech těch atributech AI všem"
+    },
+    {
+      "start": 766.41,
+      "text": "těm svým konkurentům. Je to jazykový model, Gamiina je 3, Pro je prostě super, jako"
+    },
+    {
+      "start": 774.17,
+      "text": "fakt nabušený model a má skvělý obrovský kontexový okno. Pak tam je"
+    },
+    {
+      "start": 781.685,
+      "text": "banánna pro teď. Ty fůze. Skvělé obrázky z toho fungujou opravdu, že tam si schopný"
+    },
+    {
+      "start": 790.27997,
+      "text": "vygenerovat něco, co třeba připomíná tebe, že to není už jenom taková nějaká matnice. Vybrala"
+    },
+    {
+      "start": 798.27997,
+      "text": "to fakt připomíná tu realitu. Ta syntéza je perfektní, no a pak vymeo nebo vo,"
+    },
+    {
+      "start": 805.18506,
+      "text": "vo teda, a kde zase generujete video, takže jak se tohlencto stalo, že prostě Google"
+    },
+    {
+      "start": 811.945,
+      "text": "teď uskočil všem ostatním a že vlastně I v Open JI už to výrazně řeše"
+    },
+    {
+      "start": 818.60004,
+      "text": "a jedu nějaký red protokol a posílá"
+    },
+    {
+      "start": 823.80005,
+      "text": "Sam Altman vyděšené emaily všem zaměstnancům, že něco musí dělat. Jinak prostě Google uteče ještě"
+    },
+    {
+      "start": 830.76,
+      "text": "víc?"
+    },
+    {
+      "start": 833.135,
+      "text": "Jo. Je to tak, že vlastně 10 aret protokol vlastně paradoxně odkazují na 10 Google,"
+    },
+    {
+      "start": 838.015,
+      "text": "takže je vidět, že sám úplně já se inspiruje, protože před rokem a půl Sandder"
+    },
+    {
+      "start": 844.29,
+      "text": "Pi čaj vlastně oznámil, že vlastně je redt Code na to, aby se prostě aktivizovali"
+    },
+    {
+      "start": 850.85,
+      "text": "ty jednotky a týmy, aby něco jako dodávají. Takže je to prostě jako z vrchu."
+    },
+    {
+      "start": 855.08997,
+      "text": "Bylo to, že je potřeba teďka jako něco dodávat. Bylo to vlastně vidět I signálem,"
+    },
+    {
+      "start": 859.725,
+      "text": "kdy vlastně search Bry, což jeden ze spolu základ toho se vrátil do toho týmu"
+    },
+    {
+      "start": 864.925,
+      "text": "a začal tomu dávat tu prioritu. To znamená, že on je stále velký vlastník akcí,"
+    },
+    {
+      "start": 869.325,
+      "text": "takže to byl signál těm lidem toho týmu, že ho to jako zajímá. Znamená, že"
+    },
+    {
+      "start": 874.32,
+      "text": "10 eredt, code byl v Googlu a teď znova úplně a říká, pojďme udělat taky"
+    },
+    {
+      "start": 878.0,
+      "text": "takový podobný redt, abychom prostě zapnuli ty síly, protože on, když každý tým trošku dělá"
+    },
+    {
+      "start": 882.8,
+      "text": "něco jiného, tak vlastně součet těch jednotlivých vektorů není tak silný. To znamená, že sice"
+    },
+    {
+      "start": 887.08496,
+      "text": "něco může někdo dělat, ale pokud tam nemáš tu, pokud se to spojí, tak ta"
+    },
+    {
+      "start": 890.365,
+      "text": "šipka není dost jako silná. Proto jako jsi řekl, hele, je I pro nás důležité."
+    },
+    {
+      "start": 894.845,
+      "text": "A proč je vlastně důležité? Protože z historie nějaký inovtor s dilema. Je to z"
+    },
+    {
+      "start": 900.49005,
+      "text": "toho, že si můžeš tou svoji inovací pořád na 10 starý byznys. A pokud to"
+    },
+    {
+      "start": 905.29004,
+      "text": "neuděláš, tak vlastně zemřeš, ale pokud to, tak vlastně je to špatně. To znamená, že"
+    },
+    {
+      "start": 910.41003,
+      "text": "stalo se v několika případech. Vždycky se odkaz třeba na 10 kód, který si říkali"
+    },
+    {
+      "start": 914.33,
+      "text": "jo, digitální fotografie nás jako nezabije, pořád je to jeden mikapixe, dva mikapixe, ono se"
+    },
+    {
+      "start": 920.315,
+      "text": "to každý rok jako dvojnásobovalo, nebo kodek zjistil, že už vlastně není zajímavý. Google vlastně"
+    },
+    {
+      "start": 925.675,
+      "text": "zjistil v tom vyhledávání práce s informacemi, že pořád má vlastně nějakou tu iOS v"
+    },
+    {
+      "start": 931.14,
+      "text": "tom vyhledávání a příjmy s reklam, ale vlastně pokud neudělá nějakou změnu, tak vlastně může"
+    },
+    {
+      "start": 936.26,
+      "text": "přijít o kompletně toto všechno. A I když si třeba požere části těch příjmů z"
+    },
+    {
+      "start": 940.74,
+      "text": "reklam, tak se mu to může přesunout někam jinam, což může být třeba 10 cloud."
+    },
+    {
+      "start": 944.535,
+      "text": "Takže díky tady tomu pochopení došlo k nějaké reorganizaci toho týmu a třeba Deepint se"
+    },
+    {
+      "start": 950.055,
+      "text": "spojil, že jo, I třeba s Google Brainem, protože byl Google Brain a Deepint, takže"
+    },
+    {
+      "start": 954.055,
+      "text": "už byly dvě vědecké organizace, v jedné organizace, které něco řešili a Google tohleto spojil,"
+    },
+    {
+      "start": 960.63,
+      "text": "vzniknou DeepMind, což vlastně byl 10 projekt právě toho Gemináy. Geminá je Blíenec, proto je"
+    },
+    {
+      "start": 967.67,
+      "text": "to označený spojení dvou organizačních jednotek, které vytvářejí něco silného a napnou ty síly. To"
+    },
+    {
+      "start": 974.205,
+      "text": "znamená, že tohle je vlastně výsledkem, to je 10 němčina a došlo I k tomu,"
+    },
+    {
+      "start": 978.285,
+      "text": "že se změnila ta organizace směrem dolů. To znamená, že většinou to bylo tak, nebo"
+    },
+    {
+      "start": 983.165,
+      "text": "já to vnímám zvenku, je to mojí osobní jako pohled, že 10 vědecký tým něco"
+    },
+    {
+      "start": 988.23004,
+      "text": "vytvořil, dal tomu produktovému a 10 řekl, tak si s tím jako ráj. To jsem"
+    },
+    {
+      "start": 991.27,
+      "text": "zase věděl, co s tím a vlastně tam vznikl nějaký šum. Ale teďka vlastně 10"
+    },
+    {
+      "start": 995.83,
+      "text": "Google deepde má potřebu přímo některé ty týmy a je schopen řídit. Typicky třeba Google"
+    },
+    {
+      "start": 1000.695,
+      "text": "IA Studio. Google I Studio za poslední rok došlo k razantnímu jako změně těch v"
+    },
+    {
+      "start": 1007.65497,
+      "text": "technologiích a co tam všechno je. Ale je to díky tomu, že to je právě"
+    },
+    {
+      "start": 1010.855,
+      "text": "pod tím Deep minddem Už 10 model, který se prostě vyvine, tak je tam prostě"
+    },
+    {
+      "start": 1014.75,
+      "text": "do tří dnů k dispozici v té rolece a uživatelé můžou používat. Už to není"
+    },
+    {
+      "start": 1019.14996,
+      "text": "tak, že něco vzniklo a čekáme půl roku, abychom to vůbec mohli začít používat. Takže"
+    },
+    {
+      "start": 1024.11,
+      "text": "došlo I k té organizaci těch věcí. A pak samozřejmě jsou to ty věci, kdy"
+    },
+    {
+      "start": 1028.515,
+      "text": "Google teď technologie měl, tak teďka už je rovnou transformuje do těch svých služeb, aby"
+    },
+    {
+      "start": 1033.635,
+      "text": "nemusel čekat na to, až to objeví někdo zvenku. Typicky tenhleten týden Google uvolnil Alfa"
+    },
+    {
+      "start": 1039.0751,
+      "text": "eowulf, což je vlastně 10 jako algoritmus, který ti umožňuje, odkazuje to na to Alfa"
+    },
+    {
+      "start": 1044.11,
+      "text": "Go, optimalizovat nějaké úlohy. To znamená, že Google, tak jako optimali třeba tý datacentra, tak"
+    },
+    {
+      "start": 1050.75,
+      "text": "to dělá pomocí toho Alfa Eva v programu, ale teď už to dává zpřístupňuje formu"
+    },
+    {
+      "start": 1055.255,
+      "text": "nějaký apižby, že když si chceš za to zaplatit, tak to už můžeš používat čerpat."
+    },
+    {
+      "start": 1060.375,
+      "text": "Už to není tak, že by vzniknul článek a někdo z venku ho vzal a"
+    },
+    {
+      "start": 1064.055,
+      "text": "udělal z toho službu. Takže takhle jenom jako průlet. To je hodně zajímavé. Já jsem"
+    },
+    {
+      "start": 1070.0599,
+      "text": "vlastně teď dočetl toho posledního hradyho Nexus. On tam říkal, že se bavil s jedním"
+    },
+    {
+      "start": 1077.4199,
+      "text": "z těch zakladatelů Googlu, nevím, jestli to byl selgy Bri nebo Big."
+    },
+    {
+      "start": 1082.925,
+      "text": "Hele, my vlastně neděláme vyhledávač, ale my stavíme umělou inteligence, že už mu to říkal"
+    },
+    {
+      "start": 1089.5651,
+      "text": "před x lety, že to je to základní myšlenka těch lidí, kteří vytvořili Google, že"
+    },
+    {
+      "start": 1097.5701,
+      "text": "o tom takhle už přemýšleli tenkrát, potřebují ty informace ke stavbě umělé inteligence, aby těch"
+    },
+    {
+      "start": 1103.0901,
+      "text": "dat evidentně má možná nejvíc ze všech v tuhle chvíli."
+    },
+    {
+      "start": 1111.8251,
+      "text": "Tys tady ještě zmínil jednu věc, že vlastně tam bylo řadu těch produktových týmů. A"
+    },
+    {
+      "start": 1118.2251,
+      "text": "podle mě někteří diváci, včetně teda mě, ty jsme to minule vysvětlila, možná to vysvětlíš"
+    },
+    {
+      "start": 1123.905,
+      "text": "teď našim divákům. Jak se v těch službách Google zorientovat? Nějak jsme to tady naťukli."
+    },
+    {
+      "start": 1129.05,
+      "text": "Máme Google AI studio, máme Google cloud, máme Google vertex. Máme Google GameAJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJKEJ"
+    },
+    {
+      "start": 1139.715,
+      "text": "o Orspace."
+    },
+    {
+      "start": 1143.475,
+      "text": "Takže zkus nám to trošku strukturovat, jak to funguje a co je pro koho. Je"
+    },
+    {
+      "start": 1151.5549,
+      "text": "to dobrý dotaz a vychází to z toho, že není jasná jako strategie, co je"
+    },
+    {
+      "start": 1157.44,
+      "text": "ta správná věc. Proto ty nechceš jako vybrat jednu, ale rozložíš to do více služeb"
+    },
+    {
+      "start": 1163.2,
+      "text": "a 10 trh nebo 10 zákazník si sám vybere, co jako lepší. A vlastně vychází"
+    },
+    {
+      "start": 1167.225,
+      "text": "to podle mě z nějakého AB testování. Možná to vychází I z nějakého evolučního, že"
+    },
+    {
+      "start": 1173.305,
+      "text": "prostě pustíš dvě různé jako větve, stejné věci a pak prostě tou evolucí jeden 10"
+    },
+    {
+      "start": 1179.625,
+      "text": "jedinec vyhraje. Trošku to je vidět na historicky starších jako služba Googlu, kdy řešili podobnou"
+    },
+    {
+      "start": 1185.08,
+      "text": "věc a pak je jako jedna vyhrál. Typicky třeba Android a ochromové. Prostě byly podobné"
+    },
+    {
+      "start": 1190.5199,
+      "text": "operační systémy, vznikaly další a prostě 10 silnější jich vyhrál a vlastně ty potřebuješ vytvořit,"
+    },
+    {
+      "start": 1196.415,
+      "text": "vlastně to, jako neříkám nepřátelský, ale konkurenční prostředí I uvnitř firmy a být týmy mezi"
+    },
+    {
+      "start": 1202.135,
+      "text": "sebou trošku tak soutěžili a vlastně se předháněly, kdo to, jak udělá. Ty chci radši,"
+    },
+    {
+      "start": 1206.7351,
+      "text": "ať soutěžili mezi sebou, než aby měli jeden produkt a 10 soutěž ho strhem, kde"
+    },
+    {
+      "start": 1210.94,
+      "text": "to vzniklé víc. Takže historicky vychází to z toho, že prostě nevíš, jaká je ta"
+    },
+    {
+      "start": 1215.42,
+      "text": "cesta, ale dáváš výběr celé řadě služeb. Zároveň jako Google firma velká obsluluješ strašnou spoustu"
+    },
+    {
+      "start": 1222.94,
+      "text": "zákazníků. Mají více jak 9 služeb, který mají více jak miliar uživatelů, což neskutečné. A"
+    },
+    {
+      "start": 1229.155,
+      "text": "potom zároveň používáš to jako v práci, používáš to I jako doma, používáš to I"
+    },
+    {
+      "start": 1234.195,
+      "text": "jako na dovolené, ale vždycky každou jako okamžik I tvým jako, kde si ve firmě"
+    },
+    {
+      "start": 1239.475,
+      "text": "potom je člověk jako OSVČ, tak I trošku v jiném okamžiku to člověk používá trošku"
+    },
+    {
+      "start": 1244.0599,
+      "text": "jako jinak. Takže důležité je si zvolit, kdo já si teď jsem a k čemu"
+    },
+    {
+      "start": 1248.7,
+      "text": "to potřebuju použít. Kdybych to mě úplně zjednodušit, tak pokud jsem běžný uživatel, který má"
+    },
+    {
+      "start": 1253.82,
+      "text": "svůj soukromý gmail účet, tak používám gmail. Používám Gmail. K tomu já můžu používat Gameinaj"
+    },
+    {
+      "start": 1262.245,
+      "text": "používám a můžu si k tomu dokoupit nějakou lepší službou, když si zaplatím"
+    },
+    {
+      "start": 1267.8451,
+      "text": "20 nebo 250 let měsíčně, tak to používám. Tak to je 10 základ samozřejmě ceny"
+    },
+    {
+      "start": 1273.02,
+      "text": "a to jde nemůžu ovlivnit, ale potom jsem zákazník firma, podletim si Google Progpace a"
+    },
+    {
+      "start": 1278.9401,
+      "text": "vlastně tam to němčina jako takový mám jako k dispozici. To, že to je 10"
+    },
+    {
+      "start": 1282.86,
+      "text": "přístup k tomu. Třetí věc, že se tady nějaká segment lidí, kteří třeba mají Microsoft"
+    },
+    {
+      "start": 1287.055,
+      "text": "nebo chtějí používat Giinaj víc ve firmě, možná s agentami a možná I s vyhledáváním."
+    },
+    {
+      "start": 1291.295,
+      "text": "Pro ně Google udělal Giinaj Enterprise. To znamená, jako v tom názvu říkáme, nebo Google"
+    },
+    {
+      "start": 1296.9,
+      "text": "říká, je to Enterprise řešení toho velké jazykového modelu. A tam už nejsi vázaný na"
+    },
+    {
+      "start": 1301.9401,
+      "text": "to, že musím mít Google účet, ale když jseš Microsoft nebo máš I jde I"
+    },
+    {
+      "start": 1305.62,
+      "text": "jinou identitu, tak se k tomu můžeš přihlásit a můžeš tam nahrát I svoje Microsocrosoftí"
+    },
+    {
+      "start": 1310.02,
+      "text": "data a Google k tomu umí je poprvé vyhledávat a vyhledávat. To je takovej Trojanno"
+    },
+    {
+      "start": 1313.6749,
+      "text": "vlastně. Jo, skoro pro koníčky úplně a méně to jako poprvé, kdy nějaká jako služba"
+    },
+    {
+      "start": 1318.395,
+      "text": "zkouší jako a akvizovat nové zákazníky, ale je to prostě věc, kdy prostě když mě"
+    },
+    {
+      "start": 1323.355,
+      "text": "vyhovuje jako pijilo nebo jiný služby, tak to můžeš použít. Takže to je jako Gameina"
+    },
+    {
+      "start": 1327.85,
+      "text": "Enterprise. V tom Gameina Enterprise můžeš dodělávat si vlastní agenti, jsou tam hotový agenti, máš"
+    },
+    {
+      "start": 1333.77,
+      "text": "tam deepre, takže ti to prohledává nějaký data. Takže to jakoby 10 pohled uživatele. No"
+    },
+    {
+      "start": 1338.505,
+      "text": "ale pak máš pohled vývojáře nebo technické uživatele, který buď může používat Google Eye Studio"
+    },
+    {
+      "start": 1343.865,
+      "text": "nebo Vertex v rámci Google Klalu. Assa záleží. Eye Studio je dělané pro víc jako"
+    },
+    {
+      "start": 1350.625,
+      "text": "o vývojáře, koncový typicky pro nějaké pokročilejší uživatele, androdí vývojáře, lidi, kteří potřebují integrovat někam"
+    },
+    {
+      "start": 1358.57,
+      "text": "k Gyminaj, ale potřebují jenom zadat API klíč a nechtějí se stará o takové ty"
+    },
+    {
+      "start": 1362.57,
+      "text": "věci jako Security a kde mám data, že mi to někdo povolí atd. Prostě nějaký"
+    },
+    {
+      "start": 1367.2899,
+      "text": "10 centrální pohled té firmy. No tak já I já studuju použiju, dám to do"
+    },
+    {
+      "start": 1371.1849,
+      "text": "své androidní aplikace, mám tam Gymina a jsem vlastně happy, nepotřebují ty věci kolem. Jenže"
+    },
+    {
+      "start": 1376.3849,
+      "text": "nastává 10 okamžik, když že I ty firmy používají I jak studio, protože řenout to"
+    },
+    {
+      "start": 1380.3849,
+      "text": "cool, to je super, když jsem to viděl tady na videu. A začnou to používat"
+    },
+    {
+      "start": 1383.4249,
+      "text": "a naráží na limity a nějaké věci, ale oni vlastně jako nechápu, že pro ně"
+    },
+    {
+      "start": 1387.9601,
+      "text": "je víc to vertexI Studio, který je vlastně v Googlu cloudu, kde sada nějakých prostě"
+    },
+    {
+      "start": 1394.28,
+      "text": "200 služeb, kdy vlastně ty můžeš využívat němčina I přes ap taky, máš na vertex"
+    },
+    {
+      "start": 1399.475,
+      "text": "si I studio taky, můžeš to využívat nanoba na jeho na genedování obrázku, ale máš"
+    },
+    {
+      "start": 1404.355,
+      "text": "k tomu to, že když zakáže, že nikdo si soubor nestáhne, tak jsou nestáhne. Můžeš"
+    },
+    {
+      "start": 1408.995,
+      "text": "tam, kdo se k těm datům, kdy může přistupovat, takže řekneš, datum se přistupuju firmy"
+    },
+    {
+      "start": 1413.7101,
+      "text": "jenom z naší webpéky a může dát sadu věcí, co prostě nebo vynutíš je data,"
+    },
+    {
+      "start": 1419.31,
+      "text": "budou jenom v Evropě, takže dáš podle věcí, co 10 vlastně vývar nechce řešit, nechce"
+    },
+    {
+      "start": 1423.4701,
+      "text": "tam nastavovat půl dne, aby si něco jako zavolal. Takže je to trošku oddělené, protože"
+    },
+    {
+      "start": 1428.475,
+      "text": "každý trošku má jako jinou cílovku a proto to vlastně přináší tu komplexitu, kdy vidíš"
+    },
+    {
+      "start": 1433.515,
+      "text": "vlastně plno produktů a nevíš ho si vybrat, teď si můj kolikrát nevybereš a vybere"
+    },
+    {
+      "start": 1437.5149,
+      "text": "si točit GPT, který prostě jako v uvozovkách jedno používáš to neplacené firmy ve firmě,"
+    },
+    {
+      "start": 1442.36,
+      "text": "nahrálš to firmy data, ale to už tě jako nezajímá. To je jako věčný problém,"
+    },
+    {
+      "start": 1448.8,
+      "text": "že chodí ty firmy a říkají, no oni to u nás už ty uživatelé používají"
+    },
+    {
+      "start": 1454.4349,
+      "text": "a my vlastně nevíme, co s tím dělají a co se do toho sypou. Takže"
+    },
+    {
+      "start": 1458.115,
+      "text": "oni tam sypou firemní rozpočty, tabulky a v Samsunggu dokonce tam nasypaly patent, ne, čistílo."
+    },
+    {
+      "start": 1466.195,
+      "text": "Takže"
+    },
+    {
+      "start": 1469.16,
+      "text": "děju se zajímavý věci. Je to tak. No, ale většina našich posluchačů samozřejmě jsou běžné"
+    },
+    {
+      "start": 1473.8,
+      "text": "uživatele, že jo. A obecně mezi těmi uživatelama je to majoritá. Jak se koukáš na"
+    },
+    {
+      "start": 1480.6001,
+      "text": "to, a tu koncového službu, to znamená, že my najdeme ve workspace, takové ty doplňky,"
+    },
+    {
+      "start": 1485.935,
+      "text": "které jsou v prezentacích, které jsou v tabulkách a podobně, kam ti mířím? Priortizuje to"
+    },
+    {
+      "start": 1492.5751,
+      "text": "nějakým způsobem Google, anebo pořád je pro něj na prvním místě třeba rozvíjení toho cloudu"
+    },
+    {
+      "start": 1498.25,
+      "text": "nebo vývojového prostředí? Protože spousta lidí si stěžoval na to, že třeba v Kopejilo to"
+    },
+    {
+      "start": 1501.85,
+      "text": "prostě věčně nefunguje, furt slibují už za čtvr roku, už za dalších čtvr roku. A"
+    },
+    {
+      "start": 1506.8099,
+      "text": "pak když jsem konečně k tomu se dostávat, získá se nějaký insigd, tak knížka za"
+    },
+    {
+      "start": 1510.105,
+      "text": "pro nás důležitější priorita, my potřebujeme nejdřív naškálovat do cloudové řešení, tam nám leží ty"
+    },
+    {
+      "start": 1514.985,
+      "text": "peníze, jo, a teprve potom se dostaneme třeba k já nevím k tomu, aby vám"
+    },
+    {
+      "start": 1518.665,
+      "text": "dobře fungovat o pajilo v prezentacích, jo, protože ta technologie to nevyjdete umí, viz guma,"
+    },
+    {
+      "start": 1523.7,
+      "text": "ale proč to jinde Googlu? Máš pocit, že tam není priorita nebo je to někde"
+    },
+    {
+      "start": 1527.54,
+      "text": "jinde? Nevím, jak mají nastavené ty priority samozřejmě, ale to, co si umím jako představit,"
+    },
+    {
+      "start": 1534.02,
+      "text": "je, že ti do toho hraje plno věcí. Typicky, že když jsem ve Googlu workspace,"
+    },
+    {
+      "start": 1538.355,
+      "text": "space, tak tam mám firemní data. Zároveň, když potřebuju, aby mi to udělalo nějakou rešerši,"
+    },
+    {
+      "start": 1544.835,
+      "text": "tak bude to trošku jiné, než když mi to řekne, že mám do jídle dat"
+    },
+    {
+      "start": 1548.915,
+      "text": "prostě o lžičku pepře víc a bude to trošku jako pikantnější než to, že mi"
+    },
+    {
+      "start": 1552.915,
+      "text": "to řekne, že jsem udělal, že mám o milion víc zisku, ale byl jsem nula,"
+    },
+    {
+      "start": 1556.94,
+      "text": "že jo. Jako že trošku je potom to jiné očekávání, že když si v té"
+    },
+    {
+      "start": 1560.62,
+      "text": "firmě, tak ty věci potřebuješ trošku jako fakt striktněš a k tomu ti stojí to,"
+    },
+    {
+      "start": 1565.4199,
+      "text": "že to prostě je potřeba víc otestovaný, možná trošku starší verze modelu a nějaké věci,"
+    },
+    {
+      "start": 1571.695,
+      "text": "protože prostě to očekávání je trošku jako jiný. Ale neznamená to, že by Google, to"
+    },
+    {
+      "start": 1576.815,
+      "text": "Google workspace upozaďoval. Teďka v Google prezentacích máš vlastně možnost přímo vytvářet nebo editovat obrázky"
+    },
+    {
+      "start": 1584.75,
+      "text": "nebo I slidy pomocí nanobana, že nemusíš chodí někam ven, takže Google je vidět, že"
+    },
+    {
+      "start": 1590.43,
+      "text": "to vlastně někam prointegrovává. Což je vlastně jako zajímavý, že teďka nanobaná, jako obrázek banánů"
+    },
+    {
+      "start": 1597.625,
+      "text": "je vlastně všude, že jo. A vlastně už to jako 10 symbol, tak jako AI"
+    },
+    {
+      "start": 1601.705,
+      "text": "byl takový ty jako tři hvězdičky, tak teďka jako ta jako pokročilá věc toho je"
+    },
+    {
+      "start": 1607.1449,
+      "text": "vlastně 10 banán a vlastně si pak třeba říkám, že třeba za 10 5 let"
+    },
+    {
+      "start": 1611.67,
+      "text": "to bude tak jako standardizovaný, že to bude jako, že teď když máš uložit, máš"
+    },
+    {
+      "start": 1615.67,
+      "text": "disktuovali, už si nikdy nepamatuje, co ta diskta je, tak je už, že to stane"
+    },
+    {
+      "start": 1619.43,
+      "text": "třeba. Chci vůbec neví, co diskta. Ale že to stane jako s banánem, že budeš"
+    },
+    {
+      "start": 1623.0449,
+      "text": "mít někde, jako když si upravuje dobře, jako když si dobře obrázek, tak tam bude"
+    },
+    {
+      "start": 1627.125,
+      "text": "10 banán a vlastně si člověk neuvědomí, že to je tady z nanobana a vlastně"
+    },
+    {
+      "start": 1630.8849,
+      "text": "ještě na pozadí 10 nanobana je vlastně jenom jako že ne krycí název, ale kóově"
+    },
+    {
+      "start": 1636.085,
+      "text": "označení, protože existují Elmarény, kde vlastně poskytovatelé dávají velký jazykové modely a uživatelé na slepým"
+    },
+    {
+      "start": 1644.71,
+      "text": "testu používají ty modely. Jazykový, obrázkový a pak palců nahoru do ruce lepší. No a"
+    },
+    {
+      "start": 1650.2451,
+      "text": "samozřejmě nechci říct, že to je Gumina I 3, Gumina I 4, protože by to"
+    },
+    {
+      "start": 1653.8451,
+      "text": "líklo, tak ty to tam dáš pod nějakým kódovým označení, který je nějak záhadné tajemný,"
+    },
+    {
+      "start": 1659.6051,
+      "text": "že nevíš to. No a nadobana je to kódové označení, které podle nějaké legendy, nebo"
+    },
+    {
+      "start": 1665.17,
+      "text": "jestli to je pravda, ale 10 člověk, který to jako dodělával, tak to tam dodělával"
+    },
+    {
+      "start": 1669.41,
+      "text": "ve 2 hodiny ráno, ale si už je unavenej pod toutíhou, co tam mám rád,"
+    },
+    {
+      "start": 1673.17,
+      "text": "tak vlastně myslel tohle a vlastně si pak neuvědomuje uvědomuuješ, co to vlastně všechno způsobí"
+    },
+    {
+      "start": 1677.41,
+      "text": "a že kolikrát je to mnohem lepší, než kdyby se jmenovalo, tak jako se to"
+    },
+    {
+      "start": 1680.905,
+      "text": "jmenuje oficiálně Geminaj 3 pro image preview něco, tak se v tom ztratíš, proč 3,"
+    },
+    {
+      "start": 1687.785,
+      "text": "proč pro, proč image, proč preview. A když když na rok banana, tak to má"
+    },
+    {
+      "start": 1691.625,
+      "text": "jako sexy název a vlastně to funguje mnohem líp. Takže Google tohle teď chápe marketingově"
+    },
+    {
+      "start": 1695.64,
+      "text": "a proto to je teď tlačí, takže proto, když někde uvidíme v ikonku, tak je"
+    },
+    {
+      "start": 1700.6001,
+      "text": "to někoho, kdo prostě nevídána. Unavanej inženýr udělal super marketing."
+    },
+    {
+      "start": 1711.8151,
+      "text": "Já vám ještě jednu takovou, já nevím, jestli říct kontroverzní otázku, ale nevím, jak jsem"
+    },
+    {
+      "start": 1717.7617,
+      "text": "to jinak, v rámci nějakého insigitu třeba směrem k Google. Máš pocit, že se Google"
+    },
+    {
+      "start": 1723.48,
+      "text": "nějakým způsobem specificky připravuje na příchod něčeho, čemu se obecně říká výky AI anebo nějakých"
+    },
+    {
+      "start": 1729.72,
+      "text": "agentur, které budou jako autonomní čistě a budou opravdu spolehlivý. Máš pocit, že tam na"
+    },
+    {
+      "start": 1735.64,
+      "text": "to tlačí, protože některé firmy typu úplj já jsemlátman se jako tím vůbec netají, že"
+    },
+    {
+      "start": 1740.115,
+      "text": "tohle je jejich ultimátní gól tam, kam směřují. A jestli se o tom taky mluví"
+    },
+    {
+      "start": 1744.755,
+      "text": "v těch, řekněme, já nevím, kulárech, nebo jak to nazvat ty jezdí, že ho do"
+    },
+    {
+      "start": 1748.115,
+      "text": "států na konference, kam se je tak někdo nedostane právě díky třeba tomu členství a"
+    },
+    {
+      "start": 1752.89,
+      "text": "vašich certifikacích, tak máš tomu něco, co bys nám Bůh jako líknout? Neřeknul bych líknout,"
+    },
+    {
+      "start": 1760.53,
+      "text": "neřekl bych líknout, protože ty věci jsou jako normálně k dispozici, někdo si třeba nepospojí"
+    },
+    {
+      "start": 1766.615,
+      "text": "ty tři body a nevytvoří se 10 obrázek, takže pojďme 10 obrázek tady společně dotvořit."
+    },
+    {
+      "start": 1772.615,
+      "text": "Ale je to vidět na těch základních proto kolech, který Google má, který dává k"
+    },
+    {
+      "start": 1776.775,
+      "text": "dispozici. Typicky jsou to dva, je to A2A, jmenuje se to A2A, to znamená Ageen"
+    },
+    {
+      "start": 1782.01,
+      "text": "to Age a je to protokol. Jak si dva ggem tím můžou mezi sebou povídat?"
+    },
+    {
+      "start": 1785.61,
+      "text": "To je pro jako MCP od Trošku jo, ale vlastně Google říká, že MCP není"
+    },
+    {
+      "start": 1792.5249,
+      "text": "to jako konkurence, protože MCP komunikuje přímo s těmi koncovými aplikacemi, ale Agetu AgeCon komunikuje"
+    },
+    {
+      "start": 1799.485,
+      "text": "už konkrétně s těma agentelná. To znamená agend využívá MCP, ale navenek je to prostě"
+    },
+    {
+      "start": 1804.365,
+      "text": "agend, který volá jiného agenta. Celý je to vlastně udělaný tak, že to kopíruje I"
+    },
+    {
+      "start": 1809.04,
+      "text": "to lidské chování. To znamená, že 10 agent má nějakou vizitku. Fyzická je definovaná v"
+    },
+    {
+      "start": 1813.2,
+      "text": "nějakém formátu. Technicky je to Jamese, každopádně struktuem formátu, kdy je název agenta, cou mí,"
+    },
+    {
+      "start": 1819.52,
+      "text": "jaký má nástroje. A to agenta mám na nějaký URL adrese, která pak bude nějaká"
+    },
+    {
+      "start": 1825.225,
+      "text": "indexace všech agenentů a když já budu potřeba něco řešit, tak se podívám nebo agen"
+    },
+    {
+      "start": 1830.025,
+      "text": "vybere toho hodně agenta a toho zavolá. Takže je cesta toho, že budou existovat tady"
+    },
+    {
+      "start": 1835.13,
+      "text": "ty agenti už tím protokolem, který jakoby teď vzniká a Google na něm docela dobře,"
+    },
+    {
+      "start": 1839.53,
+      "text": "anebo hodně pracuje. Další vlastně protokol, který vzniklo ne na základě toho, ale jde jako"
+    },
+    {
+      "start": 1845.77,
+      "text": "další, tak je Age pay pay protokol ApPOP2. To znamená, že to je protokol, kdy"
+    },
+    {
+      "start": 1852.375,
+      "text": "si schopen využít agenta k tomu, aby ti agenti si mi s sebou kupovali nebo"
+    },
+    {
+      "start": 1857.255,
+      "text": "ty, aby si zadal nějaký úkol a 10 agent to za tebe udělal a buď"
+    },
+    {
+      "start": 1860.935,
+      "text": "je zjistil tu cenu nebo za tebe zaplatí. Typicky lízce do kina máš přesně danou"
+    },
+    {
+      "start": 1866.5701,
+      "text": "nějaké omezení a vlastně"
+    },
+    {
+      "start": 1869.85,
+      "text": "to klidně bys jako delegoval agent, protože to nechceš řešit I. Takže ty můžeš přesně"
+    },
+    {
+      "start": 1874.17,
+      "text": "říct, co je potřeba, když mu dáš to oprávnění, tak 10 agent to koupí a"
+    },
+    {
+      "start": 1878.135,
+      "text": "pak jenom řekne koupil jsem to a 10 agent se baví s ostatními agenama, což"
+    },
+    {
+      "start": 1881.615,
+      "text": "je třeba nějaký kino, který má vypublikovaný to agenta. Tak už se nějaký Google Pay,"
+    },
+    {
+      "start": 1886.815,
+      "text": "to tam pošle. Ještě něco podobného dělá Visa, že mají ty tokenizované krydní. Ano, tak"
+    },
+    {
+      "start": 1893.85,
+      "text": "je to podobné a myslím si, že I Visa je tady v tom protokolu a"
+    },
+    {
+      "start": 1896.8899,
+      "text": "myslím si, že I Open AI má podobné protokoly na to placení. Takže vznikají teď"
+    },
+    {
+      "start": 1900.8899,
+      "text": "jako ty různé protokoly otázka, který to jako vyhraje nebo jestli ji bude víc. Jestli"
+    },
+    {
+      "start": 1905.8151,
+      "text": "to bude jako BHSK, Bbeta Kam. Každopádně nebo SVS. Každopádně Tak to teď úplně z"
+    },
+    {
+      "start": 1911.9751,
+      "text": "úlu. To je asi ještě úplně z úlu. To je to docela. Je velký výlet"
+    },
+    {
+      "start": 1915.895,
+      "text": "do historie. Každopádně vždycky jako smí, že prostě nějaká ta chvillogie vyhrála, ale to, čemu"
+    },
+    {
+      "start": 1922.75,
+      "text": "jsem se o tom chtěl vrátit je, jestli se Google na to nějak technicky připravuje"
+    },
+    {
+      "start": 1927.55,
+      "text": "a ta novinka vyšla zrovna včera, takže je to jako dva."
+    },
+    {
+      "start": 1932.9651,
+      "text": "Baví. Jmenuje se toho interakction Interakce AI, interakction. To znamená, že ty jsi schopen volat"
+    },
+    {
+      "start": 1941.045,
+      "text": "agenta a synchronně na nějakém serveru. To znamená, že Google teďka první agenta, který zpřístupňuje"
+    },
+    {
+      "start": 1946.805,
+      "text": "přes zapi, tak je Depresearch. Takže ty jsi schopen říct udělat zadání a řekneš, já"
+    },
+    {
+      "start": 1952.86,
+      "text": "bych potřeboval to, co děláš v Depřessearch na webu, tak ty jsi schopen to udělat"
+    },
+    {
+      "start": 1956.62,
+      "text": "přespy, ale teď to jenom zadáš, odpojí se a 10 agend běží vlastně v cloudu"
+    },
+    {
+      "start": 1960.9401,
+      "text": "a nemusí už běžet u tebe a jenom prostě za deset minut se připojíš a"
+    },
+    {
+      "start": 1965.585,
+      "text": "řekneš máš výsledky a on to jako stane. Takže už si mluvím představit, že takový"
+    },
+    {
+      "start": 1969.505,
+      "text": "ty věci, že jsem kolikrát si otevírat tři, čtyři okna nebo jsem potřeba něco systematicky,"
+    },
+    {
+      "start": 1974.385,
+      "text": "prostě je pronešetšovat, tak už teďka jste schopní udělali vlastně v kódu, kdy prostě si"
+    },
+    {
+      "start": 1979.34,
+      "text": "řeknou pustí paralelně prostě pět agendu. Oni ti to jako udělají nebo běží kontinuální a"
+    },
+    {
+      "start": 1984.3,
+      "text": "furt ti vyhledávají AI new novinky a vlastně ti jenom jako píšou a máš to."
+    },
+    {
+      "start": 1989.02,
+      "text": "Takže tohle mi přijde jako super, že Google se chystá na to, že ti agenti"
+    },
+    {
+      "start": 1992.715,
+      "text": "budou běžet asisynchronně a poběží ji nějakou dobu a poběží ji teda v cloudu a"
+    },
+    {
+      "start": 1997.1951,
+      "text": "ty to za jenom zadáš, co chceš a to se ti jako vrátí. Takže tohle"
+    },
+    {
+      "start": 2001.355,
+      "text": "mi přijde jako zajímavý, že budou pravděpodobnost vznikat další agenti, ale tenhleten agenturšek k dispozici"
+    },
+    {
+      "start": 2007.23,
+      "text": "a je k tomu dokumentace. Já se od včerejška vlastně používat. A to ví AI."
+    },
+    {
+      "start": 2013.95,
+      "text": "Jak myslíš, že to je osobní typ, jo, screeníme? Jo, osobní typ. To se těžko"
+    },
+    {
+      "start": 2019.565,
+      "text": "vždycky odhaduje."
+    },
+    {
+      "start": 2024.365,
+      "text": "Asi nemám asi teď bylo žena na to názor, jestli to bude, jak to bude"
+    },
+    {
+      "start": 2028.0449,
+      "text": "atd. Každopádně ponovcích jsme odhadovali, že nebudou pak nakonec jako byly. Typicky, jak jsi zmíněno"
+    },
+    {
+      "start": 2033.47,
+      "text": "to Alfago, kdy prostě rok předtím, jestli se jako stalo, tak říkali, to bude tak"
+    },
+    {
+      "start": 2037.3099,
+      "text": "jako do pěti, deseti let a jestli vůbec. Takže to byly jako věci, které říkali,"
+    },
+    {
+      "start": 2041.725,
+      "text": "go jako hraje, tak jako složitá, že to prostě nejde a najednou se přišel na"
+    },
+    {
+      "start": 2045.485,
+      "text": "nový algoritmus, tady to jako odešel. Ale teď jsme v té výhody, že my můžeme"
+    },
+    {
+      "start": 2050.605,
+      "text": "vlastně využívat samotné AI k tomu, aby zlepšovalo to AI. Takže vlastně najednou máme něco,"
+    },
+    {
+      "start": 2055.96,
+      "text": "co vlastně může radikálně nás posunout."
+    },
+    {
+      "start": 2060.2,
+      "text": "Spoluzakladaded mindde říká, že nějaká 50 šance to bude do roku 2028. Já nemám žádné"
+    },
+    {
+      "start": 2070.1748,
+      "text": "odpovědi typu, bude to atd, ale to, že prostě je to jenom, a nemyslím si,"
+    },
+    {
+      "start": 2076.095,
+      "text": "že velké jazykové modely jsou jenom pouhá, hloupá vlastně"
+    },
+    {
+      "start": 2081.6948,
+      "text": "predikování jenom následujících slov. Po ploše, protože ono to je, ale stejně ty potřebuješ jako"
+    },
+    {
+      "start": 2088.26,
+      "text": "porozumět tomu, co se děje. Pěkný příklad jsem viděl na tom, že ty jsi schopen"
+    },
+    {
+      "start": 2094.74,
+      "text": "tomu dát třeba nějakou detektivku a pak se ptáš bez toho, kdo je vrah a"
+    },
+    {
+      "start": 2099.835,
+      "text": "on řekneš, kdo je vrah. On ti řekne to jedno slovo, ale na to, aby"
+    },
+    {
+      "start": 2102.635,
+      "text": "si řekl to další slovo, tak potřebují znát celý 10 příběh té detektivky a všech"
+    },
+    {
+      "start": 2106.715,
+      "text": "těch věcí, takže je schopný to pochopit těch 300 stránek vztahů, vazeb, aby ti to"
+    },
+    {
+      "start": 2112.29,
+      "text": "řeklo, že vrahem je zahradník, ale otázka je to jenom pravděpodobnost? No tak je, ale"
+    },
+    {
+      "start": 2117.17,
+      "text": "tak podle pravděpodobnosti by mohl říct, že to je prostě Johndou, protože nejčastějším vrahem je"
+    },
+    {
+      "start": 2123.17,
+      "text": "Johndou ve svém textu internetu, ale on dokáže pochopit tu kontextu. Takže tím, že my"
+    },
+    {
+      "start": 2128.975,
+      "text": "vlastně skládáte ty prompty, tak jenom člověk dává vlastně vytváří v"
+    },
+    {
+      "start": 2136.3352,
+      "text": "tom vektorovém spacu se dostává do těch znalostí a dává to nějakého hypotetického člověka, který"
+    },
+    {
+      "start": 2144.06,
+      "text": "kdyby byl takhle nadefinované nebo měl tyhle vlastnosti nebo používat tyhle slova, tak je schopen"
+    },
+    {
+      "start": 2148.6199,
+      "text": "něco jako říct. A to jsme na úrovnino promptu, do toho ještě, když tomu dáš"
+    },
+    {
+      "start": 2153.055,
+      "text": "nějaké agenentní chování, tak vlastně potom máš něco, co je schopný jako řešit další úlohy."
+    },
+    {
+      "start": 2159.535,
+      "text": "Takže řekni. Ono to vlastně podobné, jak fungujeme my, že jo, že taky máš tu"
+    },
+    {
+      "start": 2165.3699,
+      "text": "nevědomou vrstvu, taky nějaký model, multimonální. Tomu se říkají říkají tomu systém 1. Pak máš"
+    },
+    {
+      "start": 2174.01,
+      "text": "systém dva, což je vlastně nějaké vědomí, což je nejspíš to, co ti vyplivne 10"
+    },
+    {
+      "start": 2178.425,
+      "text": "model na základě toho promptu, tak to vlastně jakýsi vědomí možná je právě s tím,"
+    },
+    {
+      "start": 2183.705,
+      "text": "jak to popisuješ. Samozřejmě blbě se to poslouchá, ale nejspíš to tak je podle všeho."
+    },
+    {
+      "start": 2190.8,
+      "text": "Já bych měl ještě jeden dotaz. Když se tady bavíme, už jdeme do té budoucnosti,"
+    },
+    {
+      "start": 2197.44,
+      "text": "Google má nanobaná, velo 31"
+    },
+    {
+      "start": 2203.04,
+      "text": "a je tady takový 10 trend AI slopu. Příští rok, 90% veškerý obsahu na internetu,"
+    },
+    {
+      "start": 2208.9148,
+      "text": "podle všeho už bude generovaného AI. Když si otevřu svůj Facebook, tak v těch chirusech,"
+    },
+    {
+      "start": 2214.275,
+      "text": "tam už jsou velká část, jsou různé věci ze Sor nebo z vlo. A lidi"
+    },
+    {
+      "start": 2219.89,
+      "text": "to licku, nějaký bizarní videa, kočka někde zachraňuje před tygrem dítě a takový ptákov tam"
+    },
+    {
+      "start": 2229.97,
+      "text": "jsou. A vy jste, nebo goog toho velmi účastné. A zároveň Google má něco jako"
+    },
+    {
+      "start": 2237.685,
+      "text": "takovou virtuální identitu. Dneska většina lidí už používá, Gmail, k přihlásí napříč těmi službami."
+    },
+    {
+      "start": 2247.53,
+      "text": "Jak ji nějaký Má Google nějaký strategie, jak na to bude reagovat, když se nám"
+    },
+    {
+      "start": 2253.69,
+      "text": "tady 10 internet zahlcuje tím syntetickým obsahem. Teď se nám tady začínají vznikat různé avatři,"
+    },
+    {
+      "start": 2262.215,
+      "text": "nějaké syntetické persony. Je něco někde v Googlu, kde o tomhle nějak přemýšleli. Možná bychom"
+    },
+    {
+      "start": 2269.5752,
+      "text": "měli tu virtuální identitu víc propojit s tou reálnou, protože je potřebujeme vědět, kdo 10"
+    },
+    {
+      "start": 2272.9724,
+      "text": "obsah vlastně generoval, kdo za tím obsahem stojí, kdo"
+    },
+    {
+      "start": 2275.0952,
+      "text": "se"
+    },
+    {
+      "start": 2277.39,
+      "text": "za tím obsahem stojí, kdo se pod něj podepisuje nebo to pořád jako nechávají I"
+    },
+    {
+      "start": 2282.1099,
+      "text": "na vodě, co se stane?"
+    },
+    {
+      "start": 2286.3499,
+      "text": "Jo. Asi do toho vstupuje I víc věcí, protože kde a jak tu identitu ověřovat"
+    },
+    {
+      "start": 2290.515,
+      "text": "do toho vstupu to, že tady je EU, která má nějaký pravidla, do toho otázka,"
+    },
+    {
+      "start": 2295.395,
+      "text": "že Google neříkám, že je monopole, velká firma a I jiný je, když to udělá"
+    },
+    {
+      "start": 2299.395,
+      "text": "Google, I nejvý, když to udělá nějaký malý startup nebo těch pravidel, kteří úplně já"
+    },
+    {
+      "start": 2303.6501,
+      "text": "porušovalo, porušuje tím, že prostě využívá různé trenér a 3 data. Říkám, že to prochází,"
+    },
+    {
+      "start": 2307.97,
+      "text": "ale vlastně, že kdyby to udělal někdo jiný Microsoft, Facebook atd, tak by ta pokuta"
+    },
+    {
+      "start": 2312.21,
+      "text": "byla dost velká mastnátu na naše. Je to asi jako složitý to jako rozhodnout, udělat,"
+    },
+    {
+      "start": 2317.4648,
+      "text": "ale ono se to jako představit, že technologicky nad tím uvažují a ono to je"
+    },
+    {
+      "start": 2321.545,
+      "text": "vlastně vidět I v těch technologiích, protože každý vygenerovaný obrázek nebo video má v sobě"
+    },
+    {
+      "start": 2326.905,
+      "text": "zakódovaný, že byl genedany pomocí AI. A je to vlastně To je docela dva PRA"
+    },
+    {
+      "start": 2331.1602,
+      "text": "protokol. Sint ID. To je ještě něco nového. No, je to Googleláckého, ale bude to"
+    },
+    {
+      "start": 2337.8801,
+      "text": "něco podobného. Google to Sint ID má a má ho na všech u imunitůdalitách včetně"
+    },
+    {
+      "start": 2343.0,
+      "text": "textu, Jak vlastně generuje text, takže by se v tom dalo rozpoznat, že ta pravděpodobnost"
+    },
+    {
+      "start": 2347.875,
+      "text": "se trošku posune těch slov. Takže potom, když to je pro ženy znova, tak poznáš,"
+    },
+    {
+      "start": 2351.9548,
+      "text": "že to je jako není to, že přidá tečku nakonec, protože to by bylo, jako"
+    },
+    {
+      "start": 2355.395,
+      "text": "kdyby si ji odmazal, ale když máš nějakou pravděpodobnost dvou slov a je podobná, tak"
+    },
+    {
+      "start": 2359.6802,
+      "text": "když to trošku upravíš ty váhy a upravíš to v celém textu, tak to máš"
+    },
+    {
+      "start": 2363.04,
+      "text": "zakódovaný nějaký modromark. Je tam a je to I v obrázcích. To znamená, že jako"
+    },
+    {
+      "start": 2369.2402,
+      "text": "zkoušejí, když 10 obrázek prostě úpravy nebo"
+    },
+    {
+      "start": 2373.815,
+      "text": "oříznu, takže to jako dostanu pryč, ale on teoreticky je to v tom způsobu, jak"
+    },
+    {
+      "start": 2377.895,
+      "text": "generuje to jablko nebo jak generuje 10 stín, takže v tom je to jako zakódované."
+    },
+    {
+      "start": 2381.895,
+      "text": "A v tom je zakódované informace, že to prostě dělal 10 v uvozovkách uživatel, takže"
+    },
+    {
+      "start": 2386.6948,
+      "text": "by se to jako dalo dohledat nějak. Stejně tak jako když tiskneš na tiskárně, tak"
+    },
+    {
+      "start": 2393.07,
+      "text": "taky se tam dává nějaký tři žluté tečky, které identifijou, která tiskárna to dala, což"
+    },
+    {
+      "start": 2397.79,
+      "text": "je takový vlastně pro vždycky, nebo tiskárny dojde žlutá, protože to je tady kvůli tomu,"
+    },
+    {
+      "start": 2401.95,
+      "text": "že tam dělají ty tři tečky. Takže potom vlastně ty můžeš identifikovat, co to vzniklo"
+    },
+    {
+      "start": 2410.035,
+      "text": "a Google se na tohle chystat. Jmenuje ve vyhledávání si odfiltruješ, tohle jerované, tohle není,"
+    },
+    {
+      "start": 2414.835,
+      "text": "ale vždycky se tam dostá s ne se zpožděním, ale Google to měl a říká,"
+    },
+    {
+      "start": 2418.66,
+      "text": "no ale teď tam potřeboval dojeli tohle, protože respon byl AI atd. Ale uživatelé řekli"
+    },
+    {
+      "start": 2423.7,
+      "text": "ne ne, sypte mi to sem, já to chci generovat. Už už honem, honem, honem,"
+    },
+    {
+      "start": 2427.06,
+      "text": "ne, počká je tady Evropská unie ne ne ne, já to chci EVPNka super generu"
+    },
+    {
+      "start": 2430.42,
+      "text": "a vlastně ty uživatelé jsou sami, které se nabíhají v uvozovkách na vidle a skáčou"
+    },
+    {
+      "start": 2435.4949,
+      "text": "do toho a chtějí to, že jo. Ale 10 jako neříkám, že Google by je"
+    },
+    {
+      "start": 2438.695,
+      "text": "vychovávat, ale má tam nějaký pravidla. Hele, nechceme to dělá, může být problém atd. Ale"
+    },
+    {
+      "start": 2444.0498,
+      "text": "Stejně už to je někteří dělají, tak oni rok postupujou dál sice malými krůčky, ale"
+    },
+    {
+      "start": 2448.8499,
+      "text": "minimálně nějakou tu sykrujte tam chtějí mít, aby se, neříkám, zatá, za brzdu, ale aby"
+    },
+    {
+      "start": 2453.89,
+      "text": "tam byl nějaký mechanismus, že minimálně v tom textu se to dá rozpoznat a Google"
+    },
+    {
+      "start": 2457.5698,
+      "text": "to bude schopen kód. A to, jestli prostě X nebo Facebook je zaplavený, tak to"
+    },
+    {
+      "start": 2462.365,
+      "text": "už je problém X nebo Facebook. No a tak jsme se dostali hezky k té"
+    },
+    {
+      "start": 2468.125,
+      "text": "Security a mně jsem byl na té vaší poslední přednášce a mně se to velmi"
+    },
+    {
+      "start": 2472.525,
+      "text": "líbilo, jak vlastně Google o tomhle uvažuje ve vztahu k těm uživatelským nebo těm firemním"
+    },
+    {
+      "start": 2478.12,
+      "text": "datům. Což mi přijde, že spousta těch ostatních firem kolem AI tomu pořád nedává takovou"
+    },
+    {
+      "start": 2485.56,
+      "text": "prioritu. Ano, Microsoft určitě. Tam ti umožní to provozovat na vlastní infrastruktuře, ale Open AI"
+    },
+    {
+      "start": 2495.125,
+      "text": "tam máš nějaký obt aut a co se s tím reálně tam děje někde do"
+    },
+    {
+      "start": 2500.7249,
+      "text": "těch 7ch Americe Bůh ví. Takže možná nám řekni něco, jak přistupuje Google k Security"
+    },
+    {
+      "start": 2508.45,
+      "text": "uživatelských dat a firmyních dat hlavně."
+    },
+    {
+      "start": 2514.7449,
+      "text": "Google říká, že to jako sdílená zodpovědnost. To znamená, že není to tak, že já"
+    },
+    {
+      "start": 2519.305,
+      "text": "tady budu, v uvozovkách, si lepit papírky na Moni a budu říkat, no, ale tak"
+    },
+    {
+      "start": 2523.625,
+      "text": "já, Google a jak to máš ty zabezpečené? To znamená, je to sdílená zodpovědnost a"
+    },
+    {
+      "start": 2527.1301,
+      "text": "uživatel by měl být součástí toho, že se už sám chová nějak zodpovědně, takže má"
+    },
+    {
+      "start": 2532.33,
+      "text": "nastavený to, že má aktualizovaný počítač, po telefon, má používá ty nejnovější verze softwaru, používat"
+    },
+    {
+      "start": 2542.885,
+      "text": "dvoufaktorů autentizace atd. Takže tam nějaká věc, kterou si člověk má udělat sám, aby to"
+    },
+    {
+      "start": 2547.925,
+      "text": "měl domácí úkol. Přesně tak. Taková 10 checklist. No a potom je to to, že"
+    },
+    {
+      "start": 2554.005,
+      "text": "když ty data máš, tak ty data jsou uloženy v nějaký data centrech. Ty datacentra"
+    },
+    {
+      "start": 2558.68,
+      "text": "jsou zašifrované nějakým klíčem. 10 klíč, ty jako uživatel firemní může tam nahrát svůj vlastní,"
+    },
+    {
+      "start": 2564.52,
+      "text": "takže si to šifruje tvým klíčem a vlastně pokud to nikdo nedokáže očifrovat, takže potom"
+    },
+    {
+      "start": 2569.32,
+      "text": "Ani Google. Ani Google. Takže ty ztratí klíč, tak máš po datech, ale vlastně už"
+    },
+    {
+      "start": 2572.805,
+      "text": "chce nedovoláš ani někomu. Takže to můžeš používat na úrovni workspace, můžeš tak šifrovat svoje"
+    },
+    {
+      "start": 2579.205,
+      "text": "dokumenty, ale můžeš si to a můžeš tak šifrovat svoje data, který tam jako máš."
+    },
+    {
+      "start": 2583.605,
+      "text": "Takže tohle je důležité druhá věci, že když si dotrénová váš model, tak si ho"
+    },
+    {
+      "start": 2587.6602,
+      "text": "dotrénová váš svůj, je tvůj oddělený, ne dotrénová váš je velký data, tam máš jako"
+    },
+    {
+      "start": 2593.9001,
+      "text": "nějakým způsobem garantované. A pak je to na různých verzích, úrovních toho, že tam je"
+    },
+    {
+      "start": 2599.82,
+      "text": "bezpečnostní cyklirita, je tam vlastně softwarová sicudita, kdy se ty věci řeší na úrovni čipů"
+    },
+    {
+      "start": 2605.865,
+      "text": "a zírou Day zrani zranitelností, které bychom nikdy nebyli schopni obsáhnout. Je to vidět I"
+    },
+    {
+      "start": 2612.185,
+      "text": "tím, že Google třeba skupuje za několik miliard IT firmy, které se zaměřují na Security"
+    },
+    {
+      "start": 2618.51,
+      "text": "a ty mají prostě třeba 2000 lidí, kteří dělají jenom jako Security. Má, že to"
+    },
+    {
+      "start": 2623.23,
+      "text": "jako neskutečně číslo a vlastně Jasně Kolik lidí vlastně se věnuje v cykliktitěch Googlu, tak"
+    },
+    {
+      "start": 2628.51,
+      "text": "vlastně to je xnásobně víc, než kolik třeba uživatel má sám ve firmě. A není"
+    },
+    {
+      "start": 2633.145,
+      "text": "to jenom Google, jsou to další firmy, ale jako že pro Google cyklidit je důležitá."
+    },
+    {
+      "start": 2638.2651,
+      "text": "Ono je takový hezky jako přísloví, že tu důvěru buduje roky, ale přírodní můžeš věku"
+    },
+    {
+      "start": 2643.71,
+      "text": "v minutě. A tím, že vlastně to je vlastně tak jako citliví téma a Google"
+    },
+    {
+      "start": 2648.67,
+      "text": "tam má furt takový to, že je na něho koukat, no jo, to 10, co"
+    },
+    {
+      "start": 2651.39,
+      "text": "jako dělá tu reklamu, tak vlastně tu důvěru si buduje a myslím si, že si"
+    },
+    {
+      "start": 2656.03,
+      "text": "jako buduje dobře. Perfektní. Dobře, zvětším se trochu bezpečnějc, když jsme začínali, což je fajn."
+    },
+    {
+      "start": 2663.375,
+      "text": "Ještě jedna věc, bavíme se I o té vlně Googlu, která teď jede to přímo"
+    },
+    {
+      "start": 2669.4548,
+      "text": "tsunami a je tady taky jedna žhavá novinka, a to je propojení Gemiinaj a Applu."
+    },
+    {
+      "start": 2675.85,
+      "text": "Co o tom víš, že by měl vlastně na technologiích Applu běžet Gemiinaj jako asistent,"
+    },
+    {
+      "start": 2682.73,
+      "text": "by to mě propojit se Siri Mně se právě, když jsme se bavili o té"
+    },
+    {
+      "start": 2686.805,
+      "text": "Security a bezpečnosti ve vztahu k AI, tak tenkrát Apple přišel s docela dobrým nápadem."
+    },
+    {
+      "start": 2692.9648,
+      "text": "Říkám je tomu kaskád interferenční systém, kdy ta AI měla běžet nějaký základní model přímo"
+    },
+    {
+      "start": 2701.8901,
+      "text": "v telefonu na tvém hardwaru, takže on premiz se mi líbilo, a když potřebovala větší"
+    },
+    {
+      "start": 2707.25,
+      "text": "kontexový okno, tak volala do nějakého Apple cloudu a pak teprve měla využívat snad tenkrát"
+    },
+    {
+      "start": 2715.4849,
+      "text": "GPT, nějaký 35 nebo 4, ale z toho nezbylo nějak nic. Nevím, co se vlastně"
+    },
+    {
+      "start": 2721.9648,
+      "text": "s tím stalo. Vidíme, jako že 10 Apple nefunguje, jako do té vztahu AI, nemají"
+    },
+    {
+      "start": 2728.8398,
+      "text": "to integrovaný pořád v Siry, v něčem, v telefonu. A to, co tam je, je"
+    },
+    {
+      "start": 2734.2798,
+      "text": "taková legrace oproti tomu, co třeba má Google. Takže řekni, jestli víš o tom něco,"
+    },
+    {
+      "start": 2739.935,
+      "text": "jak to bude fungovat a co vlastně, s čím přijde Google do Applu. Nemám asi"
+    },
+    {
+      "start": 2746.095,
+      "text": "jako open insigde, že bych řekl, bude to takhle, protože jsem se o tom s"
+    },
+    {
+      "start": 2749.135,
+      "text": "někým konkrétním bavím bavil, ale řeknu můj, jakoby pohled, co kromě ji zase, že 10"
+    },
+    {
+      "start": 2755.72,
+      "text": "koncept toho, ono se tomu říká technicky Fedeted learning, Ferovaný učení, tak o té konce,"
+    },
+    {
+      "start": 2761.72,
+      "text": "u který Google má vymyšlený I pro svůj Android. Takže když si zadáte Federejte laarning,"
+    },
+    {
+      "start": 2767.695,
+      "text": "možná I komiks, tak Google to má zpracovaný formu komiksu, už jako příští ty roky,"
+    },
+    {
+      "start": 2771.855,
+      "text": "je to fakt jako hezký a vysvětluje to tam, jak to bude nebo může být,"
+    },
+    {
+      "start": 2775.695,
+      "text": "že prostě každý na svém telefonu může mít svoji vlastně kumulé inteligencí, která se dotrénovává"
+    },
+    {
+      "start": 2780.57,
+      "text": "vlastně tam jakoby běží. A proč tam ještě nejsme? Protože ty telefony jako ta masa"
+    },
+    {
+      "start": 2785.3699,
+      "text": "není ještě jako výkonná, zároveň Google ty svoje TiP dává do těch svých pixelů, ale"
+    },
+    {
+      "start": 2790.25,
+      "text": "samozřejmě je potřeba se dostat nějakou masu, aby to jeho uvolnil. Takže umíme si představit,"
+    },
+    {
+      "start": 2793.69,
+      "text": "že to může být jedna z věcí, kterou budeme mít, že můžeme mít nějaký svůj"
+    },
+    {
+      "start": 2797.335,
+      "text": "vlastní model Privěsy, který bude na tom zařízení a bude nějakým způsobem fungovat. To ukazuje"
+    },
+    {
+      "start": 2803.815,
+      "text": "pěkně I to, že Google kromě Gyminaj má I svůj model Jema, což je open"
+    },
+    {
+      "start": 2807.575,
+      "text": "source model, který má víc parametrů a může běžet Flynu na zařízení nebo v telefonu."
+    },
+    {
+      "start": 2812.6199,
+      "text": "Co se týká toho Applu, tak mezi Googlem a Aplem, ačkoliv se kolikrát jako hasté"
+    },
+    {
+      "start": 2817.58,
+      "text": "a 4, tak je tam zajímavý byznysový vztah, že Google vlastně platí Applu za to,"
+    },
+    {
+      "start": 2823.66,
+      "text": "že je jako první vyhledávač v telefonu. Nevím, jestli kolik to je ale dělat. Když"
+    },
+    {
+      "start": 2828.9448,
+      "text": "vše 20 miliard. Jenom taky. Takže je tam vlastně takový pěkný, že oni možná se"
+    },
+    {
+      "start": 2834.545,
+      "text": "to zase zpátky jako vykryjou, že je vynam 20, my máme jako pět, ale vlastně"
+    },
+    {
+      "start": 2839.345,
+      "text": "jako že vědí, co od sebe očekávat. Druhá věc, že třeba I cloud jako takový,"
+    },
+    {
+      "start": 2845.5999,
+      "text": "myslím, že už teďka běží na Google cloudu, takže jako ta infrastruktura Apple není typicky,"
+    },
+    {
+      "start": 2850.4,
+      "text": "že jo cloudovi. 10 je spíš jako dobrý v těch telefonech, designu, seriálech, ale vlastně"
+    },
+    {
+      "start": 2855.385,
+      "text": "to, že by jako vytvářel data centra, tak třeba myslím, že I cloud běží nebo"
+    },
+    {
+      "start": 2860.105,
+      "text": "běžel na GCP, takže vlastně tam nějaká historická zkušenost I s tím poskytováním. No a"
+    },
+    {
+      "start": 2865.945,
+      "text": "to, co by mělo být dodávaný do toho Applu, do toho iPhonu, tak by mělo"
+    },
+    {
+      "start": 2870.59,
+      "text": "být nějaká umělá inteligence, která může být oddělena od Gyminaj. Každopádně v těch podmínkách, které"
+    },
+    {
+      "start": 2875.79,
+      "text": "jsou tak jako to, že se nebude tomu říkat Gymina, že to bude oddělena věc."
+    },
+    {
+      "start": 2880.51,
+      "text": "To znamená marketinguje se nebude říkat, že Giina je v iPhonu, ale že umělá inteligence"
+    },
+    {
+      "start": 2885.265,
+      "text": "nějaká je vlastně v Googlu, teda v Apple. Takže bude tam nějaký způsob, ale jsou"
+    },
+    {
+      "start": 2890.865,
+      "text": "to věci, které zase mám vyčtené a není to věc, ale to spíše jenom zajímavý"
+    },
+    {
+      "start": 2894.625,
+      "text": "se podívat, že s tím inferide learninggem a samozřejmě s tím byznyslovovým vztahem, který tam"
+    },
+    {
+      "start": 2899.67,
+      "text": "tak jako vzniká a že tak velký hráči si dokážou jako porozumět domluvit. To všechny."
+    },
+    {
+      "start": 2905.91,
+      "text": "Velice se zajímavý super povídání. I když ne díky, že si dorazil, bylo to perfektní."
+    },
+    {
+      "start": 2909.7952,
+      "text": "Spousta zajímavých typů novinek a insigItů. My děkujeme, že nás sledujete. Zůstaňte s námi a"
+    },
+    {
+      "start": 2916.995,
+      "text": "uvidíme se zase u další epizody na 3DI. Tak jo, mějte se fajn. Ahoj. Ahoj,"
+    },
+    {
+      "start": 2921.475,
+      "text": "mějte zase. Ahoj a díky to pozvání. Díky. Díky, pane."
+    }
+  ],
+  "analysis": {
+    "summary": "Hostem podcastu 3AI je Ivan Kutil, spoluzakladatel společnosti Appasatory a držitel titulu AI osobnost roku 2025. Rozhovor se zaměřuje na aktuální pozici společnosti Google v oblasti umělé inteligence, vysvětluje vnitřní transformaci firmy a vznik modelů řady Gemini. Diskuse pokrývá rozdíly mezi vývojářskými a podnikovými nástroji (Vertex AI vs. AI Studio), význam vlastního hardwaru (TPU) pro efektivitu výpočtů a nastupující éru autonomních agentů. V závěru se host věnuje bezpečnosti firemních dat, identifikaci syntetického obsahu pomocí SynthID a strategickému partnerství mezi Googlem a Applem.",
+    "highlights": [
+      {
+        "title": "Zrození Gemini a konec 'otloukánka'",
+        "perex": "Google po počátečním zaváhání aktivoval krizový režim 'Red Code' a sloučil divize Google Brain a DeepMind. Výsledkem je model Gemini, který díky propojení výzkumných týmů a obrovskému kontextovému oknu začíná technologicky utíkat konkurenci."
+      },
+      {
+        "title": "Agenti s vlastní peněženkou",
+        "perex": "Budoucnost AI nespočívá jen v chatu, ale v autonomních agentech. Google vyvíjí protokoly jako A2A (Agent-to-Agent) a AgePay, které umožní umělé inteligenci samostatně komunikovat s jinými systémy a dokonce provádět platby za služby bez přímého zásahu uživatele."
+      },
+      {
+        "title": "Boj proti AI slopu a digitální identita",
+        "perex": "V době, kdy se internet plní syntetickým obsahem, sází Google na technologii SynthID. Tato metoda umožňuje vkládat neviditelné vodoznaky přímo do struktury textu, obrázků i videí, což usnadňuje identifikaci obsahu vytvořeného umělou inteligencí."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Úvod a představení AI osobnosti roku",
+        "start_time": 0.4
+      },
+      {
+        "title": "Role Google Cloud Premier Partnera",
+        "start_time": 203.2
+      },
+      {
+        "title": "Inženýrská převaha a hardware (TPU)",
+        "start_time": 513.0
+      },
+      {
+        "title": "Red Code a transformace Googlu v AI lídra",
+        "start_time": 717.7
+      },
+      {
+        "title": "Orientace v produktech: AI Studio, Vertex a Gemini",
+        "start_time": 1118.2
+      },
+      {
+        "title": "Příběh kódového označení Nanobanana",
+        "start_time": 1597.6
+      },
+      {
+        "title": "Autonomní agenti a nové komunikační protokoly",
+        "start_time": 1711.8
+      },
+      {
+        "title": "Syntetický obsah a vodoznakování SynthID",
+        "start_time": 2203.0
+      },
+      {
+        "title": "Bezpečnost dat a sdílená odpovědnost",
+        "start_time": 2468.1
+      },
+      {
+        "title": "Partnerství Google a Apple v oblasti AI",
+        "start_time": 2663.3
+      }
+    ],
+    "keywords": [
+      "Ivan Kutil",
+      "Google Gemini",
+      "Appasatory",
+      "Vertex AI",
+      "TPU",
+      "AI agenti",
+      "SynthID",
+      "Google Cloud",
+      "umělá inteligence",
+      "kyberbezpečnost"
+    ]
+  }
+}

@@ -1,0 +1,1898 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "Nebaví vás tvorba prezentací? AI to vyřeší za vás a vy můžete na kafe ",
+  "filename": "AI_EP_13Full.mp4",
+  "transcript": [
+    {
+      "start": 0.32,
+      "text": "Ahoj a vítejte u dalšího dílu našeho podcastu na 3AA, který je součástí studia vlny."
+    },
+    {
+      "start": 6.72,
+      "text": "Všechny naše díly a spoustu dalšího super obsahu najdete na stránkách w.vl.cz, moje jméno je"
+    },
+    {
+      "start": 12.0,
+      "text": "Zdeněk a dneska je tady se mnou jako vždycky Alex. Ahoj. Ahoj. Alexi, dneska se"
+    },
+    {
+      "start": 17.125,
+      "text": "budeme bavit a uděláme úplně první díl o konkrétním nástroji a bude to o prezentacích."
+    },
+    {
+      "start": 22.324999,
+      "text": "Takže asi víš trochu kam mířím. Podíváme se na GAMU a trochu si to srovnáme"
+    },
+    {
+      "start": 28.005,
+      "text": "s Googlem a s Microsoft. Používá kemu? Pořád, pořád. Vlastně ta výhoda je, že dřív"
+    },
+    {
+      "start": 36.41,
+      "text": "si poslal email a tam se něco napsal nebo si poslal nějaký textový dokument, nějaký"
+    },
+    {
+      "start": 41.77,
+      "text": "brief a dneska to hodíš to, co sis vygeneroval chatu GPT do Gami a rovnou"
+    },
+    {
+      "start": 48.074997,
+      "text": "pošeš prezentaci, takže klienti potom říkají, já, že jste rychle zvládl tu prezentaci, takže Gumu,"
+    },
+    {
+      "start": 54.155,
+      "text": "já miluju. Já taky používám, zajímavý je, že my máme plapsaný Google workspace firemní, kde"
+    },
+    {
+      "start": 60.03,
+      "text": "je samozřejmě k dispozici Google slide, napojení a rozšíření nad nimiina Google workspace a stejně"
+    },
+    {
+      "start": 64.83,
+      "text": "používáme gumu. Já ji taky si s ní často vypomáhám, protože tyhle aplikace, jak v"
+    },
+    {
+      "start": 70.825005,
+      "text": "Microsoftu, tak Googlu mají pořád nějaké omezení, o tom se budeme dneska bavit. Ale mrkneme"
+    },
+    {
+      "start": 75.145004,
+      "text": "se přímo na tu gamu, jakým způsobem se to dá krásně využít, co všechno umí,"
+    },
+    {
+      "start": 78.625,
+      "text": "protože to není jenom o prezentacích, I když o těch dneska budeme hodně mluvit. Já,"
+    },
+    {
+      "start": 82.425,
+      "text": "jestli si správně vzpomínám, ty jsi v ní dělat I nějaké webovky, Je to možné?"
+    },
+    {
+      "start": 85.8,
+      "text": "Dělal osobní web pro jeden startup a zvládneme vlastně třeba za dvě hodiny českou anglickou"
+    },
+    {
+      "start": 94.12,
+      "text": "verzi. Takže skvělý. Super, super. Perfektní, já jsem v tom dělal dokonce I nějaký obsah"
+    },
+    {
+      "start": 99.4,
+      "text": "na sociální sítě, takže to má konektivitu na LinkedIn, takže když už nějaký karosesel nebo"
+    },
+    {
+      "start": 103.255,
+      "text": "něco, co vydrželo zbytečně dlouho nebo by si musel skočit třeba do Canvy a podobně,"
+    },
+    {
+      "start": 107.575,
+      "text": "tak jsem schopný to dát dohromady. No nic, pojďme se na to rovnou mrknout. Gama,"
+    },
+    {
+      "start": 112.76,
+      "text": "Všechny vždycky zajímá a já jsem se tomuhle dílu vlastně trochu vyhýbal, říká jsem si"
+    },
+    {
+      "start": 117.16,
+      "text": "ty jeho prezentace, co tady budeme jako povídat, to máme za pět minut v oklý"
+    },
+    {
+      "start": 120.6,
+      "text": "každý zná prezentace. Ale my z toho furt vrací jako bumeranrán, nemáte nějaký nástroj na"
+    },
+    {
+      "start": 125.479996,
+      "text": "ty prezentace, 10 náš Microsoft nebo 10 náš googly, pořád neumí tohle a tohle. Typicky"
+    },
+    {
+      "start": 129.875,
+      "text": "se odkazují na problém s držení nějaký šablon nebo korporádního designu."
+    },
+    {
+      "start": 137.475,
+      "text": "Dobře, pojďme to zkusit a mrkneme se na to, když je tolik poptávka zrovna od"
+    },
+    {
+      "start": 141.98999,
+      "text": "potom Lejem. A tak gama. Ta stojí v nějakém základu, pokud si proč do té"
+    },
+    {
+      "start": 146.39,
+      "text": "placené verze 10 dolarů. Ta pro běžný použití úplně normálně stačí, máš k dispozici nějakých"
+    },
+    {
+      "start": 151.98999,
+      "text": "20 kartiček nebo slajdu, který tam můžeš vytvořit, na to ale AI generování. Pokud chceš"
+    },
+    {
+      "start": 157.765,
+      "text": "udělat další prezentaci manuálně, samozřejmě vždycky můžeš. Já jsem vlastně dlouho tu, kdo mu používá"
+    },
+    {
+      "start": 165.045,
+      "text": "na těch různých free účtech, jak mám asi 4 gmail, tak jsem si vždycky, když"
+    },
+    {
+      "start": 170.1,
+      "text": "došli ty kredity, tak jsem se předpínal. Takže člověk si docela vydrží s tím free"
+    },
+    {
+      "start": 175.22,
+      "text": "účtem, což by podle mě dobrý říct, ať zkoušej klidně přes 10 free účet, podle"
+    },
+    {
+      "start": 180.74,
+      "text": "mě tam máš třeba pět prezentací úplně 4 free. No je to tak. Tam se"
+    },
+    {
+      "start": 184.605,
+      "text": "to počítá všude na kredity, lomeno token a záleží, jak moc velké prezentace samozřejmě děláš."
+    },
+    {
+      "start": 189.725,
+      "text": "V té free verzi má 400 kreditů a 10 slidu, které můžeš vygenerovat z ruky,"
+    },
+    {
+      "start": 195.245,
+      "text": "což je fajn. Ale těch 10 dolaruje za mě úplně v pohodě a samozřejmě témové"
+    },
+    {
+      "start": 199.62001,
+      "text": "verze tady jsou, podobně jako to všichni znají třeba chat GPT atd. Takže dá se"
+    },
+    {
+      "start": 204.02,
+      "text": "nad tím hezky kooperovat. No a co mě k tomu dovedlo? Když se podíváme přímo"
+    },
+    {
+      "start": 210.1,
+      "text": "do té gami, do toho nástroje, je právě ta rychlost a efektivita v momentě, kdy"
+    },
+    {
+      "start": 215.33499,
+      "text": "ty máš nějaký podklad anebo nápad a chceš rychle vygenerovat 10 výstup. Mně se líbí,"
+    },
+    {
+      "start": 221.095,
+      "text": "že občas to můžu odkliknout, když mám udělat tu rešerši a jít si na kafe,"
+    },
+    {
+      "start": 225.36,
+      "text": "protože my si to hezky generuje. To takový hezký pocit, že pracujeme pracuje za tebe."
+    },
+    {
+      "start": 229.84,
+      "text": "Že tam nepracuje, že jo. Ale vlastně pracuje. Pojďme si rychle jenom vytvořit, aby bylo"
+    },
+    {
+      "start": 235.84,
+      "text": "úplně jasné, co tím myslíme, když něco generuje prezentaci za vás. Protože spousta uživatelů, tak"
+    },
+    {
+      "start": 242.285,
+      "text": "jak se s tím setká na školních, má problém v tom, že si představu jasně."
+    },
+    {
+      "start": 245.325,
+      "text": "AI mi pomůže napsat 10 text na 10 jeden slide a já si to pak"
+    },
+    {
+      "start": 248.605,
+      "text": "z formátů nebo něco."
+    },
+    {
+      "start": 251.965,
+      "text": "A když mluvím o tom generuje samo, tak si představí tohle. Ale ne to, co"
+    },
+    {
+      "start": 255.57,
+      "text": "budu ukazovat právě teď. Když tedy kliknu na tu vytvořit novou prezentaci úplně od nuly,"
+    },
+    {
+      "start": 260.61002,
+      "text": "tak samozřejmě tady je celá řada možností, které dneska využijeme a podíváme se na ně."
+    },
+    {
+      "start": 264.53,
+      "text": "Můžeš vložit čistý text, pokud ho někde máš, můžeš na aplodovat soubor, pokud někde máš"
+    },
+    {
+      "start": 269.71503,
+      "text": "nějaké poznámky, anebo dokonce existující prezentaci, kterou jste jenom vyleštit, aby vypadala líp a třeba"
+    },
+    {
+      "start": 275.23502,
+      "text": "zachovat obsah. Taky si ukážeme. Ale já zvolit dneska v tomto prvním kroku"
+    },
+    {
+      "start": 281.55,
+      "text": "možnost číslo jednak generovat. A tady jak vidíš, že jo, tak my se dneska byly"
+    },
+    {
+      "start": 286.43,
+      "text": "zaměřovat na ty prezentace. Nicméně webové stránky, dokumenty nebo obsahovat sociální sítě nejsou problém. My"
+    },
+    {
+      "start": 292.27,
+      "text": "si vygenerujeme prvních řekněme šest kartiček nebo slidu na nějaký téma, a který já tady"
+    },
+    {
+      "start": 298.39502,
+      "text": "nebudu teďka pottit, ale schválně, co nám tady gama nabízí. Takže může to být digitální"
+    },
+    {
+      "start": 302.23502,
+      "text": "marketingové trendy nebo třeba jak navrhnout uživatelský rozhraní pro mobilní aplikaci. Docela dobrý, tak jo,"
+    },
+    {
+      "start": 308.55502,
+      "text": "tak schválně. To by mohlo být takové interaktivnější. V momentě, kdy já na to kliknu,"
+    },
+    {
+      "start": 313.00998,
+      "text": "můžu si vygenerovat dalším kroku osnovu, která je vždycky editovatelná. To se mi líbí, že"
+    },
+    {
+      "start": 317.88998,
+      "text": "v tenhle moment si ještě můžeš uřídit ty myšlenky,"
+    },
+    {
+      "start": 321.97,
+      "text": "po přehazovat karty, případně doplnit, cokoliv potřebuješ. Zdeňku víme, jaký model zatím leží? Na čem"
+    },
+    {
+      "start": 328.945,
+      "text": "to běží? Myslíš, jazykový a nebo difúzní? Jazykový, jazykový. Hele, je to kombinace. Oni používají"
+    },
+    {
+      "start": 334.785,
+      "text": "typicky Open AI, ale občas nakupují I na na Gymina jako takový. Docela zajímavá je"
+    },
+    {
+      "start": 341.08,
+      "text": "ta možnost práce s těmi difúzníma dolaama, to se chvilku ukážeme, proč tam chceme pracovat,"
+    },
+    {
+      "start": 345.8,
+      "text": "že jo? Je tam flax, je tam nanobaná, je tam spousta dalších věcí, které jsou"
+    },
+    {
+      "start": 350.59998,
+      "text": "fajn. Hned si to ukážeme. V momentě, kdy ty potřebuješ zajistit nějakou konzistenci prezentace, co"
+    },
+    {
+      "start": 358.42502,
+      "text": "se týče obsahu, tak můžeš říct, že to chceš třeba stručně podrobně podle toho jakým"
+    },
+    {
+      "start": 361.785,
+      "text": "způsobem prezentuješ nebo jak se ti to hodí. Já dám třeba podrobné informace a nějakou"
+    },
+    {
+      "start": 365.945,
+      "text": "vizualizaci. Těch je tady celá řada, my se potom podíváme na to, jak si to"
+    },
+    {
+      "start": 370.2,
+      "text": "uzpůsobit svým potřebám, takže já zvolím třeba tuhle. A tady takhle zrovna je 10 zdroj"
+    },
+    {
+      "start": 375.22,
+      "text": "těch obrázků, který můžeš vložit, buďto může být automaticky nebo to můžou být webové obrázky,"
+    },
+    {
+      "start": 380.975,
+      "text": "případně ilustrace dokonce animovaný Gify, všechno tohle to zvládne. A v tom posledním bodě je"
+    },
+    {
+      "start": 386.895,
+      "text": "potom model jo, takže tady vidíšlák, víš tady na Nobeana, pročko dokonce, který ti teda"
+    },
+    {
+      "start": 392.255,
+      "text": "žere nějaké kredity dost výrazně. Je tady ideogram, který už dlouho nepoužíval úplně upřímně, ale"
+    },
+    {
+      "start": 398.85,
+      "text": "mají novou verzi trojku, takže Luma a všechno, co by sis mohl přát, je tady"
+    },
+    {
+      "start": 403.97,
+      "text": "dokonce I Leonardo, takové ty věci, nebo Hele."
+    },
+    {
+      "start": 409.10498,
+      "text": "No vidíš naši kluci z produkce to používají docela často. Je to v kraje jako"
+    },
+    {
+      "start": 414.865,
+      "text": "součástí. Stejně jako kven. Což jsi se to nějak v činění? Jo jo, přesně tak,"
+    },
+    {
+      "start": 421.77,
+      "text": "Takže a 10 kódem docela dobrej mimochodem, jo? Už jsem na tom něco zkoušel. Ty"
+    },
+    {
+      "start": 426.00998,
+      "text": "čínmu doby hodně dobrý. Už jsme se tady o tom bavili. A pokud víš, tak"
+    },
+    {
+      "start": 431.21,
+      "text": "si samozřejmě může říct let na banán nebo fluLux. Je tam nano banán, ať máme"
+    },
+    {
+      "start": 436.785,
+      "text": "nejlepší výztu. Jasně. Hned si tady zvolíš tu stylizaci, takže pojďme do fotorealisti části, protože"
+    },
+    {
+      "start": 442.385,
+      "text": "to chceme testnout. No a v momentě, kdy potřebuješ nějaký další pokyny klíčový slova, prostor"
+    },
+    {
+      "start": 447.61,
+      "text": "tady proto samozřejmě. Já to teďka nechám generovat a pojďme se mrknout, jak to vypadá."
+    },
+    {
+      "start": 452.41,
+      "text": "Já když si to vygeneruje, tak jenom tady zrovna ty úrovně té stylizace, to je"
+    },
+    {
+      "start": 457.69,
+      "text": "prostě geniální v tom UX v tom rozhraní, že běžného uživatele při generování prezentace nebo"
+    },
+    {
+      "start": 464.785,
+      "text": "tvorbě prezentace by ani nenapadlo, že vlastně může vybrat nějakou stylizaci. A teď on mně"
+    },
+    {
+      "start": 470.865,
+      "text": "se strašně líbí na té Gammě, to uživatelský rozhraní, to UX, jak tě to vede"
+    },
+    {
+      "start": 476.5,
+      "text": "a jak ti prostě dá rovnou vybrat věci, na které by tě ani vlastně nenapadly,"
+    },
+    {
+      "start": 480.66,
+      "text": "ale umožní ti prostě tu prezentaci udělat jenom na pár kliků, ani nemusíš nic v"
+    },
+    {
+      "start": 485.94,
+      "text": "zásadě psát, že jo, nemusíš tam nic vkládat. Je to tak? To je geniální. Je"
+    },
+    {
+      "start": 491.64502,
+      "text": "to super. Já to chytnu, to je tlačítko a pojďme na to. To je moje"
+    },
+    {
+      "start": 495.725,
+      "text": "nejoblíbenější část, jak se tam zjevý vždycky. Je Magic. Jo,"
+    },
+    {
+      "start": 501.885,
+      "text": "takže takhle to jede prostě. Začne se generovat obsah, včetně obrázků podle toho, jak jsme"
+    },
+    {
+      "start": 506.53998,
+      "text": "si to zvolili, možná ty obrázky bylo trochu jdu trvat, protože nanobanána, proččko, ale už"
+    },
+    {
+      "start": 512.94,
+      "text": "to frčí. Ta vizuální stránka je úplně geniální, že jo, samozřejmě. Když si vzpomenu, jak"
+    },
+    {
+      "start": 518.485,
+      "text": "jsem vždycky udělal obsah té prezentace textově, pak jsem se to snažil odhladit, aby to"
+    },
+    {
+      "start": 523.125,
+      "text": "nějak vypadalo. Nikdy mi to moc nešlo, že jo, musel jsem spolupracovat s grafikama a"
+    },
+    {
+      "start": 528.00494,
+      "text": "podobně. Je to úplně ty prezentace, je to strašně, občas prostě. Je to na nezbytnost,"
+    },
+    {
+      "start": 534.05005,
+      "text": "kterou tam musíš mít, ale dneska si to můžeš takhle krásně vygenerovat, což je super."
+    },
+    {
+      "start": 538.77,
+      "text": "A ty věci, co se s ním dají teďka dělat, jsou úplně geniální. Jestli se"
+    },
+    {
+      "start": 541.89,
+      "text": "mi to líbí určitě. Takže pojďme se na to mrknout. Máme první pražskou, zatím se"
+    },
+    {
+      "start": 546.29004,
+      "text": "nám generuju ještě ty obrázky, jak jsem očekával, bude očekával, bude to chvilku trvat, a"
+    },
+    {
+      "start": 550.955,
+      "text": "že o levé části máš k dispozici to menu, kdy můžeš samozřejmě jednoduše přetahovat karty"
+    },
+    {
+      "start": 556.075,
+      "text": "podle toho, jak potřebuješ, aniž by to bylo nějak složitý, na to jsou všichni zvyklí."
+    },
+    {
+      "start": 562.81,
+      "text": "Ty na každém tom slidu, a už máme tady první obrázek, krásný, super. Každá je"
+    },
+    {
+      "start": 570.81,
+      "text": "ta část samozřejmě editovatovatelná, a teď, kde je další to kouzlo, Na každém slidu máš"
+    },
+    {
+      "start": 576.885,
+      "text": "úpravy pomocí umělé inteligence, který ti zase nabídnou přesně to, na co ty si narážil"
+    },
+    {
+      "start": 582.405,
+      "text": "při té stylizaci, zlepšit psaní, prodloužit dobu, zkrátit anebo moje oblíbený třeba buď konkrétnější. Zdá"
+    },
+    {
+      "start": 588.405,
+      "text": "se mi, že 10 slide je moc rozplyzlý, tak prostě To jsem se chtěl zeptá."
+    },
+    {
+      "start": 593.56,
+      "text": "Mně se to častá, že mi to udělá 10 slide větší, to se stalo tady."
+    },
+    {
+      "start": 597.48004,
+      "text": "Zvládneš ho přes tohle dialog okno zmenšit? Hele, to je dané těmi obrázkami jako takovými,"
+    },
+    {
+      "start": 603.555,
+      "text": "takže v momentě, kdyby si editovat tenhle obrázek, tak se ti poměrově mladší den slide."
+    },
+    {
+      "start": 608.03503,
+      "text": "Není to ani tak daný tím Takže to udělat 10 obrázek. To udělá 10 obrázek."
+    },
+    {
+      "start": 612.835,
+      "text": "To nativní nastavení gamaami je, že pokud tam máš třeba vlastní graf někde v nějaké"
+    },
+    {
+      "start": 616.515,
+      "text": "prezentaci, který už existuje, a chceš ho sem vložit jedna ku jedné, tak on se"
+    },
+    {
+      "start": 620.62,
+      "text": "ho snaží roztáhnout do toho okna, který má k dispozici, aby mu to tam fylo,"
+    },
+    {
+      "start": 625.58,
+      "text": "a často to nečitelný, anebo se to moc stáhne, takže ti to může vrátit do"
+    },
+    {
+      "start": 629.42,
+      "text": "půlvodní postavení, Ono se ti to ještě udělat takový gradient, jako pozadí ví, že nemusíš"
+    },
+    {
+      "start": 634.245,
+      "text": "řešit, že to máš jako tak jako tišněšlelí něco z excelu, na bílém pozadí na"
+    },
+    {
+      "start": 638.72504,
+      "text": "nějakou barevnou, takže to s tím pracovat umí, ale je to o těch obrázcích, jako"
+    },
+    {
+      "start": 643.28503,
+      "text": "když se ti to takhle táhne. Mimochodem tohleto fluidní, oni tomu tak říkají, tekoucí rozhraní"
+    },
+    {
+      "start": 650.33,
+      "text": "nebo respektive aspektjší, poměrně stran těch slidů lze vypnout, takže ty můžeš dát doma 16"
+    },
+    {
+      "start": 655.05005,
+      "text": "9 a máš vyřešeno, stačí jenom na vstupu zvolit. Tak to je pak ukážeš kde,"
+    },
+    {
+      "start": 659.635,
+      "text": "protože Je to jednoduché, stačí se mnou zvolit forma prezentace a hned se vejdeš do"
+    },
+    {
+      "start": 665.15497,
+      "text": "toho, co potřebuješ, pokud ti tohle zrovna nevyhovuje. Nicméně v téhle části je vždycky fajn,"
+    },
+    {
+      "start": 670.675,
+      "text": "že si můžeš cokoliv upravit, stačí napsat promptík a jedeš, jo. Moje oblíbený, co často"
+    },
+    {
+      "start": 676.31,
+      "text": "používáme je, když se mi stane, že tam mám hodně textu, tak označím 10 text"
+    },
+    {
+      "start": 679.75,
+      "text": "a dám zviditel, to je tohle. A on to buď zvýrazní, nebo tomu dodá nějakou"
+    },
+    {
+      "start": 684.95,
+      "text": "info grafiku a podobně. Což je opravdu super, jo. Můžeme si to ukázat. Ukaž, ukaž."
+    },
+    {
+      "start": 690.435,
+      "text": "Tenhle 10 moment, já můžu třeba tady tzv. Agend, jo, který je k dispozici. To"
+    },
+    {
+      "start": 698.59503,
+      "text": "pak použijeme mimochodem k tomu, abychom celou prezentaci přeložit třeba do angličtiny. Nemusíš prostě slide"
+    },
+    {
+      "start": 703.85,
+      "text": "by slide. Funguje to dobře. Vždycky ti v momentě kdy to naběhne, tak ti nabídne"
+    },
+    {
+      "start": 710.41,
+      "text": "pohled na ty dvě věci, můžeš si interaktivně překlikávat, takže"
+    },
+    {
+      "start": 716.25,
+      "text": "on už teď upravuje tu kartu,"
+    },
+    {
+      "start": 721.02496,
+      "text": "Tady je ta předchozí, tady klepe další, a tady vidí, že on přidal nějaký další"
+    },
+    {
+      "start": 725.425,
+      "text": "rozhraní. On chtěl zhmotnit tu myšlenku, kterou my se tady bavit o nějakém UX té"
+    },
+    {
+      "start": 730.545,
+      "text": "aplikace, takže on jsem hodil, aby to mohlo vypadat. Koukám, že nano banán v téhle"
+    },
+    {
+      "start": 735.65,
+      "text": "verzi má pořád problém s tím psaní. Víš ty texty? To už mě trochu zklamalo"
+    },
+    {
+      "start": 741.09,
+      "text": "teda musím být upřímný, protože mám pocit, že tohle to už by měli umět, protože"
+    },
+    {
+      "start": 746.14496,
+      "text": "dnes taky se dneska podíváme ještě na notebooku, ale kde prezentace nově můžeš dělat taky."
+    },
+    {
+      "start": 749.505,
+      "text": "Nevím, jestli o tom víš. Tam to funguje dobře. Já jsem se teda včera hrál"
+    },
+    {
+      "start": 754.865,
+      "text": "asi hodinus nanobaná na fotkách, která jako ta proverze teď dokáže fakt neskutečný, ale pravda,"
+    },
+    {
+      "start": 763.2,
+      "text": "že s textem se toho neprac, pracoval jsem třeba s odrazama. A to jako jsem"
+    },
+    {
+      "start": 768.64,
+      "text": "fakt čuměl, co z toho už leze. A to se pak podíváme přímo v té"
+    },
+    {
+      "start": 774.135,
+      "text": "aplikaci notebookelem. Tam můžeš volit různou míru toho, jak detailní chceš třeba info grafiku nebo"
+    },
+    {
+      "start": 779.975,
+      "text": "tu prezentaci. V té největší míře detailu to občas ještě má jako trochu problém s"
+    },
+    {
+      "start": 784.535,
+      "text": "psaním, ale je to podle mě naprosto nejdál zatím, jo. Ale Co jsem chtěl ještě"
+    },
+    {
+      "start": 788.74,
+      "text": "ukázat taková rychlovka, když se ti nelíbí to rozvržení toho slidu jako takového, tak nemusíš"
+    },
+    {
+      "start": 794.1,
+      "text": "manuálně to přehazovat nebo zkoušet vkládat nějaké interaktivní prvky, můžeš klidně rychle na jedno klik,"
+    },
+    {
+      "start": 799.22,
+      "text": "vyzkoušet nové rozvržení toho slidu, nějakou jinou vizualizaci. Tady těch nabídne celou řadu. Ty si"
+    },
+    {
+      "start": 804.485,
+      "text": "řekneš OK, tak mně se třeba líbí víc tohle, jo? Nebo naopak tohle. To se"
+    },
+    {
+      "start": 808.885,
+      "text": "můžu, že zrovna Velcome back Alex?"
+    },
+    {
+      "start": 815.24,
+      "text": "Náš další díl bude konspiračních teoriích, takže já si poslouchá. Já"
+    },
+    {
+      "start": 821.88,
+      "text": "to pojďme"
+    },
+    {
+      "start": 826.44,
+      "text": "velice často, prostě změnit 10 design, jak mě to vyhovuje a je to fajn. No"
+    },
+    {
+      "start": 830.325,
+      "text": "a v téhleté části potom samozřejmě můžu kdykoliv přidat slide, se kterým si můžu shrát."
+    },
+    {
+      "start": 836.085,
+      "text": "To rozvržení je interaktivní, a tady bych chtěl poukázat na pár dalších věcí, které jsou"
+    },
+    {
+      "start": 840.645,
+      "text": "schovaný v tom pravým podstatním menu. Tady rychle je možnost samozřejmě vkládat základní texty, tabulky,"
+    },
+    {
+      "start": 849.15,
+      "text": "informační boxy a takovéhle interaktivní formáty, které jsou za mě super, že takhle hezky fungují."
+    },
+    {
+      "start": 855.645,
+      "text": "Ale co mě tady na tom baví, že to má napojení I na třetí strany,"
+    },
+    {
+      "start": 860.125,
+      "text": "takže v momentě, kdy ty potřebuješ, tak si můžeš tady dát nějaký konkrétní grafy, se"
+    },
+    {
+      "start": 867.80505,
+      "text": "kterými se dá úplně jednoduše pracovat, takže si řekne třeba tenhle, doplní tady konkrétní data"
+    },
+    {
+      "start": 873.3,
+      "text": "a ono ti to, když tady změním 7čku na 12ku, dobře to asi ne, tak"
+    },
+    {
+      "start": 879.06,
+      "text": "mi přepočítá 10 graf interaktivně. A zase, já si vždycky pamatuuje, jak jsem si říkal,"
+    },
+    {
+      "start": 883.625,
+      "text": "no tak tam dám slide jako jeden sloupcový a jeden tam dám koláčov, aby to"
+    },
+    {
+      "start": 887.305,
+      "text": "všichni pochopili, jo, a jeden takovýhle. To je to všechno interaktivní. Takže ty můžeš přímo"
+    },
+    {
+      "start": 894.36,
+      "text": "v té prezentaci, interaktivně volit, jaký 10 graf tam dáš, můžeš na něj kdykoliv najet"
+    },
+    {
+      "start": 902.36,
+      "text": "a vložit ho tam, což je úplně super."
+    },
+    {
+      "start": 906.68,
+      "text": "Takže tady vidíš, že mi to může zobrazovat hodnoty, když potřebuju rychle překliknu."
+    },
+    {
+      "start": 916.815,
+      "text": "To je spousta manuální práce v Excelu, který já mám rád. Mé krycí jméno je"
+    },
+    {
+      "start": 920.99,
+      "text": "pan sponka, ale To je Insade Joet Proboory. Z exiard 9. Kategorie. Ale tohle mě"
+    },
+    {
+      "start": 928.19,
+      "text": "hodně baví. No a pak je tady I napojení třeba na YouTube přímo, jo, což"
+    },
+    {
+      "start": 934.915,
+      "text": "já miluju u Googlu, protože jak mě to jedna společnost v zásadě, tam když hezky"
+    },
+    {
+      "start": 938.595,
+      "text": "stačit video, přes jenom link. Hezky se ti to zformátuje. Já tady teď pustím, taky"
+    },
+    {
+      "start": 946.26,
+      "text": "mám Google docela rád, ale pustím tady jeden hejt, a to je. Což se prostě"
+    },
+    {
+      "start": 950.98,
+      "text": "neskutečná věc, že když ty máš prezentaci v tom nativním, jak jste jmenuje. Google slide."
+    },
+    {
+      "start": 960.555,
+      "text": "A teď ty vloží, teď ty chceš upravovat přes něco, vložíš tam 10 link přes"
+    },
+    {
+      "start": 969.515,
+      "text": "Billlink na video? Myslíš? Ne, ne, když tam chci vložit tu prezentaci do Gyminaj, tak"
+    },
+    {
+      "start": 976.36005,
+      "text": "on se do ní nepodívá podle mě, že on se neumí podívat do té prezentace."
+    },
+    {
+      "start": 981.16003,
+      "text": "Určitě to neumí ChatGPT a myslím si, že to neumí ani Gyminaj. Můžu to tady"
+    },
+    {
+      "start": 985.88,
+      "text": "vyzkoušet. On ji umí vytvořit paradoxně na základě nějaký území. On neumí se do toho"
+    },
+    {
+      "start": 990.305,
+      "text": "kouknout. Nebo to nejde? Jo, já už vím, nechci teda kecat, že to je němčina,"
+    },
+    {
+      "start": 996.625,
+      "text": "ale určitě, když použiju prostě prezentaci, kterou tady mám už hotovou, a třeba je v"
+    },
+    {
+      "start": 1001.745,
+      "text": "Google Saless a vložím ji do chatu GPT, který mám napárovaný s Google drivem, tak"
+    },
+    {
+      "start": 1009.59,
+      "text": "ji prostě nepřečte. Takže já musím ty prezentaci vždycky stahovat v pdfku a pak ji"
+    },
+    {
+      "start": 1014.23004,
+      "text": "tam vkládat, což mi teda přijdou. To je to ještě problém chatu GPT, na vstupu"
+    },
+    {
+      "start": 1019.42834,
+      "text": "akceptuje jenom šest souborů typockých, a to je Texct akce, SV, Excel, Word, PowerPoint a"
+    },
+    {
+      "start": 1025.535,
+      "text": "pdf, tam čísla někde nejsou. Já vím, že tam máš 10 konektor, že vys to"
+    },
+    {
+      "start": 1031.12,
+      "text": "očekával na 10 Google drive, ale bohužel no Protože normálně ty textové soubory to číst"
+    },
+    {
+      "start": 1037.68,
+      "text": "umí, ale čeká, to si s Vámi vyzkouším,"
+    },
+    {
+      "start": 1042.435,
+      "text": "o čem je prezentace."
+    },
+    {
+      "start": 1045.715,
+      "text": "Pokračuj, já si za tím Děkuju. Ne v"
+    },
+    {
+      "start": 1050.8351,
+      "text": "pohodě. Já se vracím k tomu videu, protože I ke mně to hezky funguje. Já"
+    },
+    {
+      "start": 1054.4501,
+      "text": "jsem si tady vytvořil nebo připravil naše dílo z ideálu, našeho oblíbeného hodina a vkládám"
+    },
+    {
+      "start": 1063.41,
+      "text": "ho tady do té prezentace."
+    },
+    {
+      "start": 1066.29,
+      "text": "On se myslím hezky náhledově hodí, zase"
+    },
+    {
+      "start": 1072.105,
+      "text": "pěkně zformátované video, který je k dispozici, a podobně jako my pracujeme v Google režimu,"
+    },
+    {
+      "start": 1079.705,
+      "text": "respektive v Google prostředí, tak jsou tady některý další interaktivní věci. Ty to můžeš propojit"
+    },
+    {
+      "start": 1084.99,
+      "text": "s Instagramem, Fimou, můžeš to propojit s Mirem, dokonce I s Power BI, takže když"
+    },
+    {
+      "start": 1090.1901,
+      "text": "potřebuješ rychle prezentovat nějaké výsledky z Power BI, datových skladu a podobně, tak to nemusíš"
+    },
+    {
+      "start": 1095.31,
+      "text": "pořád odněkud screennovat, což mě baví. A já jsem si tady všiml I Google formu"
+    },
+    {
+      "start": 1100.785,
+      "text": "a zase jsem si tady jeden připravil. A když máš někde nějaký formy, že jo,"
+    },
+    {
+      "start": 1105.985,
+      "text": "potřebuješ stáhnout zpětnou vazbu nebo cokoliv dalšího, to může jednoduše vložit do prezentace u žádný"
+    },
+    {
+      "start": 1112.24,
+      "text": "linky atd."
+    },
+    {
+      "start": 1116.88,
+      "text": "Teď já mám problém v tom, že tento můj"
+    },
+    {
+      "start": 1124.575,
+      "text": "formulář, který jsem si našel, je neveřejnej, takže on se mi tady nezobrazil. Takže já"
+    },
+    {
+      "start": 1130.6549,
+      "text": "to udělám ještě jinak. To je budu furt s dám videa v tom nastavení práv"
+    },
+    {
+      "start": 1136.0149,
+      "text": "u těch videí. Pak nechtějí zobrazovat, aby se to blikat. Musí být veřejně. Než já"
+    },
+    {
+      "start": 1141.23,
+      "text": "ho z publiku a zkopíruju odkaz, teď už nám to vždycky bude fungovat, takže je"
+    },
+    {
+      "start": 1145.15,
+      "text": "taková vychytávka, kdyby se toho někdo lékař zkoušel to, tak teď už to půjde bez"
+    },
+    {
+      "start": 1150.1901,
+      "text": "problémů Go, Fenis. Jo a máš to tady, je to interaktivní, takže se můžeš rovnou"
+    },
+    {
+      "start": 1154.945,
+      "text": "10 formátř vyplnit v té prezentaci, což mě úplně baví, že ty konektory tady existujou"
+    },
+    {
+      "start": 1159.425,
+      "text": "těch třetí stran a nativně se s tím pracuje. No a v momentě tu prezentaci"
+    },
+    {
+      "start": 1164.065,
+      "text": "máme, tak ji můžeme samozřejmě našetrovat, komukoliv, spolupracovat na ní, tak jak jsou dneska všichni"
+    },
+    {
+      "start": 1168.8401,
+      "text": "zvyklí, jak z Microsoftu, tak z Googlu, exportovat ji do všech různých formátů nebo rovnou"
+    },
+    {
+      "start": 1173.64,
+      "text": "vyplivnout na nějakou třetí stranu, v tomhle případě Liketin. Co mě mimochodem baví? Já nevím,"
+    },
+    {
+      "start": 1178.36,
+      "text": "jestli to znáš, ale v momentě, kdy já mám nějakou přednášku nebo workshop, tak tu"
+    },
+    {
+      "start": 1182.995,
+      "text": "prezentaci se snažím směřovat do té gami a pak ji posílám k těm uživatelů a"
+    },
+    {
+      "start": 1186.1951,
+      "text": "zpětně sledu, kdo se na to podíval, do toho otevřel, kolik času strávil, na kterém"
+    },
+    {
+      "start": 1189.795,
+      "text": "slajdu, já to tam vidím, ty statistiky zpětně anonymně a vidím, že třeba nejvíc uživatelé,"
+    },
+    {
+      "start": 1195.84,
+      "text": "uživatelé ta část prezentace, takže bez toho, když by se zdržoval nějakým feedback na místě,"
+    },
+    {
+      "start": 1199.92,
+      "text": "tak se na to líbilo. Město stáková prezentace byla super, řekněte mít tvůj oblíbený sli,"
+    },
+    {
+      "start": 1204.3201,
+      "text": "tak nikdo neví, že to úplně uvařené po tom, co jsme tam spolupracovali, ale zpětně"
+    },
+    {
+      "start": 1208.855,
+      "text": "se na to v klidu podívají a já vidím ty data. Takže podle toho optimalizu"
+    },
+    {
+      "start": 1212.135,
+      "text": "10 obsah do budoucna, že vy Aha, tady třeba tomu nerozunuje, na tom trávili hodně"
+    },
+    {
+      "start": 1216.375,
+      "text": "času, to je zajímá. Právě to Google slied třeba neumě. Nevím o tom, že jste"
+    },
+    {
+      "start": 1220.615,
+      "text": "tam takhle byla. Přesně tak. To je docela pecka tohle. Je to dobrý. Já tady"
+    },
+    {
+      "start": 1226.05,
+      "text": "agenta rychle poprosím jenom, aby mi celou"
+    },
+    {
+      "start": 1230.05,
+      "text": "prezentaci, prosím, přelož do angličtiny."
+    },
+    {
+      "start": 1239.265,
+      "text": "Což je taky fajn. Máš to během chvilky hozený do jiného jazyka, takže ta vesta"
+    },
+    {
+      "start": 1245.105,
+      "text": "editace už není problém. 10 agend mimochodem se hodně zlepšuje. Jediné, co mě na tom"
+    },
+    {
+      "start": 1251.2999,
+      "text": "štve, je klasický pain na těch a bolest těch modelů jazykových, že ti do nadpisů"
+    },
+    {
+      "start": 1256.5,
+      "text": "a různých dalších věcí začnou psát velký písmena těch jednotlivých slov. Já nevím jestli se"
+    },
+    {
+      "start": 1260.74,
+      "text": "toho všimnout. Jeden často hodně dělají GPT, Word I s userinte interface. Já prostě potřebuju"
+    },
+    {
+      "start": 1266.815,
+      "text": "tady malý u a malý I jo. To je ale nějaká taková jako"
+    },
+    {
+      "start": 1272.8949,
+      "text": "americkáanglická gramatika, než vím to takhle. No jako vlastně nevím, já si myslím, že u"
+    },
+    {
+      "start": 1278.84,
+      "text": "některých slov jo, samozřejmě, v angličtině, není to tak němčina, že každý podstatné jméno by"
+    },
+    {
+      "start": 1283.4,
+      "text": "mělo být velký, ale zase ne takhle u každého, jo, co prostě je fakt divný."
+    },
+    {
+      "start": 1289.7949,
+      "text": "Každopádně takhle tady vytvoříte prezentaci úplně z nuly a rychle. Co se na co se"
+    },
+    {
+      "start": 1295.715,
+      "text": "musíme ještě podívat, jsou ty templaty, respektive témata, a to je přesně 10 moment, kdy"
+    },
+    {
+      "start": 1301.235,
+      "text": "ty tady můžeš nahrát vlastní prezentaci, kterou už máš, nějaký tvůj TePla firem, a on"
+    },
+    {
+      "start": 1305.95,
+      "text": "to zkopíruje, on to z analyzuje. No jasně. Kecř, a to tam nebylo, ale to"
+    },
+    {
+      "start": 1310.19,
+      "text": "je úplná novinka, ne? To není něco. Já už tady mám, hele jo, když jsem"
+    },
+    {
+      "start": 1315.3899,
+      "text": "vytvořil Alvete 1A1, kryted Sexmans Goch. Jo a tady jsem včera nahrál v rámci přípravy"
+    },
+    {
+      "start": 1324.005,
+      "text": "kredaanlesle z ideálu naší druhé firmy. On to zanalyzoval a našel tady konkrétní barvy v"
+    },
+    {
+      "start": 1333.125,
+      "text": "tom kódu, který používáme. Podíval se na fonty, který tady máme, jak je používáme naše"
+    },
+    {
+      "start": 1340.2899,
+      "text": "logo, takže identifikoval a je schopný s tím interaktivně pracovat skrze tu prezentaci. Takový 10"
+    },
+    {
+      "start": 1345.89,
+      "text": "pen, kdy máš logo v pravým horním rohu a už tam nikdy nic nedáš, protože"
+    },
+    {
+      "start": 1349.09,
+      "text": "je tam nějaká safe Zo a podobné věci, tak on je schopný to logo interaktivně"
+    },
+    {
+      "start": 1354.6649,
+      "text": "posouvat v té prezentaci tam, kde se opravdu hodí, tak aby nerušilo, super věc. No"
+    },
+    {
+      "start": 1360.0249,
+      "text": "a přehodli mi to do nějakého designu, který je tady samozřejmě připravený jako ukázka. Vidíš,"
+    },
+    {
+      "start": 1365.465,
+      "text": "že tady máš fonty, jak vypadají, ty konkrétní prvky, butny, a pokud chceš, vždycky to"
+    },
+    {
+      "start": 1370.47,
+      "text": "můžeš editovat, že kdyby si s tím teď strávil řekněme půl hodinky, hodinku času, což"
+    },
+    {
+      "start": 1374.23,
+      "text": "není nic tak hrozného na to, když se furt snaží něco lámat do nějaké šablony,"
+    },
+    {
+      "start": 1378.39,
+      "text": "můžeš si zvolit, jak chceš zaobené ty rohy, jo, všechny věci a styly. Můžeš tady"
+    },
+    {
+      "start": 1385.005,
+      "text": "přidat další samozřejmě třeba v 10 qucu slide a tak podobně, jo. Takže on ti"
+    },
+    {
+      "start": 1390.6849,
+      "text": "načte prezentace to, co tam vidí, včetně log, barev a fontu a ty s ním"
+    },
+    {
+      "start": 1396.3,
+      "text": "pak můžeš dál pracovat. Prostě máš se. Přesně teda doplnit vzdělání tady po tom. On"
+    },
+    {
+      "start": 1400.7,
+      "text": "tady třeba na ideál. Budeš gradidenty, který používáme. Jasně. Jo, on je poznal, že to"
+    },
+    {
+      "start": 1405.18,
+      "text": "není jednobarevné, že tam nějaký gradient, že má nějakou stupnovi. A nemáš v tom logo?"
+    },
+    {
+      "start": 1411.295,
+      "text": "Tady je. Akorát je bílý zrovna v tom, že 10 play to víš jako transparentní."
+    },
+    {
+      "start": 1416.815,
+      "text": "Protože já jsem zvolil černý pozadí tmavý v tenhle moment. Primárně je secondder. A drží"
+    },
+    {
+      "start": 1423.4199,
+      "text": "to 10 fond taky? Jo, drží to I fond. Samozřejmě 10 fond ještě, jo, mám"
+    },
+    {
+      "start": 1428.5399,
+      "text": "serat."
+    },
+    {
+      "start": 1431.34,
+      "text": "Bodt. Peccka. A podobně. Skvě věc jo, takže naduplikuješ a balíš. No a samozřejmě poslední"
+    },
+    {
+      "start": 1438.755,
+      "text": "věc, která je tady úplně geniální, je, že ty vytvářejíš ty prezentace, ale na základě"
+    },
+    {
+      "start": 1442.675,
+      "text": "existujícího obsahu, který někde máš. Word, nebo už nějakou prezentaci. Takže pojďme to udělat. Já"
+    },
+    {
+      "start": 1448.915,
+      "text": "tady na importu nějakej file soubor a zase možnosti, jo, PowerPoint, PDFko nebo z tvého"
+    },
+    {
+      "start": 1455.7999,
+      "text": "Google drivu, pokud máš napojeno, a případně externí budu. Takže já když jsem to jednou"
+    },
+    {
+      "start": 1463.72,
+      "text": "dělal. Teď už nevím co to bylo, ukazoval jsem právě klientovi oni měli super webové"
+    },
+    {
+      "start": 1470.4249,
+      "text": "stránky, ale neměli nějakou adekvátní prezentaci v té základní podobě, jak se prezentovat I v"
+    },
+    {
+      "start": 1477.225,
+      "text": "té fakcké formě. No tak Hele, tak pojďme to udělat jenom rychle tady. My už"
+    },
+    {
+      "start": 1481.66,
+      "text": "to s tím bojujeme s grafickým oddělení nebo řešíme to, nevím jak dlouho. No tak"
+    },
+    {
+      "start": 1484.9401,
+      "text": "mi dejte to URL vaší webovky, já to bouhnu do Gami, řekněte mi, jak dlouho"
+    },
+    {
+      "start": 1488.38,
+      "text": "jí chcete a na co se máme soustředit, protože je 10, a na ta z"
+    },
+    {
+      "start": 1491.02,
+      "text": "webová stránky je robustní. No my bychom chtěli tyhlety produkty, a zmijte tam prosím, jak"
+    },
+    {
+      "start": 1495.745,
+      "text": "tu poslední akci, kterou jsme dělal. No to kosně, udělal jsem to do promptu? Šup,"
+    },
+    {
+      "start": 1499.1849,
+      "text": "v roce sledová prezentace ty koukaly. Takže to jde taky samozřejmě. Já tady napluuduju"
+    },
+    {
+      "start": 1508.7,
+      "text": "nějaký podklad."
+    },
+    {
+      "start": 1513.34,
+      "text": "A zvolil jsem si tady konkrétně"
+    },
+    {
+      "start": 1516.94,
+      "text": "dnes informace v oblasti umělý inteligence, což je mimochodem, než se nám to uploudu, pojďme"
+    },
+    {
+      "start": 1523.1,
+      "text": "se na to podívat. Tohle je něco, co ti vypadne z Microsoftu, v momentě kdy"
+    },
+    {
+      "start": 1527.615,
+      "text": "ho poprosíš, aby ti na základě nějakého podkladového souboru udělal prezentaci. Včera jsme to testovali"
+    },
+    {
+      "start": 1533.135,
+      "text": "s kolegou v práci, takže vidíš, že Recopayot. V zásadě ano. Hoddil ti tady výstupy,"
+    },
+    {
+      "start": 1541.07,
+      "text": "které nejsou nějak zásadně zformátované. Šli by na lomit jakž takž do nějakého templatu, ale"
+    },
+    {
+      "start": 1546.67,
+      "text": "jako dost to ještě, jo, moc to nefunguje. A ty bys musel nějakým způsobem s"
+    },
+    {
+      "start": 1552.83,
+      "text": "tím dál pracovat, formátovat. Já to mám tady v PDF, ale samozřejmě bych si tomu"
+    },
+    {
+      "start": 1556.365,
+      "text": "stáhnout v PowerPointu, to je úplně jedno. No ale my si to vylep Takže teď"
+    },
+    {
+      "start": 1560.365,
+      "text": "challenujeme vlastně kopejilo proti GAMmě. Jo. Ty jsme si ukázal, co vypadlo z kopejilo. Přesně"
+    },
+    {
+      "start": 1567.085,
+      "text": "tak. A pojďme to vylepší tu prezentaci, no tak pojďme prezentace, já"
+    },
+    {
+      "start": 1573.88,
+      "text": "pokračovat. Zase moje oblíbená část, tohle už všechno známe, uděláme si to detailní nebo málo"
+    },
+    {
+      "start": 1579.0801,
+      "text": "detailní, blck atd. Atd. Stanplete, nanobana, můžeme tentokrát zkusit třeba flax, to je úplně jedno."
+    },
+    {
+      "start": 1586.535,
+      "text": "Ale pozor, tady kles jsou ty instrukce, který ty můžeš ještě doplnit. V momentě, kdy"
+    },
+    {
+      "start": 1592.0549,
+      "text": "potřebuješ kontext, který se má do prezentace vložit, nebo na co se soustředit. A oni"
+    },
+    {
+      "start": 1596.775,
+      "text": "typicky nasaje celý 10 obsah takhle do uceleného textu, kterým je občas složitý se orientovat,"
+    },
+    {
+      "start": 1602.4299,
+      "text": "a když to teďka odklikneš, tak on si to sám posklá, jak uzná za vhodný."
+    },
+    {
+      "start": 1606.4299,
+      "text": "Většinou se trefí. Ale já už poslední dobou hodně používám tady rychle tu funkci karta"
+    },
+    {
+      "start": 1610.99,
+      "text": "za kartou, Car Buykar, Kdysi si můžeš to nějakým způsobem rozsekat, on ti to zplitne"
+    },
+    {
+      "start": 1618.105,
+      "text": "a"
+    },
+    {
+      "start": 1621.0651,
+      "text": "předtím, než to generuješ, tak do toho můžeš ještě zasáhnout, takže mu dáme chvilku, aby"
+    },
+    {
+      "start": 1625.785,
+      "text": "to rozdělil podle toho, jak si myslíš, že je to nejlepší, A když se ti"
+    },
+    {
+      "start": 1628.79,
+      "text": "dášš, že nějaký slide je moc dlouhej, jo, třeba tenhle řekněme, tak tady dáš enter"
+    },
+    {
+      "start": 1634.39,
+      "text": "a prostě jenom takhle to rozdělila. Dáš tři pomlčky a uděláš si z toho devátý"
+    },
+    {
+      "start": 1639.5901,
+      "text": "slide. Jo, úplně jednoduše. Máš jich 13 a zase generuješ tak, jak to známe. A"
+    },
+    {
+      "start": 1644.985,
+      "text": "tohle mě dělat na základě textový dokumentu, čehokoliv, což je opravdu super."
+    },
+    {
+      "start": 1653.385,
+      "text": "Jo, a už to tady zase krásně padá. Může to samozřejmě z té gami rovnou"
+    },
+    {
+      "start": 1658.36,
+      "text": "prezentovat, mě baví to fluidní rozhraní, hlavně proto, že jak prochází s těma sladami, tak"
+    },
+    {
+      "start": 1664.44,
+      "text": "ono se to interrkně posouvá, taková hezká animace, to je. Možná až se nám dogeneruje"
+    },
+    {
+      "start": 1669.32,
+      "text": "tohle, tak to můžeme vyzkoušet. Naslidu číslo šest, je to rychlovka, ty bláho. Falešné obrázky"
+    },
+    {
+      "start": 1678.135,
+      "text": "požáru."
+    },
+    {
+      "start": 1680.9349,
+      "text": "No, docela hezké."
+    },
+    {
+      "start": 1684.055,
+      "text": "Ty ilustrace jsou super."
+    },
+    {
+      "start": 1687.38,
+      "text": "Kritický myšlení, sociální média, už to tedy valí. Já to rovnou tu prezentaci zkusím spustit"
+    },
+    {
+      "start": 1692.02,
+      "text": "jenom, aby ty uživatelé viděli, to znamená, když to prezentují, jo? Takhle hezky je to"
+    },
+    {
+      "start": 1698.34,
+      "text": "I zaaniovaný, na skáče to tam. Nám v Microsoftu už nikdo nikdy nezvedne telefon. To"
+    },
+    {
+      "start": 1706.835,
+      "text": "je zajímavé. Já jsem strašně dlouho zjišťoval, proč sakra tohleto Microsoft nebo Google nemá, tak"
+    },
+    {
+      "start": 1712.035,
+      "text": "když to umí gama a nějaká třetí sta, protože to jde na to. Je to"
+    },
+    {
+      "start": 1716.3201,
+      "text": "jednoduchá odpověď, oni to nemá jako prioritu v tenhle moment. Oni rozvíjí ty svoje cloudové"
+    },
+    {
+      "start": 1720.7201,
+      "text": "a developersky do rozhraní typu Microsoft Azure atd. A prostě kopajilo v 365. Konkrétně zrovna"
+    },
+    {
+      "start": 1729.645,
+      "text": "v PowerPointových prezentacích nemá takovou prioritu jako cokoliv jiného. Takže oni se k tomu dostanou,"
+    },
+    {
+      "start": 1734.285,
+      "text": "určitě to umí, akorát my do té doby bude muset čekat a pracovat s kámo"
+    },
+    {
+      "start": 1738.525,
+      "text": "pravděpodobně, což je takový mrzení menší. Nebo gamu někdo z nich koupí. Anebo je to"
+    },
+    {
+      "start": 1743.62,
+      "text": "spolknout, takovej klasický přístup. No a poslední věc, kterou bych gamně chtěl ještě ukázat, je"
+    },
+    {
+      "start": 1749.2201,
+      "text": "to, že jsem tady generoval I ty výstupy na sociální sítě, je to součástí toho"
+    },
+    {
+      "start": 1753.9401,
+      "text": "řešení, takže já jsem si tady vytvořil karose, který jsem potom mohl mimochodem na téma,"
+    },
+    {
+      "start": 1759.445,
+      "text": "jak vytvořit karosesel, na LinkedIn pomocíkami, jo, samozřejmě, asi návod. A ty to můžeš rovnou"
+    },
+    {
+      "start": 1764.8049,
+      "text": "našerovat a v momentě, kdy Tomáš tedy propojené full Acces"
+    },
+    {
+      "start": 1772.4,
+      "text": "na tvůj LinkedIn, tak to úplně bez problémů můžeš rovnou hodit do LinkedInu, on se"
+    },
+    {
+      "start": 1780.0,
+      "text": "ti to tam"
+    },
+    {
+      "start": 1783.1951,
+      "text": "nahraje. Takže můžeš I tenhle obsah nějakým způsobem generovat. No a my se podíváme ještě"
+    },
+    {
+      "start": 1789.915,
+      "text": "do toho Googlu, kterej jsme si tady trochu vzali na paškál. Já jsem tady vzal"
+    },
+    {
+      "start": 1798.28,
+      "text": "téma rychlosti vývoje uměly inteligence adopce v Americe a v Evropský unii. Je to prostě"
+    },
+    {
+      "start": 1804.68,
+      "text": "čistý textový dokument, který má asi 3 stránky, a na základě toho jsem poprosil úplně"
+    },
+    {
+      "start": 1809.4,
+      "text": "jednoduše přímo v tý chatovací aplikaci němčinanáji, vytvořmi prezentaci v Google slido. A on ji"
+    },
+    {
+      "start": 1817.425,
+      "text": "udělal, výhoda je, že aspoň nějak vypadá, můžu si ji rovnou vyexportovatovat do prezentací, což"
+    },
+    {
+      "start": 1823.025,
+      "text": "jsem tady udělal, vidíš, že to celkem funguje, je to editovatelný, což je fajn, nicméně"
+    },
+    {
+      "start": 1831.48,
+      "text": "on tady tahá nějaké obrázky z fotopanky. Z fotopanky, jo. Znáš nějaký vektzy, nebo to"
+    },
+    {
+      "start": 1837.3999,
+      "text": "je? Neznám, ale evidentně to je z webu, no. Vůbec nechápu, když má k dispozici"
+    },
+    {
+      "start": 1842.4651,
+      "text": "na Nobeana, tady se tím ještě chlubí, zkrášli tento snímek, nebo tady máš možnost opravdu"
+    },
+    {
+      "start": 1846.7051,
+      "text": "vygenerovat obrázek. A nebo se tady provařili trénovací data? Anebo"
+    },
+    {
+      "start": 1854.88,
+      "text": "Takže to natrénovali s tím vodoznakem a ono to generuje s vodoznakem. To je taky"
+    },
+    {
+      "start": 1858.9601,
+      "text": "dost možný, to bych se vůbec nedivil. Takže jo a tady 10 slide rozstřelený, už"
+    },
+    {
+      "start": 1863.2001,
+      "text": "to není ono, je tam nějaká práce. Samozřejmě můžeš s tím slidem nějakým způsobem dál"
+    },
+    {
+      "start": 1869.2749,
+      "text": "pracovat, takže můžeš tady vytvořit obrázek, upravit ho, ale vždycky jenom s jedním. Můj sen"
+    },
+    {
+      "start": 1877.115,
+      "text": "je prostě tady skočit do té prezentace a říct mu, tomu rozšíření samozřejmě, v čemnii"
+    },
+    {
+      "start": 1882.67,
+      "text": "vework spacu. Prosím tě."
+    },
+    {
+      "start": 1886.67,
+      "text": "Jo, udělej mi"
+    },
+    {
+      "start": 1890.1901,
+      "text": "deseti slidoovou reprezentaci"
+    },
+    {
+      "start": 1895.2251,
+      "text": "na základě tohoto souboru. A prostě tady označím soubor. Jo, třeba tenhle a mám hotovo."
+    },
+    {
+      "start": 1903.4651,
+      "text": "Jo, a ještě můžu dopsat podle tohoto templatu. Jo? A zase ho vyberu, což je"
+    },
+    {
+      "start": 1911.01,
+      "text": "ta kooperace skrz Formspers. Nedělá, neudělá samozřejmě. No, co ti řekne, ukaž."
+    },
+    {
+      "start": 1918.69,
+      "text": "On umí vygenerovat maximálně jeden slide. OK. A To je tak všechno. Já jsem se"
+    },
+    {
+      "start": 1926.285,
+      "text": "koukal bade the wa. Ride now I can only create Juan slide a to je"
+    },
+    {
+      "start": 1933.245,
+      "text": "všechno. Já jsem si ještě tady zkoušel, abych Googřivdil,"
+    },
+    {
+      "start": 1938.35,
+      "text": "tak to Gamiina je umí víc do těch prezentací Googlu. Tak to neumí jenom 10"
+    },
+    {
+      "start": 1945.23,
+      "text": "GPT. A zajímavé je, že v momentě, kdy se objevily prezentace I v Google notebooku"
+    },
+    {
+      "start": 1954.515,
+      "text": "ElM a zároveň 10 doplněk infragrafic, tak oni to umí hezky replikovat I tě do"
+    },
+    {
+      "start": 1959.395,
+      "text": "těch ostatních nástrojů. To se mi jenom strašně líbí, takže v momentě, kdy tady máš"
+    },
+    {
+      "start": 1962.915,
+      "text": "nějakou část a tady dole nový tlačítko, který přibylo, zkrášli tento snímek se to jmenuje."
+    },
+    {
+      "start": 1970.3201,
+      "text": "A to je přesně to, co replikuje funkci v notebooku kolem, kdy ti udělá hezkou"
+    },
+    {
+      "start": 1975.04,
+      "text": "info grafiku na základě textových podkladů, které na tom slajdu vidíš, ale není to editovatelné,"
+    },
+    {
+      "start": 1981.585,
+      "text": "je to vlastně obrázek, jo. Pokud to potrvá, necháme ho generovat. Tady vidíš, že dole"
+    },
+    {
+      "start": 1987.025,
+      "text": "máš možnost I ty info grafiky už. Oni hlásí, že to je v bytě, takže"
+    },
+    {
+      "start": 1993.23,
+      "text": "dejme jim trochu času, aby to trochu vyladili, ale I tak si myslím, že to"
+    },
+    {
+      "start": 1998.27,
+      "text": "funguje už dost dobře. My si to ukážeme vzápětí přímo v té Notebu ku Ylan."
+    },
+    {
+      "start": 2003.15,
+      "text": "Já třeba když jsem tvořil nějaký prezentace přes Gyminai, přes 10 Can vás, tak se"
+    },
+    {
+      "start": 2009.5549,
+      "text": "mi líbilo, že to umělo hezky taky dělat ty grafy. Když že to vykreslovalo"
+    },
+    {
+      "start": 2015.315,
+      "text": "ty data, který jsem měl, že ti, co s touděla rovnou nějaký hezký graf. A"
+    },
+    {
+      "start": 2019.78,
+      "text": "tady ti to vygeneruje takhle obrázek. Jo. Je to teda zpětné I s tím textem,"
+    },
+    {
+      "start": 2023.78,
+      "text": "jo? Je to tak. Ježíš, je to prostě obrázek."
+    },
+    {
+      "start": 2029.54,
+      "text": "Protože to samozřejmě generuje, že jo nanobaná, že vždycky když uszní model, z toho udělá"
+    },
+    {
+      "start": 2034.3401,
+      "text": "tohle. Což je problém, když tady je někde nějaký překlep, tajpou nebo něco, co si"
+    },
+    {
+      "start": 2038.9551,
+      "text": "tam nelíbí, tak dnes nemůžeš editovat. Což mě přivádí k tomu, abychom se dostali poslední"
+    },
+    {
+      "start": 2046.0751,
+      "text": "části, a to je notebooklem, což je další nástroj tady nově umí prezentace a je"
+    },
+    {
+      "start": 2051.76,
+      "text": "zdarma do určité míry. Takže já jsem si tady připravil jednu takovou hezkou info grafiku"
+    },
+    {
+      "start": 2061.04,
+      "text": "a prezentaci,"
+    },
+    {
+      "start": 2063.325,
+      "text": "tentokrát na téma základy prompt engineeringu, Sero 1 and Feusat Pronting, vidíš zase, že tady"
+    },
+    {
+      "start": 2069.165,
+      "text": "můžeš pracovat s různými zdrojema, což je zase dobré, že tady můžeš vložit video atd."
+    },
+    {
+      "start": 2073.805,
+      "text": "Třeba YouTubeové, na základě, které o tu prezentaci udělá. Líbí se ti video, někdo ti"
+    },
+    {
+      "start": 2077.95,
+      "text": "něco někde odprezentoval? Ujdeme na tu prezentaci, já to někde přetlumoším nebo podobně. Še geniální,"
+    },
+    {
+      "start": 2083.79,
+      "text": "protože naposlouchávat to, stopovat si to v tom videu, pak to buši do nějaké prezentace,"
+    },
+    {
+      "start": 2087.55,
+      "text": "zase donedávna extrémní práce. No a první, co jsem samozřejmě udělal, v v tuhletu chvíli"
+    },
+    {
+      "start": 2093.185,
+      "text": "bylo, že jsem tady poprosil, máme tady nový tlačítko jmenuje 100 prezentace, když na to"
+    },
+    {
+      "start": 2097.905,
+      "text": "klikne, na tuštičku, tak si můžeš zvolit, jak moc podrobná má být, v jakém jazyce,"
+    },
+    {
+      "start": 2102.865,
+      "text": "a případně zase do gen vložit prompt, který by ti nějakým způsobem editoval výstup. No"
+    },
+    {
+      "start": 2108.96,
+      "text": "a já jsem si tu prezentaci tady už předpřipravil, ať na to nečekáme, můžeme se"
+    },
+    {
+      "start": 2114.08,
+      "text": "samozřejmě už sdílet, stáhnout a vypadá nějak takhle. Mně se na tom líbí. Já jsem"
+    },
+    {
+      "start": 2121.285,
+      "text": "udělal tu, řekněme, stručnější verzi, kdy on se ti snaží vždycky vizualizovat tu myšlenku. Tady"
+    },
+    {
+      "start": 2127.925,
+      "text": "vidíš, jak to krásně dělá. Můj oblíbený slide je potom Nechápe 10 kontext. Tenhle klíčová"
+    },
+    {
+      "start": 2136.5,
+      "text": "myšlenka, když se snaží vysvětlit, co to vlastně znamená, donuť jazykový model, aby myslel nahlas,"
+    },
+    {
+      "start": 2145.235,
+      "text": "nebo ti odhalil tvůj řetězec myšlenek a tady ti to tak z továrně. Nebo z"
+    },
+    {
+      "start": 2149.395,
+      "text": "nějakého bilboxu najednou vidíš do průhled krabičky, když se něco děje. Hele, a to zase"
+    },
+    {
+      "start": 2154.755,
+      "text": "je to zpeční nebo je to, zase je to zpeční. V jakém formátu to můžeš"
+    },
+    {
+      "start": 2159.06,
+      "text": "uložit? Pdfko. Mám to tady připravení? Jenom Pdf, jo? Ano, je to v téhle části."
+    },
+    {
+      "start": 2165.06,
+      "text": "Máš takovýhle Pdfko, což je trochu nevýhoda samozřejmě v momentě, kdy je tam nějaký problém,"
+    },
+    {
+      "start": 2170.02,
+      "text": "tak ty si to nepřepíšeš, že jo. Ale když se koukneš na to, že to"
+    },
+    {
+      "start": 2174.075,
+      "text": "tvoří vlastně notebook elem na podkladu jazykové difusního modelu, v kombinaci samozřejmě I nějakým jazykovým,"
+    },
+    {
+      "start": 2180.155,
+      "text": "tak 10 výstup je grafický, speený a 10 text v češtině je dobrý, jo? V"
+    },
+    {
+      "start": 2186.33,
+      "text": "té prezentaci, já jsem tady nenašel jedinou chybu. Kde jsem našel chybu je potom jinde,"
+    },
+    {
+      "start": 2192.81,
+      "text": "v momentě, kdy tvoříš ty info grafiky, jo? Takže na to seš taky podíváme, protože"
+    },
+    {
+      "start": 2198.9648,
+      "text": "není to úplně téma prezentace, spíš doplněk do prezentace jo, když seš nějakou hezkou info"
+    },
+    {
+      "start": 2202.9648,
+      "text": "grafiku, kterou potřebuješ bouchnout do té pražský, jasně můžeš to udělat třeba v tom Google"
+    },
+    {
+      "start": 2207.4448,
+      "text": "slide, jak jsem to chvilku ukazoval, ale pokud pracuji třeba s Microsoftem, nemáš zaplazený Google"
+    },
+    {
+      "start": 2213.285,
+      "text": "slide pro, nebo workspace, že jo, že jo, že jo, že jo, že jo, tak"
+    },
+    {
+      "start": 2217.6301,
+      "text": "tam nemáš tuhle tu možnost k dispozici. Takže třeba chceš prostě jenom info grafiku, nubu"
+    },
+    {
+      "start": 2222.11,
+      "text": "Klem je zadarmo, tak si ji vytvoříš. Zase, co mě na tom hodně baví, je,"
+    },
+    {
+      "start": 2227.145,
+      "text": "já jsem si tady schválně zvolil úplně šílený téma, a to je zákon o svobodním"
+    },
+    {
+      "start": 2231.065,
+      "text": "přístupu k informacím. A zvolil jsem si jako zdrojový vstup přímo 10 konkrétní zákon, který"
+    },
+    {
+      "start": 2238.585,
+      "text": "má nějak vyšší desítky stránek obsahu, A je to právnický obsah. A já jsem na"
+    },
+    {
+      "start": 2244.59,
+      "text": "základě tohle tě udělat info grafiku. A opět, o co se snažím? Snažím se, aby"
+    },
+    {
+      "start": 2252.35,
+      "text": "mi 10 zákon, který má opravdu nějakých 70 stránek nebokoliv PDF, zjednodušil a nastínil mi,"
+    },
+    {
+      "start": 2259.9949,
+      "text": "jakým způsobem se v tom můžu zorientovat. A ty máš možnost tady zase zvolit nějaký"
+    },
+    {
+      "start": 2265.035,
+      "text": "formát, chceš to na výšku, na šířku, na čtverec a stručně standardně nebo podrobně, Všechny"
+    },
+    {
+      "start": 2270.48,
+      "text": "3 varianty jsem si vygene, tak se pojďme na to mrknout. Ta Stru vypadá nějak"
+    },
+    {
+      "start": 2276.64,
+      "text": "takhle."
+    },
+    {
+      "start": 2279.1199,
+      "text": "Máte právo vědět, takže jednoduchá infografika. To je perfektní. To je pecka. Pak máme tu"
+    },
+    {
+      "start": 2286.655,
+      "text": "standardní. To už je vizuálně zajímavější, atraktivnější. Jo, je tam toho víc toho textu, ale"
+    },
+    {
+      "start": 2295.535,
+      "text": "popisuje to celej 10 proces, tak jak je popsaný v tom zákoně. No a poslední."
+    },
+    {
+      "start": 2300.8,
+      "text": "To by nějaký grafik dal 4 hodiny. Jo, jo. Tady pořád není problém s tím"
+    },
+    {
+      "start": 2305.28,
+      "text": "textem, to je OK. Ta poslední, ta nejpodrobnější"
+    },
+    {
+      "start": 2311.28,
+      "text": "vypadá takhle."
+    },
+    {
+      "start": 2314.775,
+      "text": "To se mi jako líbí, že my to moc hezký, je tam nasměrovaná ta cesta."
+    },
+    {
+      "start": 2319.4148,
+      "text": "Občas, jak už je tam velká míra detailu toho psaného textu, tak někde diakrtika, což"
+    },
+    {
+      "start": 2324.775,
+      "text": "je velký problém prostě v češtině se tam lehce, pardon, se tam lehce zpeče."
+    },
+    {
+      "start": 2333.53,
+      "text": "Heletel je skvělý, bouchnul jsem to na liket, abych to nasdílej s ostatníma, a psal"
+    },
+    {
+      "start": 2337.05,
+      "text": "mi tam do komentáře jeden uživatel, Hele, já se věnuju tomuhle zákonu konkrétně v praxi"
+    },
+    {
+      "start": 2343.37,
+      "text": "už asi 10 let. A musím říct, že to vysvětlil úplně perfektně a často mám"
+    },
+    {
+      "start": 2348.575,
+      "text": "problém 10 legislativní žargon a rámec přenést nějak lidsky těm lidem, kterým o tom přednáším,"
+    },
+    {
+      "start": 2355.2148,
+      "text": "nebo se jim to snažím vysvětlit, jaký to má dopad. Opravdu se na to kouknul,"
+    },
+    {
+      "start": 2358.45,
+      "text": "jsem nasdídil všechny ty 3 varianty, on se pojď na to podíval a říkali je"
+    },
+    {
+      "start": 2361.97,
+      "text": "to super, takže tady máme nějakou validaci, že se mu povedlo vytáhnout to nejdůležitější z"
+    },
+    {
+      "start": 2368.61,
+      "text": "toho v 80 stránkového elaborátů a krásně to vizualizovat. Ty to vezmeš, když to do"
+    },
+    {
+      "start": 2374.605,
+      "text": "prezentace. Je dlouho, aby ti tohle trvalo dát dohromady, viď? Jako vůbec pochopit 10 kontext."
+    },
+    {
+      "start": 2379.725,
+      "text": "Já totiž mám use case, kdy jsem toto řešil s jednou právní kanceláří před x"
+    },
+    {
+      "start": 2385.885,
+      "text": "lety, kdy oni mě velmi složitý případ,"
+    },
+    {
+      "start": 2391.06,
+      "text": "nějaká továrna na recyklacekaci pneumatiky a staly se tam nějaké různý podvody. Prostě my jsme"
+    },
+    {
+      "start": 2397.46,
+      "text": "si na trávili čas a oni nám popisovali, co se děje. My se z toho"
+    },
+    {
+      "start": 2401.45,
+      "text": "kreslili 10 diagram a pak jsme 10 diagram rozehýbali ještě ve videu, aby oni tomu"
+    },
+    {
+      "start": 2406.365,
+      "text": "u toho soudu mohli prezentovat, co se tam vlastně stalo, protože kdo si přečetli dokumenty,"
+    },
+    {
+      "start": 2410.7651,
+      "text": "jak vůbec nechápal, co se děje, podobně jako u toho zákona, ale kdybych tohle tenkrát"
+    },
+    {
+      "start": 2416.445,
+      "text": "měl, když jsem si já fakt tolik času, abychom vůbec pochopili, o co tam jde"
+    },
+    {
+      "start": 2420.92,
+      "text": "a nějak to vizualizovat, tady Tomáš za pár minut. Giáni. Já jsem rád, že se"
+    },
+    {
+      "start": 2427.76,
+      "text": "to líbí. Super. Protože mě taky já doufám, že I našim posluchačům se to bude"
+    },
+    {
+      "start": 2431.28,
+      "text": "líbit, takže jestli se vám líbila tahleta praktická epizoda na tenhle konkrétní nástroj v tomhle"
+    },
+    {
+      "start": 2436.195,
+      "text": "případě prezentace, tak nám klidně dejte vědět, můžeme vymyslet I nějakou další na jinou aplikaci"
+    },
+    {
+      "start": 2441.395,
+      "text": "a ponořit se takhle do většího detailu. V téhle moment je to za nás všechno."
+    },
+    {
+      "start": 2445.5469,
+      "text": "Mějte se fajn a uvidíme se zase u dalšího dílu, tentokrát na téma konspirace kolem"
+    },
+    {
+      "start": 2449.7068,
+      "text": "umělý inteligence, takže na to se určitě mrkněte, bude to super. Mějte se fajn, ahoj."
+    },
+    {
+      "start": 2453.4668,
+      "text": "Ahoj."
+    }
+  ],
+  "analysis": {
+    "summary": "Tento díl podcastu se zaměřuje na moderní nástroje pro tvorbu prezentací s využitím umělé inteligence, přičemž hlavní pozornost je věnována platformě Gamma. Hosté Zdeněk a Alex srovnávají Gammu s tradičními řešeními od Googlu a Microsoftu a vyzdvihují její rychlost, intuitivní uživatelské rozhraní a schopnost generovat nejen slidy, ale i webové stránky nebo obsah pro sociální sítě. Diskutují o praktických funkcích, jako je vkládání interaktivních grafů, videí a formulářů přímo do prezentací, analýza firemních šablon pro zachování vizuální identity a využití nástroje Google NotebookLM pro transformaci složitých dokumentů do přehledných infografik.",
+    "highlights": [
+      {
+        "title": "Gamma jako efektivní alternativa k PowerPointu",
+        "perex": "Nástroj Gamma umožňuje vytvořit profesionální prezentaci během několika minut z prostého textu nebo briefu, čímž výrazně šetří čas oproti manuální tvorbě v tradičních editorech."
+      },
+      {
+        "title": "Analytika a sledování pozornosti diváků",
+        "perex": "Kontroverzní i praktickou funkcí je možnost sledovat anonymní statistiky o tom, kdo si prezentaci otevřel a kolik času strávil na jednotlivých slidech, což umožňuje optimalizaci obsahu pro budoucí prezentování."
+      },
+      {
+        "title": "Právní žargon přetavený v infografiku",
+        "perex": "Využití Google NotebookLM pro analýzu osmdesátistránkového právního dokumentu ukazuje, jak AI dokáže extrahovat klíčové informace a vytvořit z nich srozumitelnou vizuální cestu pro běžného uživatele."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Úvod a představení tématu prezentací",
+        "start_time": 0.32
+      },
+      {
+        "title": "Představení nástroje Gamma a jeho výhody",
+        "start_time": 22.32
+      },
+      {
+        "title": "Cenová politika a kreditní systém",
+        "start_time": 141.99
+      },
+      {
+        "title": "Praktické generování prezentace od nuly",
+        "start_time": 235.84
+      },
+      {
+        "title": "AI úpravy slidů a fluidní rozhraní",
+        "start_time": 570.81
+      },
+      {
+        "title": "Interaktivní grafy a vkládání obsahu třetích stran",
+        "start_time": 855.65
+      },
+      {
+        "title": "Analytika a statistiky sledování prezentace",
+        "start_time": 1178.36
+      },
+      {
+        "title": "Vlastní šablony a firemní design",
+        "start_time": 1295.72
+      },
+      {
+        "title": "Import dokumentů a srovnání s Microsoft Copilot",
+        "start_time": 1442.68
+      },
+      {
+        "title": "Google Gemini a prezentace v Google Slides",
+        "start_time": 1809.4
+      },
+      {
+        "title": "NotebookLM a tvorba komplexních infografik",
+        "start_time": 2046.08
+      },
+      {
+        "title": "Shrnutí a pozvánka na příští díl",
+        "start_time": 2427.76
+      }
+    ],
+    "keywords": [
+      "AI",
+      "prezentace",
+      "Gamma app",
+      "Google Workspace",
+      "Microsoft 365",
+      "NotebookLM",
+      "produktivity",
+      "infografika",
+      "digitální nástroje",
+      "umělá inteligence"
+    ]
+  }
+}

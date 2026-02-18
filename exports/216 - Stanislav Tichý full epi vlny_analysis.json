@@ -1,0 +1,35 @@
+{
+    "podcast": "Puk Pak Pivo",
+    "episode": "Dokáže Stanislav Tichý vrátit Slavii mezi elitu?",
+    "filename": "216 - Stanislav Tichý full epi vlny.mp4",
+    "transcript": [
+        {
+            "text": "Vítejte u dalšího dílu podcastu Puk Pak Pivo.",
+            "start": 0.0
+        },
+        {
+            "text": "Dnes se podíváme na Slavii a její návrat mezi elitu.",
+            "start": 5.0
+        }
+    ],
+    "analysis": {
+        "chapters": [
+            {
+                "title": "Úvod a přivítání",
+                "start_time": 0.0,
+                "time": "00:00"
+            },
+            {
+                "title": "Analýza situace ve Slavii",
+                "start_time": 5.0,
+                "time": "00:05"
+            }
+        ],
+        "keywords": [
+            "Slavia",
+            "hokej",
+            "Stanislav Tichý",
+            "elita"
+        ]
+    }
+}

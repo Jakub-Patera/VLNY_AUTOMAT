@@ -1,0 +1,1475 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "Umělá inteligence by neměla být politické téma. Musíme táhnout za jeden provaz",
+  "filename": "NATRI_AI_ep18_Final.mp4",
+  "transcript": [
+    {
+      "start": 0.08,
+      "text": "Ahoj a vítejte u dalšího dílu našeho podcastu Na 3 AI, který je součástí studia"
+    },
+    {
+      "start": 5.04,
+      "text": "vlny. Všechny naše díly a spoustu dalšího super obsahu najdete na stránkách w.vlny.cz Dneska jsem"
+    },
+    {
+      "start": 11.2,
+      "text": "tady s Alexem jako vždycky. Ahoj. Ale nejsme tady sami, dneska je tady s námi"
+    },
+    {
+      "start": 15.705,
+      "text": "I Jan kavírek. Ahoj Honzo. Perfektní. Nově. Nově, prorok 2025"
+    },
+    {
+      "start": 24.585,
+      "text": "jako AI osobnost celková, to je kategorii a zároveň si získal cenu poroty odborné, než"
+    },
+    {
+      "start": 31.74,
+      "text": "gratuujeme. To je zvaný double. Ano, to tam ještě nebylo, jestli se nepletu. Jenom Honza"
+    },
+    {
+      "start": 36.379997,
+      "text": "Cohot, Petr Cohot obhájil, že jo, když je perfektní. No a v rámci představení, jak"
+    },
+    {
+      "start": 41.915,
+      "text": "už jste zvyklí, my máme vždycky na úvod takovou krátkou rešerši pomocí umělé inteligence, takže"
+    },
+    {
+      "start": 46.715,
+      "text": "jestli můžu, mám tady 4 body, který si o tobě myslí, že ví, umělá inteligence,"
+    },
+    {
+      "start": 51.515,
+      "text": "schválně, jestli to bude dobře, nebo ne? Jo, jsem zvědavý. Takže pozor, pojďme od č."
+    },
+    {
+      "start": 55.275,
+      "text": "1. Absolven vysoké školy ekonomické specializace finance veřejná správa, což přímo navazuje na tvoji politickou"
+    },
+    {
+      "start": 63.03,
+      "text": "agendu. Platí? Platí, ještě teď dělám doktorát na č VUT. A výborně, to nemá vědět."
+    },
+    {
+      "start": 70.595,
+      "text": "No, mohla by to najít vlastně. Teoreticky. A poslední osobnosti už jsem zmiňoval, to ocenění,"
+    },
+    {
+      "start": 76.595,
+      "text": "ale vládní zmocněné pro umělou inteligenci působí jako náměstek ministerstva průmyslu a obchodu a vládní"
+    },
+    {
+      "start": 82.78,
+      "text": "zmocněsměness pro AI, což znamená, že na úrovni státu korrivé strategii a nasazení rozvoje AI"
+    },
+    {
+      "start": 88.14,
+      "text": "v Česku, což ale už, jak jsme se bavili předtím, než jsme spustili kameny, možná"
+    },
+    {
+      "start": 92.53999,
+      "text": "úplně neplatí, to tak? Teď už to neplatí, ale byla to pravda, samozřejmě, ale teď"
+    },
+    {
+      "start": 97.365005,
+      "text": "už to není aktuální, no, tam už nesobit. Tak a prozradíš nám a posluchačům, kam"
+    },
+    {
+      "start": 102.485,
+      "text": "míříš? Jo, určitě velmi rád. Vlastně já teď můžu teda zastávat novou roli, která se"
+    },
+    {
+      "start": 109.3,
+      "text": "jmenuje Sei ambasador for AI AENENENENENEVENEVENEVENEVENEVENEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEVEV"
+    },
+    {
+      "start": 123.355,
+      "text": "a České národní I platformy, tak ale I dalších asociaci ze střední a východní Evropy,"
+    },
+    {
+      "start": 127.915,
+      "text": "kde vlastně se díky tomu můžu věnovat velmi podobným aktivitám, akorát ne už je povolání"
+    },
+    {
+      "start": 133.035,
+      "text": "zmocně ne jako zmocně byznys a výzkum. A středoevropský, byla středoevropský, ano, super. Takže místo"
+    },
+    {
+      "start": 139.93,
+      "text": "výkonu Brusel. Hodně často, ano, to tak. Perfektní, no tak to jsme rádi a gratulujeme"
+    },
+    {
+      "start": 146.17,
+      "text": "k téhle nové pozici, vypadá to vlastně zajímavé a těšíme se na to, co z"
+    },
+    {
+      "start": 149.76999,
+      "text": "toho všechno bude a co nám to přinese. Děkuji. Musím říct, že z toho mám"
+    },
+    {
+      "start": 155.00499,
+      "text": "taky radost, protože jsem hodně stál o to, abychom ho v těch iniciativa pokračovat, a"
+    },
+    {
+      "start": 159.165,
+      "text": "když mi vlastně všichni tyhle partneři, jak z Česka, tak třeba AI Chamber právě I"
+    },
+    {
+      "start": 163.72499,
+      "text": "jako asociace střední, hodině, Hele, Honzo, byl by do doby, kdy se pokračoval I v"
+    },
+    {
+      "start": 168.65999,
+      "text": "těch aktivitách zjednodušování té legislativy, vlastně my jsme hodně začali u nás, z Česka, kdo"
+    },
+    {
+      "start": 173.37999,
+      "text": "my jsme byli první, které navrhovali, to ať se zjednoduší a odsune. Ta legislativa bychom"
+    },
+    {
+      "start": 177.7,
+      "text": "získali vlastně čas pro všechny ty klíčové stakeholdery, tak mě to jednak potěšilo a jednak"
+    },
+    {
+      "start": 182.275,
+      "text": "jsem si říkal, že to je skvělá příležitost, jak jako moc té misi působit dál,"
+    },
+    {
+      "start": 186.435,
+      "text": "no takže jsem rád. Perfektní. To jsme vlastně nahrál, já tady mám připravenou jednu otázku,"
+    },
+    {
+      "start": 191.955,
+      "text": "která se tohohle týká. Budeme se o tom dneska bavit. To znamená, odložení té legislativy,"
+    },
+    {
+      "start": 196.90999,
+      "text": "jak jste vlastně dospěli k tomu, že tu legislativu potřebujeme v tenhle moment odložit, proč"
+    },
+    {
+      "start": 202.03,
+      "text": "se to iniciovali? Co tam, co vám tam nesedělo? Hodně to vycházelo ze zkušenosti z"
+    },
+    {
+      "start": 206.83,
+      "text": "těch legislativu předchozí. Když vezmu svoje profesní působení, tak úplně původně jsem začínal v oblasti"
+    },
+    {
+      "start": 213.225,
+      "text": "zdravotnických prostředků, kde jsem měl vlastně sám vlastně jako startupy, ono vlastně se v výzkum"
+    },
+    {
+      "start": 217.545,
+      "text": "vývoji a výrobě. A zažil jsem, když přicházel nová legislativa z Evropské unie, která vlastně"
+    },
+    {
+      "start": 224.26,
+      "text": "zněla velmi podobně. Bylo to už pod tím novým legislativním rámcem, a taky tam jsou"
+    },
+    {
+      "start": 228.18,
+      "text": "oznámení subjekty, taky tam jsou vlastně dozorrové orgány. A velmi podobně se dává 10 zdravotnický"
+    },
+    {
+      "start": 234.42,
+      "text": "prostředí na trh jako dneska 10 AI systém. Velmi živě si pamatuju, jak dlouho to"
+    },
+    {
+      "start": 238.865,
+      "text": "trvalo, což jenom jsem já sám tehdy musel udělat pro to, abych sepsal veškerou tu"
+    },
+    {
+      "start": 242.145,
+      "text": "dokumentaci a mu v 10 prostředí na trh já. A v momentě, kdy poprvé vyšel"
+    },
+    {
+      "start": 246.785,
+      "text": "10 relativně finálnější drav AI AI a já jsem si ho přečetl, tak vlastně pro"
+    },
+    {
+      "start": 252.42,
+      "text": "mě nebylo díky ty zkušenosti, tak složitý si dopočítat, jak dlouho pravděpodobně budou trvat veškeré"
+    },
+    {
+      "start": 256.41998,
+      "text": "ty kroky a díky tomu jsme rychle došli k tomu, že to jako není reálný"
+    },
+    {
+      "start": 260.82,
+      "text": "prostě stihnout. A to bylo právě to, na co jsme upozornili vlastně, nebo já jsem"
+    },
+    {
+      "start": 266.41998,
+      "text": "měl možnost sám o sobě na základě teda jako mandátu Česka, a to otevřít na"
+    },
+    {
+      "start": 271.305,
+      "text": "té radě 6. Června, kde jsme vystoupili s tím pak jako první se k nám"
+    },
+    {
+      "start": 275.06497,
+      "text": "před o Polsko, že prostě to není stihnutelné a že pokud chceme, aby ta implementace"
+    },
+    {
+      "start": 280.425,
+      "text": "proběhla jakoby řádně neohrozila jednotlivé výrobce, tak je potřeba pro to získat větší 10 čas."
+    },
+    {
+      "start": 286.26,
+      "text": "No a pak už vlastně začalo veškerý to okolo těch vyjednávání. My jsme se tomu"
+    },
+    {
+      "start": 290.18002,
+      "text": "věnovali extrémně intenzivně, to je práce, která není vidět, ale to, že tam vlastně jako"
+    },
+    {
+      "start": 296.425,
+      "text": "doletím a teď tam něco řeknu o tom plénu jako dobrý start, ale tím to"
+    },
+    {
+      "start": 301.145,
+      "text": "člověk neovlivní, že jo, jde o to, co dělá taky potom šli. To je extrémně"
+    },
+    {
+      "start": 305.145,
+      "text": "zajímavé a hned to směřuje k další otázce, protože já samozřejmě to prostředí budu jsou"
+    },
+    {
+      "start": 309.37997,
+      "text": "neznám, když jsem tam nebyl a mně by strašně zajímalo, co vlastně rozhoduje o tom,"
+    },
+    {
+      "start": 314.34,
+      "text": "že nějaký návrh, řekněme, takového malého, nebo středního státu, jako jsme v Česku v Bruselu,"
+    },
+    {
+      "start": 318.81998,
+      "text": "má nějakou naději na to, že to uspě, že to nezapadne. Je to nějaká ta"
+    },
+    {
+      "start": 322.25998,
+      "text": "aktivita vaše tvoje, nebo v čem to vlastně, určitě si to dokázat představit, že pro"
+    },
+    {
+      "start": 327.91498,
+      "text": "spoustu lidí 10 brusle jakoby trochu vzdálený. No Praha je hezčí, hele, proč tu obojí."
+    },
+    {
+      "start": 334.63498,
+      "text": "No, ne, ano je to přesně tak, jak říkáš, no. Tak první jde o tom"
+    },
+    {
+      "start": 339.15,
+      "text": "mít nějakou přestav, co tam chci říct, a nějaký cíl, kterého chci dosáhnout, protože podle"
+    },
+    {
+      "start": 345.15,
+      "text": "toho potom se vlastně ladí nějaký 10 mandát, s kterým tam člověk jede, tak tam"
+    },
+    {
+      "start": 348.99,
+      "text": "jakoby my jsme do toho jezdíme velmi aktivně zasahovaly a skvělá spolupráce se stál zastoupením,"
+    },
+    {
+      "start": 353.88498,
+      "text": "prostě vytvořili jsme to, to je oficiálně jsme tam šli s tou pozici, což je"
+    },
+    {
+      "start": 358.28497,
+      "text": "první samozřejmě základ úspěchu. Dobrý je, být schopný to tam vzít v angličtině, ale v"
+    },
+    {
+      "start": 363.645,
+      "text": "národním jazyce, aby jej neposloubal to jakoby jakoby druhá dobrá věc, ale tam to jako"
+    },
+    {
+      "start": 368.81,
+      "text": "začne. A takhle to tam každý stát, tam samozřejmě přijde s nějakou představu a něco"
+    },
+    {
+      "start": 373.77002,
+      "text": "se tam jakoby odříká. No ale pak jde o to, jak s tím člověk aktivně"
+    },
+    {
+      "start": 377.53,
+      "text": "pracuje. My jsme k tomu přistoupili tak, že jsme měli to o x jednání svou"
+    },
+    {
+      "start": 381.625,
+      "text": "Evropskou komisí na různých úrovních, samozřejmě, kde jsme se Snažili jsme se jim vysvětlit, proč"
+    },
+    {
+      "start": 386.985,
+      "text": "si myslíme, je to prostě v praxi stihnutelné není, a právě to MDAály jako příklad,"
+    },
+    {
+      "start": 391.94498,
+      "text": "kde vlastně to MDAR tehdy došlo do relativně trisníhoho stavu, kde těsně před těma lhůtami,"
+    },
+    {
+      "start": 397.37,
+      "text": "kdy už to mělo naběhnou, tak se to začalo odkládat a bohužel, co se to"
+    },
+    {
+      "start": 400.09,
+      "text": "snad třikrát. A ta nejistota byla obrovská, jako obrovská, proto když občas protiargu některých těch"
+    },
+    {
+      "start": 406.25,
+      "text": "států doteď nejsou všechny státy, které to pořád podporují, tak byli dobře, ale vždyť tím"
+    },
+    {
+      "start": 413.065,
+      "text": "vyvoláte nejistotu a my jsme říkali, že na dané nejistotu vyvolááme, když to neuděláme, protože"
+    },
+    {
+      "start": 417.465,
+      "text": "když si to dopočítá, tak stejně nakonec se to stane, akorát to bude výrazně později"
+    },
+    {
+      "start": 420.985,
+      "text": "a ty výrobci, a obecně ty uživatelé vlastně už vůbec nebudou vědět, na čem se."
+    },
+    {
+      "start": 427.44,
+      "text": "No a pak jsme s tím začali objíždět ty jednotlivý členské státy, samozřejmě některý jsme"
+    },
+    {
+      "start": 430.80002,
+      "text": "od chytli v Bruselu, Lucemburku, do některých jsme museli teda vycestovat, a buď s ministra"
+    },
+    {
+      "start": 436.885,
+      "text": "nebo s náměstkykama jsem se bavil o tom a představoval jim vlastně, proč si myslíme,"
+    },
+    {
+      "start": 440.48502,
+      "text": "že to dospěje k tomuhle tomu závěru. No a nakonec podle mě víc a víc"
+    },
+    {
+      "start": 445.20502,
+      "text": "států jakoby vidělo to, že opravdu 10 tlak je velký, že vlastně to není připravený"
+    },
+    {
+      "start": 450.28,
+      "text": "ještě v tu chvíli, že nejsou ty standardy, nejsou ty prováděcí akty, no a že"
+    },
+    {
+      "start": 454.68,
+      "text": "to odloženi je jediná možnost a potom se zveřejnil 19. Listopadu 10 digitální Yeromneybus, kde"
+    },
+    {
+      "start": 463.25497,
+      "text": "vlastně veškeré ty návrhy téměř, které bychom měli jakoby byly. To všechno. A to byl"
+    },
+    {
+      "start": 468.455,
+      "text": "velký úspěch. Mě by strašně zajímalo. Tvůj pohled, když tam takhle seš mezi těmi lidmi"
+    },
+    {
+      "start": 475.96,
+      "text": "A já mám nějaké zkušenosti s tím politickým životem. Dělal jsem hodně politický marketing. A"
+    },
+    {
+      "start": 482.44,
+      "text": "často tam bývá velký Gab mezi tím politikem a těmi odborníky. Co seš ty, rozumíšš"
+    },
+    {
+      "start": 489.29498,
+      "text": "tomu tématu, často tam máš naproti z tobě asi lidi, kteří tomu rozumějí na stejné"
+    },
+    {
+      "start": 494.175,
+      "text": "úrovni jako ty. Ale pak se to střetává s tou politickou realitou, že ty politici"
+    },
+    {
+      "start": 499.375,
+      "text": "mají nějaký program nějakou vizi, ať je víc zelená nebo víc socialistická nebo konzervativní. A"
+    },
+    {
+      "start": 509.31,
+      "text": "jak tohle tam naráží? Jak máš jakoby pocit, že tomu tam ty lidi rozuměj ty"
+    },
+    {
+      "start": 514.91,
+      "text": "tvé partneři, jestli to naráží na tu politickou realitu, anebo s ty odborníci toto chápou,"
+    },
+    {
+      "start": 522.105,
+      "text": "protože to téma"
+    },
+    {
+      "start": 524.985,
+      "text": "tady prostě už je a je docela složitý, tak jestli s těmi odborníky jste schopný"
+    },
+    {
+      "start": 530.88,
+      "text": "protlačit k těm politikům, anebo spíš přichází 10 problém z té politické části?"
+    },
+    {
+      "start": 538.24005,
+      "text": "Ty debaty se vedou hodně jinak. Jestli se baví s odborníkem třeba, když vezmu 10"
+    },
+    {
+      "start": 543.535,
+      "text": "AIbor, což je tehdy vlastně hlavní koordinační platforma, řeknu, kde já jsem měl, možná za"
+    },
+    {
+      "start": 548.89496,
+      "text": "Česko být taky, hodně jsem stávalo to, abych tam samozřejmě byl já osobně, byť jsem"
+    },
+    {
+      "start": 554.095,
+      "text": "tam byl dějin náměstek, jinak tam byly samé jako by ředitel odborníků třeba nebo právě"
+    },
+    {
+      "start": 558.26,
+      "text": "jako já bych se k odborníci, přesně jak ty říkáš, tak tam ty debaty byly"
+    },
+    {
+      "start": 562.38,
+      "text": "dost, nebo daleko víc do detailů. Jo"
+    },
+    {
+      "start": 569.255,
+      "text": "Já jsem měl tu obrovskou výhodu, která mi byla prostě poskytnutá, a to musím, že"
+    },
+    {
+      "start": 573.095,
+      "text": "za to si opravdu hodně vážím, že já díky tomu náměstkovi jsem ještě ale potom"
+    },
+    {
+      "start": 577.33496,
+      "text": "mohl mezi ty ministry na ty rady, kde to byly samozřejmě úplně jiné debaty, protože"
+    },
+    {
+      "start": 581.33496,
+      "text": "tam je x agend a mnohdy ty ministři nejsou třeba jenom pro digitalizaci, ale ještě"
+    },
+    {
+      "start": 585.94,
+      "text": "pro jiný portfolio, takže je potřeba to tam zase vysvětlovat z jiného pohledu. Nemá cenu"
+    },
+    {
+      "start": 590.9,
+      "text": "jim tam říkat, že oznámj sobě musí projít notifikací, která vypadá takhle. To je zbytečný"
+    },
+    {
+      "start": 595.46,
+      "text": "detail samozřejmě, ale když jim člověk vysvětlí,"
+    },
+    {
+      "start": 600.065,
+      "text": "Heleďte, když to neposuneme a nestihne se to, tak reálně vlastně ty firmy dostanou pokuty"
+    },
+    {
+      "start": 606.385,
+      "text": "nebo měly by dostat pokuty, protože na to nebudou připravené, a co s tím potom"
+    },
+    {
+      "start": 610.065,
+      "text": "budeme dělat, tak to pochopí každý. A v momentě, kdy je tam I tenhle politicky"
+    },
+    {
+      "start": 615.26,
+      "text": "aspi se to dotýká toho průmyslu, dotýká se to těch lidí, tak ty politici samozřejmě"
+    },
+    {
+      "start": 618.7,
+      "text": "chtějí tu situaci řešit. No a já musím říct, že se všema, schéma jsem o"
+    },
+    {
+      "start": 623.66003,
+      "text": "tom měl možnost hovořit, co ji nechci říct, že byly úplně všechny státy osobně, ale"
+    },
+    {
+      "start": 627.625,
+      "text": "bylo jich poměrně hodně, tak vždycky ty diskuze byly vlastně docela konstruktivní,"
+    },
+    {
+      "start": 634.425,
+      "text": "takže podle mě je to vlastně docela zajímavý příklad toho, že když tam jedeme a"
+    },
+    {
+      "start": 639.305,
+      "text": "my jsme pak I s tím poskytl na tom hodně spolupracovali nebo obecně jakoby 10"
+    },
+    {
+      "start": 643.19,
+      "text": "region střední východní Evropy tady podle mě ukázal nějaký semknutí na tomhle tématu, že když"
+    },
+    {
+      "start": 650.39,
+      "text": "prostě vím, co chci říct, vystavím si kolem nějaké argumenty a jsem aktivní a uběhhnu"
+    },
+    {
+      "start": 655.27,
+      "text": "to, tak je vidět, že můžeme ovlivnit prostě, co v té unii se děje, že"
+    },
+    {
+      "start": 659.485,
+      "text": "jo, ale samozřejmě neovlivní to nadáváním tady z Prahy. Jasně, je to tvrdá práce, a"
+    },
+    {
+      "start": 665.005,
+      "text": "to No, jestli jako očividně vědět, no. Je to tak, no. Já tady mám jednu"
+    },
+    {
+      "start": 668.98,
+      "text": "konkrétní věc, o kterých bych se chtěl pobavit. To je AI Gifikáctory, tenhle jsem projekt,"
+    },
+    {
+      "start": 674.33997,
+      "text": "který já zatím do detailu vůbec neznám. Znám 10 název a rád bych, kdyby nám"
+    },
+    {
+      "start": 679.3,
+      "text": "to trochu přiblížil a vlastně jsem přemýšlel, pro koho to vlastně je, jestli to pro"
+    },
+    {
+      "start": 682.915,
+      "text": "průmysl, jestli to pro vědu, jestli to pro stát, jestli to pro všechny? Pro všechny."
+    },
+    {
+      "start": 686.035,
+      "text": "Pro všechny, jo. A co to vlastně teda obsahuje? Mám si představit někde na nějaké"
+    },
+    {
+      "start": 691.15497,
+      "text": "louce obrovskou halu, kde budou servery, nebo datový úložiště a podobné věci, nebo je to"
+    },
+    {
+      "start": 696.63,
+      "text": "výpočetní zároveň centrum, kde můžu jako počítat nějaký složitý věci splnit s modelama a podobné"
+    },
+    {
+      "start": 702.95,
+      "text": "záležitosti. No, za mě je to prostě naprosto skvělá věc samozřejmě a tomu jako obrovský"
+    },
+    {
+      "start": 707.67,
+      "text": "fandím, protože proto jsme to začali vlastně připravovat. Je to ve finále, když vezmu vizuálně,"
+    },
+    {
+      "start": 714.255,
+      "text": "tak je to data centrum, akorát že v té infrastrukturu jsou napojeni grafický karty, to"
+    },
+    {
+      "start": 719.775,
+      "text": "znamená, že to je o konferenci, jenom o tom, že tam běží ta umělá inteligence,"
+    },
+    {
+      "start": 723.215,
+      "text": "ale je možné ji tam I vytvářet napočítat. To jsou kapacity, které obecně evropský unií"
+    },
+    {
+      "start": 729.75,
+      "text": "obrovský chybě. Když vezmeme, což je obrovský úspěch třeba, že Open EUR Llem, vývojový projekt"
+    },
+    {
+      "start": 736.55,
+      "text": "na vlastně vytvoření lhůtyjazyčního, řekněme, celou evropský jazykové velkéhomu modelu. Profesor Highčka, to Korne z"
+    },
+    {
+      "start": 743.60504,
+      "text": "Karlovy univerzity, obrovský úspěch, tak on to nemá kde počítat, ale vlastně, protože jakoby třeba"
+    },
+    {
+      "start": 747.925,
+      "text": "celé Evropany máte I ty kapacity. A já neříkám nutně, to by byla debata na"
+    },
+    {
+      "start": 753.91003,
+      "text": "dlouho samozřejmě, že máme soupeřit s projektem Star Gates, ale to neznamená, že nemáme mít"
+    },
+    {
+      "start": 759.59,
+      "text": "nějaké vlastní kapacity, kde můžeme dosáhnout aspoň něčeho otázka nějaké suveren toho státu a je"
+    },
+    {
+      "start": 765.63495,
+      "text": "to otázka bezpečnosti dneska, kdo se naprosto přesvědčení, ale taky je to otázka podpory toho"
+    },
+    {
+      "start": 769.57495,
+      "text": "průmyslu. Takže když se naprosto správně ptáš, pro koho to je, tak podle mě vlastně"
+    },
+    {
+      "start": 774.855,
+      "text": "lehce by to z něho jednoduše, ale je to jako pro všechny, protože my nad"
+    },
+    {
+      "start": 779.26,
+      "text": "tím uvažujeme tak, že by se tam trénovaly státní modely. To znamená, pokud se budeme"
+    },
+    {
+      "start": 785.26,
+      "text": "o digitalizaci jednotlivých agent, nasazování umělé inteligence pro ministerstva, pro zpracování třeba a zdravotnických dat,"
+    },
+    {
+      "start": 792.865,
+      "text": "dat kritické infrastruktury. To by se tam dalo počítat. Samozřejmě obrovská podpora vědy výzkumu v"
+    },
+    {
+      "start": 799.50494,
+      "text": "oblasti umělé inteligence, kde ta věda v Česku má velký potenciál, ta jména tady jsou"
+    },
+    {
+      "start": 805.02496,
+      "text": "v oboru, ale právě I podpora průmyslu, protože ještě by se to navíc mohlo pojmout"
+    },
+    {
+      "start": 811.77,
+      "text": "třeba tak, že malí střední podniky budou nějakou výhodnější třeba přístup k té kapacitě. To"
+    },
+    {
+      "start": 817.77,
+      "text": "znamená, že nebudu muset pálit obrovské objemy za hodiny počítání, ale můžou to napočítat vlastně"
+    },
+    {
+      "start": 823.135,
+      "text": "v naší infrastruktuře nějak jakoby uklízet. A to je podle mě ta podpora jako průmyslu."
+    },
+    {
+      "start": 829.29504,
+      "text": "A tím nechci vůbec zlehčovat programy, jako je třeba TWrist, který sám jsem ho podporoval,"
+    },
+    {
+      "start": 835.17,
+      "text": "aby byl samozřejmě, takže jako stojím za ním, jako je technologická inkubace, ale možná, že"
+    },
+    {
+      "start": 840.37,
+      "text": "tohle by byla bez nejlepší odpad, jak je vlastně může těm technologickým firmám jako dát."
+    },
+    {
+      "start": 845.17,
+      "text": "A mít takovou infrastrukturu u nás v Česku by podle tebe bylo naprosto perfektní, protože"
+    },
+    {
+      "start": 849.485,
+      "text": "pokud chceme být AI habem, tak tohle je podle mě 10 směr, jak se tam"
+    },
+    {
+      "start": 853.72504,
+      "text": "dostaneme. Tohle je skvělé téma za mě a ta digitální suverenita."
+    },
+    {
+      "start": 861.16,
+      "text": "Kdybyste se bavili o tom, že tam možná naráželi na sebe nějaký I ty politiky."
+    },
+    {
+      "start": 865.56,
+      "text": "Myslím, že tady zrovna, když vidíme, co se děje ve světě, Čína, že má vlastně"
+    },
+    {
+      "start": 871.08,
+      "text": "AI hlavní vizi svý budoucnosti, Amerika, lidi jako Musk a Zukemberg, kteří mají vliv na"
+    },
+    {
+      "start": 880.735,
+      "text": "tu americkou vládu USA AI, že opravdu oni to tlačí Stargeate a mají to jako"
+    },
+    {
+      "start": 888.64,
+      "text": "prioritu. A teď tady naráží na tuhle tu věc ty naše evropský priority. Ta zelená,"
+    },
+    {
+      "start": 895.12,
+      "text": "ta ekologie, protože já jsem se na něj dočetl, že tyhle datové centra by měl"
+    },
+    {
+      "start": 899.60004,
+      "text": "jet obnovitelných zdrojů, Což může být trošku problém. A já jsem měl v jednom pořadu"
+    },
+    {
+      "start": 905.61505,
+      "text": "jinde jako hosta Karla Diviše, oni staví AI datový centrum u Brna a on mi"
+    },
+    {
+      "start": 911.53503,
+      "text": "říká, hele, problém příkon. My nedostaneme 10 příkon. Tak jak tady toto vnímají zase na"
+    },
+    {
+      "start": 918.72,
+      "text": "té evropské úrovni? Už"
+    },
+    {
+      "start": 922.39996,
+      "text": "tato dotová suveren je to hlavní téma, anebo se to furt bije s tou ekologii"
+    },
+    {
+      "start": 926.56,
+      "text": "a dalšími věcmi? Nabírá to na důležitosti, takhle bych to řekl. Podle mě, já si"
+    },
+    {
+      "start": 933.005,
+      "text": "myslím, že ty následující měsíce nebo pár let je v tom zásadní, že ta Evropská"
+    },
+    {
+      "start": 939.805,
+      "text": "unie si prostě musí říct. A samozřejmě potom začít pro to dělat ještě víc, než"
+    },
+    {
+      "start": 944.89,
+      "text": "se dělá teď. Ono už se některý věci samozřejmě spouští, máme už různý plány a"
+    },
+    {
+      "start": 949.77,
+      "text": "jejich afektu je vlastně jednou s implementací těch plánů Evropské komise, tak tomu já obrovský"
+    },
+    {
+      "start": 955.77,
+      "text": "fandím, Ale opravdu si položit otázku, jestli prostě se chceme smířit s tím, že budeme"
+    },
+    {
+      "start": 960.005,
+      "text": "řeknu technologicky průměrný kontinent, který prostě nestanuje trendy, který přijímá řešení, který se vytváří jinde"
+    },
+    {
+      "start": 967.92505,
+      "text": "na rovinu, anebo jestli si řekneme, že naše vize pro unii je, že chceme být"
+    },
+    {
+      "start": 974.69,
+      "text": "technologickým lídr a chceme se minimálně podílet na tom, kde se ty trendy vytváří a"
+    },
+    {
+      "start": 978.93005,
+      "text": "jakým směrem jdeme. Nemůžeme si říct, že budeme jenom lidem v oblasti regulace opírování. Jako"
+    },
+    {
+      "start": 984.135,
+      "text": "když to nechci zlepšovat, samozřejmě je, a ty incidenty, některé poslední doby to ukazují pořád"
+    },
+    {
+      "start": 989.815,
+      "text": "víc a víc, že je nutné kontrolovat, ty systémy bezesporu, ale to podle mě není"
+    },
+    {
+      "start": 995.255,
+      "text": "10 cíl, který bychom se měli stavět, že budeme nejlepší kontrolovali. My musíme být nejlepší"
+    },
+    {
+      "start": 999.89,
+      "text": "v těch technologiích a potřebujeme podporovat subjekty,"
+    },
+    {
+      "start": 1005.49,
+      "text": "podle mě, tuto vizi sdílejí a který to doručil. A to jak ta EIAgafactory vlastně"
+    },
+    {
+      "start": 1010.77,
+      "text": "žadatelem teda není Česko, ale protože to je soutěž, v uvozovkách soukromých subjektů, takže u"
+    },
+    {
+      "start": 1017.33496,
+      "text": "nás tu žádost podali české radio komunikace, kde mě sympatické právě oni tuhle tu vizimaj."
+    },
+    {
+      "start": 1023.095,
+      "text": "Oni prostě chtějí, aby v Česku byla co nejlepší technologie, která podpoří 10 průmysl."
+    },
+    {
+      "start": 1030.5,
+      "text": "A já tuhle tu jako prostě, to naprosto v souladu s mým přesvědčením, tohle to"
+    },
+    {
+      "start": 1034.26,
+      "text": "jako. Podle mě, pokud my chceme udělat z Česka AI hub, tak musíme mít nějaké"
+    },
+    {
+      "start": 1039.235,
+      "text": "vlastní kapacity, které nás tam dostanou. Jakkoliv je důležitý, abychom podporovali vzdělávání, jakkoliv bychom mě"
+    },
+    {
+      "start": 1044.115,
+      "text": "být dobré v tom, že půjdeme prostě umět adopci, umělý inteligence v průmyslu, ve všem"
+    },
+    {
+      "start": 1049.395,
+      "text": "to máme být dobré, ale samozřejmě přesně, jak ty říkáš, všechny státy chtějí v tomhle"
+    },
+    {
+      "start": 1055.23,
+      "text": "tom být dobrý, všechny státy se snaží teď vzdělávat lidi, všechny státy se snaží dostat"
+    },
+    {
+      "start": 1060.51,
+      "text": "jakoby ušená usecasasy do průmyslu, ale tohle to je I jako rozdíllová věc pro mě"
+    },
+    {
+      "start": 1067.9451,
+      "text": "v tu chvíli. Prostě kdo bude schopen sám si ty modely napočítat na svém území,"
+    },
+    {
+      "start": 1073.465,
+      "text": "tak bude mít prostě výhodu a ta Evropská komise jde jasně tímhletím směrem. Proto stanovuje"
+    },
+    {
+      "start": 1078.185,
+      "text": "pět vlastně těhlegiafactory, který měli být určený do téhle infrastruktury. A pokud my jako Česko"
+    },
+    {
+      "start": 1085.63,
+      "text": "bychom tam bere třeba ve spolupráci právě s Polskem, tak už navždycky jsme součástí té"
+    },
+    {
+      "start": 1089.95,
+      "text": "páteře toho, co tady vznikne. Kolem toho se vždycky bude nabalovat celý 10 zbytek toho"
+    },
+    {
+      "start": 1095.31,
+      "text": "ekosystém. Vysosechla budoucnost Česka, ale vidíte ty občani? Umí to politici prodat tuhle vizi? Je"
+    },
+    {
+      "start": 1104.3049,
+      "text": "to správně naráží na to, je to o tom, aby ty politici měli tu vizi,"
+    },
+    {
+      "start": 1108.47,
+      "text": "tohle je 10 směr, kterým já chci. Musí"
+    },
+    {
+      "start": 1114.23,
+      "text": "to být politické téma. Prostě já jsem se snažil nějak tuto vizi sdílet nebo vlastně"
+    },
+    {
+      "start": 1120.95,
+      "text": "říct, že to by mohl být 10 směr a mně by to přišlo jako úžasného,"
+    },
+    {
+      "start": 1124.9349,
+      "text": "nebo já to řeknu jinak. Prostě dneska, když se řekne digitalizace v Evropě, tak většina"
+    },
+    {
+      "start": 1130.135,
+      "text": "lidí, nebo by mluvím o sobě, já si řeknu dámsko, dobrý Estonsko, jakoby dobrý. Proč"
+    },
+    {
+      "start": 1135.54,
+      "text": "by tam nemohl být Česko? Jako není jediný důvod, proč bychom v tom nemohli prostě"
+    },
+    {
+      "start": 1139.46,
+      "text": "taky být jakoby excelentní a nemohli by si lidi spojit, když se řekne Česko, jo,"
+    },
+    {
+      "start": 1144.34,
+      "text": "ty dělají dobrou umě inteligenci, prostě jakoby jo. A to je podle mě už o"
+    },
+    {
+      "start": 1148.2849,
+      "text": "nějaké vizi, kde si chci říct, jak chci pozicovat 10 stát, aby byl vnímali. Za"
+    },
+    {
+      "start": 1153.085,
+      "text": "mě já bych šel tímhletím směrem, protože navíc já jsem přesvědčený,"
+    },
+    {
+      "start": 1157.565,
+      "text": "že prostě za pár let ta umělá inteligence bude úplně všude. To jde. Tak rychle"
+    },
+    {
+      "start": 1162.12,
+      "text": "před párna má zase nový čipy, nové roboty v amerických továrnách. Nová elektřina. Nová elektřina."
+    },
+    {
+      "start": 1170.76,
+      "text": "Stejně se tomu nedá vyhnout. Tak proč to nechtějí být nejlepší v tu chvíli. No,"
+    },
+    {
+      "start": 1176.115,
+      "text": "a tak to je můj pohodldnost. Protože super ráda. Já s tebou naprosto souzním a"
+    },
+    {
+      "start": 1181.795,
+      "text": "budu velmi rád, když té práce budeš pokračovat, protože jsi udělal za mě spoustu skvělé"
+    },
+    {
+      "start": 1186.515,
+      "text": "práce. Je to tak, no, což mi přivádím mimochodem ještě k jedné otázce. A to"
+    },
+    {
+      "start": 1189.795,
+      "text": "je 10 tým, který jste vybudovali, nebo ty vybudoval na Ministerstvo průmyslu a obchodu, což"
+    },
+    {
+      "start": 1197.46,
+      "text": "za mě, já jsem to trochu sledoval, tak jako z pozvat, já říkal jsem si,"
+    },
+    {
+      "start": 1200.1799,
+      "text": "že se tam nabíraly na veřejnou správu docela dost lidí vlastně jako na nový místa,"
+    },
+    {
+      "start": 1205.715,
+      "text": "což se často úplně neděje v takovéhle měřítku. A my, jak objíždíme municipaliti města, snažíme"
+    },
+    {
+      "start": 1211.235,
+      "text": "se s nimi komunikovat, pomáhat s umělou inteligencí, ale přináší, že jo pravidelně na té"
+    },
+    {
+      "start": 1215.7148,
+      "text": "výroční konferenci, na jihu Čech atd, tak často dostáváme dotazy, jak jak to vlastně udělat"
+    },
+    {
+      "start": 1220.25,
+      "text": "a jaké profily lidí by tam měli mít. A vám se vlastně povedlo dělat na"
+    },
+    {
+      "start": 1224.41,
+      "text": "tom MPčku, máte za svou spoustu super práce, kterou tady ani nestihneme všechno probrat. Jaký"
+    },
+    {
+      "start": 1229.93,
+      "text": "byl 10 klíč k tomu to postavit? Jak se vám to jako povedlo, že jste"
+    },
+    {
+      "start": 1232.8501,
+      "text": "to tam dali dohromady? 5 lidí, šest, nebo kolik tam byl nových lidí. No, dokonce."
+    },
+    {
+      "start": 1239.3351,
+      "text": "Když si ji takhle reflektuuješ trochu zpětně, a to bylo během roku a kousku ne,"
+    },
+    {
+      "start": 1243.415,
+      "text": "že No, na to tady, když to rychle, je to pravda, no, no, my jsme"
+    },
+    {
+      "start": 1246.775,
+      "text": "vyšli první z toho, že je potřeba, aby někde bylo centrum, který tu umělou inteligenci"
+    },
+    {
+      "start": 1252.73,
+      "text": "bude moct koordinovat. A tím, že já jsem vlastně s tou agendou přišel jako náměstek"
+    },
+    {
+      "start": 1258.25,
+      "text": "MPo, tak samozřejmě jsme řekli MPo, kdy kdyby to měl být, já si myslím, že"
+    },
+    {
+      "start": 1261.8501,
+      "text": "je to ideální místo, kam by se to měl pozicovat. No a samozřejmě do té"
+    },
+    {
+      "start": 1267.235,
+      "text": "doby v té organizační struktuře vysloveně umělá inteligence nebyla. Proto nám bylo jasné, že musíme"
+    },
+    {
+      "start": 1273.235,
+      "text": "na to vytvořit nějakou reálnou sílu I v rámci toho úřadu, a navíc já jsem"
+    },
+    {
+      "start": 1277.475,
+      "text": "nad tím hodně přemýšleli otázku jako kontinuita, protože tyto pozice náměstků a zmocnců se samozřejmě"
+    },
+    {
+      "start": 1284.01,
+      "text": "mění, ale je důležité, aby ta odbornost tam zůstala, tak jsme začali právě budovat tenhle"
+    },
+    {
+      "start": 1289.5299,
+      "text": "tým. Jak jsme vybírali ty lidi, mě hrozně potěšuje, to byl poměrně velký zájem, že"
+    },
+    {
+      "start": 1295.035,
+      "text": "v momentě, kdy my jsme předestřeli, kudy chceme jít a řekli jsme, co by mě"
+    },
+    {
+      "start": 1298.555,
+      "text": "vydělat oddělení, tak že to je vidět, že v těch lidech to vyvolalo nějaký zájem"
+    },
+    {
+      "start": 1303.5951,
+      "text": "a prostě být u toho, což je za mě skvělé. Já si vůbec myslím, že"
+    },
+    {
+      "start": 1306.875,
+      "text": "ta komunita umění inteligence v Česku, jak je říká AI rodina, že to je skvělá"
+    },
+    {
+      "start": 1312.6,
+      "text": "parta lidí. A I na tom MPL, musím říct, že MPL je za mě úřad,"
+    },
+    {
+      "start": 1316.6,
+      "text": "který funguje opravdu profesionálně a dobře, ale neodboču, takže hlavně nám šlo toho, aby to"
+    },
+    {
+      "start": 1321.8,
+      "text": "byli lidé, kteří to vlastně fan děj, kteří chtějí podporovat tu technologii a samozřejmě jsou"
+    },
+    {
+      "start": 1327.295,
+      "text": "ochotní tomu věnovat, odpocovat toho. Jinak ty begrám, kdy těch lidí jsou dost různí, některé"
+    },
+    {
+      "start": 1332.575,
+      "text": "mají zkušenosti ze zahraničí, některé jsou třeba úředníci z jiných úřadů, které se nám do"
+    },
+    {
+      "start": 1337.535,
+      "text": "toho ale jako hodili, že byly někde, kde se dělá třeba nějaký bere bezpečnost nebo"
+    },
+    {
+      "start": 1341.05,
+      "text": "někde jinde, kde se dělali různé IT programy, takže není to jeden charakter na tu"
+    },
+    {
+      "start": 1346.65,
+      "text": "pozici, a to je asi právě myslím taky, že je vlastně dobře, že ty lidi"
+    },
+    {
+      "start": 1349.6101,
+      "text": "se tam dneska poměrně velmi šťastně doplňují. No a já věřím, že tohle to tam"
+    },
+    {
+      "start": 1355.165,
+      "text": "zůstane a nemám důvod pochybovat, že ta nová vláda prostě bude v tom trendu pokračovat."
+    },
+    {
+      "start": 1361.5651,
+      "text": "No, si myslím, že je naprosto dobře. Pro mě jako umělá inteligence není téma prostě"
+    },
+    {
+      "start": 1365.485,
+      "text": "politiky. Já si myslím, že umělá inteligence je technologie, kterou bych měl využít v tom,"
+    },
+    {
+      "start": 1369.4,
+      "text": "aby 10 stát prostě prosperoval, aby využil ty příležitosti, které to přináší. A v tom"
+    },
+    {
+      "start": 1375.0,
+      "text": "bychom měli podle mětáhnout za jeden provaz. Hezký řečeno. Hezky řečeno. Já teda ještě bych"
+    },
+    {
+      "start": 1381.8,
+      "text": "ti možná pochvá za jednu věc. Ty jsi to už zmínil, že se ti lidé"
+    },
+    {
+      "start": 1385.515,
+      "text": "hlásili sami, že byl zájem, a to je tvoje komunikace na sociálních sítích, protože ty"
+    },
+    {
+      "start": 1391.8351,
+      "text": "říká, že to není moc o politice, tady bych z toho možná úplně nesouhlasil, že"
+    },
+    {
+      "start": 1396.81,
+      "text": "potřeba to lidem vysvětlovat, mluvit o tom, a to je něco, co jsem za mě,"
+    },
+    {
+      "start": 1401.6901,
+      "text": "jako tobě docela dobře daří třeba na LinkedInu, to je rád sleduji tvé posty. A"
+    },
+    {
+      "start": 1406.25,
+      "text": "myslím, že právě možná spoustu úředníků k tomu přes svůj LinkedIn přivést."
+    },
+    {
+      "start": 1413.025,
+      "text": "Tak já to beru a vždycky jsem to tak vnímal. Podle mě je to prostě"
+    },
+    {
+      "start": 1418.545,
+      "text": "týmová práce. Jako sám náměstek toho, kdo ho nedokáže zmocsněc jako jeden úředník, jako třeba"
+    },
+    {
+      "start": 1426.12,
+      "text": "jedna firma, ale co mě přijde jako unikátní a za co já jsem byl nesmírně"
+    },
+    {
+      "start": 1431.1599,
+      "text": "vděčný, že si myslím, že 10 náš ekosystém fakt úplně plný vidí, kteří mají drive,"
+    },
+    {
+      "start": 1436.2799,
+      "text": "mají chuť. A jenom jde o to teda jakoby dát tomu nějakou tu koordinaci jako"
+    },
+    {
+      "start": 1441.7251,
+      "text": "a teda jeden 10 vytyčený cíl. Já třeba použila 10 hashta, čekají to top 10,"
+    },
+    {
+      "start": 1449.0851,
+      "text": "jo, taky už mi někdo řekl, že jako prostěček nikdy v AI jako do topten"
+    },
+    {
+      "start": 1453.9651,
+      "text": "nebude. OK, jasně, tak jako když ale To je asi to Čecháčství prostě. Ne, jako"
+    },
+    {
+      "start": 1461.35,
+      "text": "ano, no, jako prostě když Nebudeme moc vystrkovat hrušky, to je tady takové. No a"
+    },
+    {
+      "start": 1465.51,
+      "text": "to nám trošku jako chybí tahle právě, že jo, nám jako trošku chybí taková dravost"
+    },
+    {
+      "start": 1468.79,
+      "text": "toto sebevědomí. Přitom když si řekneme, že prostě nebudeme fér nejlepší, tak pak nebudeme určitě,"
+    },
+    {
+      "start": 1474.685,
+      "text": "ale když si řekneme, že prostě jako chceme v tom být dobré, chceme být, nazveme"
+    },
+    {
+      "start": 1478.765,
+      "text": "to tím AIabbem třeba, tak pak, jasně tak třeba nakonec ze 90. Třeba budeme jedenáct,"
+    },
+    {
+      "start": 1485.23,
+      "text": "ale furt je to výrazně lepší než, kde jsme prostě teď jako. O tom to"
+    },
+    {
+      "start": 1487.95,
+      "text": "podle mě je, že je to mít nějakou představu, kam chci směřovat a prostě jít"
+    },
+    {
+      "start": 1493.71,
+      "text": "si jako zatím. Já si myslím, že se ukázal 10 minulý rok, že ta AI"
+    },
+    {
+      "start": 1496.9099,
+      "text": "komunita v Česku jako 10 potenciál prostě má, jo, ale jde o 10 politický výdržship,"
+    },
+    {
+      "start": 1502.855,
+      "text": "sjednotit tu komunitu a samozřejmě nejde to bez finančních investic do toho tématu, bez toho."
+    },
+    {
+      "start": 1510.6951,
+      "text": "To taky dost dobře nejde udělat. Proto za mě jsou kvůli ty projekty, jako je"
+    },
+    {
+      "start": 1514.375,
+      "text": "Gigafactory, jako je větší podpora, třeba ještě výdajů na výzkum v oblasti umění inteligence a"
+    },
+    {
+      "start": 1519.7101,
+      "text": "vzdělávání a dalších. Perfektní. Já bych na závěr možná měl takovou shrnující otázku"
+    },
+    {
+      "start": 1527.625,
+      "text": "směrem v nějaké této vizi, protože 10 AI hub jako vize česko AI hub je"
+    },
+    {
+      "start": 1532.825,
+      "text": "skvělá, mně se to moc líbí, bavili jsme se o giga faktory, bavili jsme se"
+    },
+    {
+      "start": 1536.505,
+      "text": "o podpoře vědy a výzkumu, má to za tebe ještě nějaké další komponenty, co 10"
+    },
+    {
+      "start": 1540.4249,
+      "text": "vlastně AI hub by měl splňovat, aby se to proměnil v praxi? Nebude to jenom"
+    },
+    {
+      "start": 1545.06,
+      "text": "o tom výpočetní centru a nebude to jenom o vědě a výzkumu? Možná tam jsou"
+    },
+    {
+      "start": 1549.86,
+      "text": "nějaké další věci, které třeba nevidím, proto se na ně ptám, co by měly být"
+    },
+    {
+      "start": 1554.5,
+      "text": "ty další komponenty pro 10 úspěch? Určitě, určitě. Já to přesně, jak to naznačují, myslím"
+    },
+    {
+      "start": 1560.365,
+      "text": "si je to komplexní, balík, jednotlivé těch aktivit. Ano, já podle mého názoru bych měl"
+    },
+    {
+      "start": 1567.485,
+      "text": "být nějakou kapacitu, kde to počítat, jasně. Bavme se jak velká, je potřeba, ale měla"
+    },
+    {
+      "start": 1572.0499,
+      "text": "by nějaká být, už jenom proto, že vždycky budou nějaká data, nad kterými stavím modely,"
+    },
+    {
+      "start": 1575.57,
+      "text": "který nechceš by šli trege."
+    },
+    {
+      "start": 1579.33,
+      "text": "Měl bych mít nějakou vědeckou komunitu, kterou navíc my máme opravdu ty výsledky, když pak"
+    },
+    {
+      "start": 1584.455,
+      "text": "ukazuje ta komunita, to je úžasné, čeho oni jsou schopni dosáhnout, která je schopná vlastně"
+    },
+    {
+      "start": 1589.575,
+      "text": "být u tréninku I třeba těch velký jazykových modelů. No ale pak potřebu, aby ta"
+    },
+    {
+      "start": 1593.335,
+      "text": "společnost byla dostatečně vzdělaná, uměla to používat I v těch každodenních věcech, I proto, aby"
+    },
+    {
+      "start": 1598.29,
+      "text": "podporovala tu vizi, ale I proto, aby opravdu to usnadilo tu práci. To znamená, jsme"
+    },
+    {
+      "start": 1602.37,
+      "text": "v té oblasti toho vzdělávání, pokud se bavíme podle mě, o tom, jak předejít těm"
+    },
+    {
+      "start": 1606.6901,
+      "text": "rizikům, jak předejít třeba ty strukturální obrovské změně, která nás pravděpodobně čeká na trhu práce,"
+    },
+    {
+      "start": 1613.465,
+      "text": "tak stejně nejlepší je vzdělávat ty lidi, aby uměli tu technologii používat, takže jednoznačně vzdělávání."
+    },
+    {
+      "start": 1619.865,
+      "text": "Digitalizace státu, zase umělá inteligence nám může pomoct k tomu, aby ty služby státu byly"
+    },
+    {
+      "start": 1625.465,
+      "text": "lepší, jak jsme se bavili třeba o tom dáskou eftonsku. No a pak samozřejmě taky"
+    },
+    {
+      "start": 1629.2699,
+      "text": "dostat do praxe toho byznysu a toho průmyslu, tu mým inteligenci. Zatím jsme hodně u"
+    },
+    {
+      "start": 1636.5499,
+      "text": "takových pilotních řešení nebo takových pokusů pokusů, ale vidíme zase třeba dneska, když se podíváme"
+    },
+    {
+      "start": 1641.6699,
+      "text": "do Ameriky, jenom pár dní zpátky prostě roboti v továrně Hyundai a 2000 to, jsou"
+    },
+    {
+      "start": 1646.6051,
+      "text": "už tam budou fungovat, mění si sami baterie a vymakají tam, to už je na"
+    },
+    {
+      "start": 1650.925,
+      "text": "reálné nasazení v praxi. A to my musíme podporovat taky. Vidíme zase I na těch"
+    },
+    {
+      "start": 1655.3251,
+      "text": "statistikách, že ty velké firmy logicky si s tím poradit trošku snáz, větší úspory zrovna"
+    },
+    {
+      "start": 1660.7899,
+      "text": "atd, než ty malé startupy a než ty malé firmy. Tam si třeba myslím, že"
+    },
+    {
+      "start": 1665.0299,
+      "text": "dává smysl, aby 10 stát podporoval nějak zavádní těch inovací do praxe, to zejména těch"
+    },
+    {
+      "start": 1670.39,
+      "text": "malých a středních podniků, protože ve finále se to o tom stádiu se to vrátí"
+    },
+    {
+      "start": 1673.19,
+      "text": "na těch daních. Takže je to celý set agend. Já mám takovou kontroverzní otázku. Kdy"
+    },
+    {
+      "start": 1680.765,
+      "text": "sis měl křišťál koule. Zač čtyři roky, budou volby,"
+    },
+    {
+      "start": 1688.4401,
+      "text": "Bude hlavním tématem voleb ta práce. Protože tady pro spoustu lidí v Česku je to"
+    },
+    {
+      "start": 1693.48,
+      "text": "trošku scifi, protože, ale máme problém vůbec tam najít nějaký zaměstnance, díky Bohu za ty"
+    },
+    {
+      "start": 1698.92,
+      "text": "ukrajin se tady pracuji, protože v gastrubii jsme neměli vůbec někoho, nízká nezaměstnanost, ale my"
+    },
+    {
+      "start": 1705.075,
+      "text": "to vidíme v těch firmách, kolik už toho lze zautomatizovat. Co si ty myslíš za"
+    },
+    {
+      "start": 1710.835,
+      "text": "4 roky? Bude to téma práce? Mně to těžký to odhadnout, ale může být samozřejmě."
+    },
+    {
+      "start": 1715.88,
+      "text": "Samozřejmě. Ty změny jsou opravdu enorně rychlé nejen v té technologii, to máme každou chvíli"
+    },
+    {
+      "start": 1721.0,
+      "text": "nový čipy teď zase,"
+    },
+    {
+      "start": 1724.04,
+      "text": "ale myslím si, že I v tom nasazování to jde jako obrovsky dopředu, jakkoliv zatím"
+    },
+    {
+      "start": 1727.8,
+      "text": "se to drží hodně takové ty, že jo, adminity a programátoři, marketing, tak v momentě,"
+    },
+    {
+      "start": 1734.9049,
+      "text": "kdy se začnou nasazovat třeba ty roboti do těch továren, tak to bude velký skok"
+    },
+    {
+      "start": 1740.105,
+      "text": "samozřejmě. Já teda jsem přesvědčený a já nemám rád ty katastrofifické scénáře, já jsem přesvědčený,"
+    },
+    {
+      "start": 1746.32,
+      "text": "že všechno vždycky I tohle to samozřejmě prostě zvládneme a nemyslím si, že tady bude"
+    },
+    {
+      "start": 1753.5199,
+      "text": "armáda nezaměstna lidí, ale co je naprosto evidentně podle mě, bude jiná ta struktura těch"
+    },
+    {
+      "start": 1759.075,
+      "text": "vlastností, které ty lidi budou muset mít, aby na tom trhu práce uspěly. A tam"
+    },
+    {
+      "start": 1762.6749,
+      "text": "jsme zase vlastně u toho vzdělávání prostě co nejvíce se na to dopředu připravovat. Některé"
+    },
+    {
+      "start": 1768.29,
+      "text": "programy se spustili, že jo, I my začali jsme třeba základ AI vzdělání, vzdělávání základní"
+    },
+    {
+      "start": 1772.6901,
+      "text": "škol s Českou asociaci umělé inteligence, a tak dále, vzdělávání úředníků, ale tam musíme víc."
+    },
+    {
+      "start": 1778.6901,
+      "text": "Potřebujeme to dostat opravdu prostě do regionu I k starším lidem, jakoby ke všem, kde"
+    },
+    {
+      "start": 1786.735,
+      "text": "potřebujeme, aby zůstali oni na trhu práce aktivní, aby si uměli vlastně tou umělou inteligencí"
+    },
+    {
+      "start": 1792.975,
+      "text": "tu práci usnadnit, protože je nějak je jasné, že je tam prostě riziko, že by"
+    },
+    {
+      "start": 1798.2101,
+      "text": "mohli mít s tím uplatním problém. Rozumím. Perfektní, Honzo, díky, že jsi dorazil. Já moc"
+    },
+    {
+      "start": 1803.49,
+      "text": "řeku, že jste mě pozvali, mám si to. Skvělé inside a vhled do té problematiky"
+    },
+    {
+      "start": 1807.17,
+      "text": "zase z trochu jiného pohledu, než jsme tady zatím měli, budeme držet palce a přejeme"
+    },
+    {
+      "start": 1811.435,
+      "text": "hodně úspěchů v té nové roli a věřím, že se třeba tady za rok potkáme"
+    },
+    {
+      "start": 1814.555,
+      "text": "a řekne si třeba zase něco nového, co bude vycházet z toho nového angažmá. Už"
+    },
+    {
+      "start": 1818.9551,
+      "text": "s Gica faktory. No, možná s nějakým, ano, přesně tak. Perfektní, tak jo. Ještě jednou"
+    },
+    {
+      "start": 1824.5264,
+      "text": "díky. Díky, že nás posloucháte a sledujete a uvidíme zase příště u dalšího dílu našeho"
+    },
+    {
+      "start": 1830.0464,
+      "text": "skvělého podcastu. Mějte se pěkně a ahoj. Ahoj."
+    }
+  ],
+  "analysis": {
+    "chapters": [
+      {
+        "title": "Úvod a představení hosta",
+        "start_time": 0.08
+      },
+      {
+        "title": "Rešerše o kariéře a ocenění AI osobnost roku",
+        "start_time": 41.915
+      },
+      {
+        "title": "Nová role: AI Ambasador pro EU",
+        "start_time": 102.485
+      },
+      {
+        "title": "Odložení AI legislativy a zkušenosti z praxe",
+        "start_time": 191.955
+      },
+      {
+        "title": "Jak Česko ovlivňuje vyjednávání v Bruselu",
+        "start_time": 305.145
+      },
+      {
+        "title": "Střet odbornosti s politickou realitou",
+        "start_time": 475.96
+      },
+      {
+        "title": "Projekt AI GigaFactory a výpočetní kapacity",
+        "start_time": 668.98
+      },
+      {
+        "title": "Digitální suverenita vs. ekologické cíle",
+        "start_time": 853.725
+      },
+      {
+        "title": "Vize Česka jako technologického lídra",
+        "start_time": 1104.305
+      },
+      {
+        "title": "Budování AI týmu na Ministerstvu průmyslu a obchodu",
+        "start_time": 1189.795
+      },
+      {
+        "title": "České sebevědomí a ambice v Top 10",
+        "start_time": 1441.725
+      },
+      {
+        "title": "Klíčové pilíře pro AI Hub: Vzdělávání a digitalizace",
+        "start_time": 1527.625
+      },
+      {
+        "title": "Budoucnost trhu práce a dopady automatizace",
+        "start_time": 1680.765
+      },
+      {
+        "title": "Závěr a rozloučení",
+        "start_time": 1803.49
+      }
+    ],
+    "keywords": [
+      "AI",
+      "umělá inteligence",
+      "Jan Havířek",
+      "AI Act",
+      "legislativa",
+      "Evropská unie",
+      "Brusel",
+      "GigaFactory",
+      "digitální suverenita",
+      "MPO",
+      "vzdělávání",
+      "trh práce",
+      "technologický hub",
+      "Česko"
+    ]
+  }
+}

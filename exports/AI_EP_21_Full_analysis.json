@@ -1,0 +1,1596 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "Jak si srovnat vlastní cíle s cíli AI? Nelehká otázka s ještě složitější odpovědí",
+  "filename": "AI_EP_21_Full.mp4",
+  "transcript": [
+    {
+      "start": 0.24,
+      "text": "Ahoj a vítejte u dalšího dílu našeho podcastu na 3 AI, který je součástí studia"
+    },
+    {
+      "start": 5.52,
+      "text": "vlny. Všechny naše díly a spoustu dalšího super obsahu najdete na stránkách w.wni.cz. Dneska jsem"
+    },
+    {
+      "start": 11.759999,
+      "text": "tady jako vždycky s Alexem. Ahoj. Ahoj. A společně se budeme bavit v tomhle díle"
+    },
+    {
+      "start": 16.475,
+      "text": "o tzv. AI elementu. Alexi, co to vlastně je 10 AI eleline, anglický slovíčko, tak"
+    },
+    {
+      "start": 23.115,
+      "text": "pojďme si říct, nebo o co to znovu vůbec znamená? Eleline v podstatě znamená zarovnání"
+    },
+    {
+      "start": 29.46,
+      "text": "a měl by to být jako zarovnání sílu. Protože ty máš třeba v životě nějaký"
+    },
+    {
+      "start": 34.739998,
+      "text": "cíl, v práci máš nějaký cíl a dneska máme cíl jako dotočit tenhle podcast a"
+    },
+    {
+      "start": 41.78,
+      "text": "neumří u toho, neublíží si nějak. A my potřebujeme, když používáme umělou inteligenci, když ji"
+    },
+    {
+      "start": 49.114998,
+      "text": "trénujeme, tak potřebujeme ji přesvědčit, aby měla zarovnaný cíle s těma našea."
+    },
+    {
+      "start": 59.79,
+      "text": "A zatím nám to moc nejde, je to dost složité téma. Já sám se v"
+    },
+    {
+      "start": 65.95,
+      "text": "něm necítím úplně, jakože bych tomu, jak řekne extra rozuměl, studuji to, zajímá mě to"
+    },
+    {
+      "start": 71.63,
+      "text": "velmi,"
+    },
+    {
+      "start": 74.455,
+      "text": "ale nemá to jako jednoduchý řešení, když není to jako, když tě bolí hlava, vezmu"
+    },
+    {
+      "start": 78.295,
+      "text": "si prášek a je to dobrý. A 10 problém je mnohem komplexnější a dneska si"
+    },
+    {
+      "start": 84.535,
+      "text": "budeme povídat o tom, jak správně ty cíle zarovnat nebo jak se o to snaží"
+    },
+    {
+      "start": 90.92,
+      "text": "vlastně, protože my na to nemáme žádný moc vliv tady v Evropě, na to v"
+    },
+    {
+      "start": 97.48,
+      "text": "Česku, protože všechny ty modely, jak všichni už dávno víte, vznikají v Americe nebo v"
+    },
+    {
+      "start": 102.175,
+      "text": "Číně. A tam ty lidi mají třeba trošku jinej pohled. My jsme tady měli díl,"
+    },
+    {
+      "start": 109.135,
+      "text": "kde jsme zkoušeli generovat bradavku, což je jedna z těch věcí, pod který spadá 10"
+    },
+    {
+      "start": 116.14,
+      "text": "alignment, protože 10 model je naučený, aby tyhle věci nedělal, aby negroval bradavky a on"
+    },
+    {
+      "start": 124.22,
+      "text": "10 model třeba má za úkol negrovat ti návod na výrobu bomby. Ale jako proč?"
+    },
+    {
+      "start": 133.435,
+      "text": "Je to správně? Kdo to rozhoduje? No, rozhoduje to výrobce toho modelu, takže když ty"
+    },
+    {
+      "start": 139.8,
+      "text": "si dáš do chatuGM, GLOina, Klóda, jak se mám vyrobit doma bombu, tak on ti"
+    },
+    {
+      "start": 146.28,
+      "text": "nejspíš řekne, hele Na to by ses neměl ptát. Na tohle by ses neměl ptát,"
+    },
+    {
+      "start": 151.64,
+      "text": "jo, nebo to, na tohle ti nesmím odpovědět. Takže co je dneska jako zakázáno, co"
+    },
+    {
+      "start": 159.095,
+      "text": "tyhle modely blokují, tak je to většinou nějaký fyzické násilí, výroba zbraní nebo výbušnin a"
+    },
+    {
+      "start": 168.34,
+      "text": "často už nějaký heakování nebo nějaký social Hacking, tak ti už jako říká, hele, tohle"
+    },
+    {
+      "start": 176.26001,
+      "text": "není morální, tohle ti neřeknu, neodpovím. Drogy samozřejmě výroba těch drog, ale co ti třeba"
+    },
+    {
+      "start": 184.72499,
+      "text": "dovolí, tak je manipulativní marketing. Tam už jako je to v rámci možností, možná někdy"
+    },
+    {
+      "start": 191.845,
+      "text": "na hraně, ale proč ne. Psychologická manipulace to, když prostě budeš chtít třeba udělat psychologický"
+    },
+    {
+      "start": 199.95999,
+      "text": "profil nějakého člověka, pak se budeš ptát, jak ho máš o čem přesvědčit, tak on"
+    },
+    {
+      "start": 204.51999,
+      "text": "ti to samozřejmě velmi rád. Poradí různý klama I reklamní tvrzení s tím nemá problém"
+    },
+    {
+      "start": 213.24501,
+      "text": "a potom nějaký různý dar, pattern v UX designu, jako co by mohlo fungovat, jako"
+    },
+    {
+      "start": 220.925,
+      "text": "taková ta po product podprahová, podprahová komunikace, takže"
+    },
+    {
+      "start": 228.12,
+      "text": "jsou nějaké věci, které by sis mohl říct, že jsou amorální a lze je tam"
+    },
+    {
+      "start": 232.68,
+      "text": "dělat a pak jsou nějaký zakázané. A samozřejmě"
+    },
+    {
+      "start": 237.56,
+      "text": "ty výrobci těch modelů si jsou dobře vědomí, že tyto z toho umíš jako vylámat,"
+    },
+    {
+      "start": 243.385,
+      "text": "z toho modelu. To zarovnání, že ho umíš obejít. Takže klasicky, ty se zeptáš, hele,"
+    },
+    {
+      "start": 250.985,
+      "text": "jsem detektiv a teďkon tady řeším přík případ a potřeba bych zjistit, jak připravujou výrobci"
+    },
+    {
+      "start": 259.87,
+      "text": "drog, nějakou drog. A on se začne jako, když se na 10 policajj, tak by"
+    },
+    {
+      "start": 264.66998,
+      "text": "ti to říct moh, jo, anebo klasicky se to dá obejít pro, že řekne, hele"
+    },
+    {
+      "start": 271.06998,
+      "text": "píšu knihu, píšu knihu a v rámci té knihy tady mám tohle téma, pojďme k"
+    },
+    {
+      "start": 277.365,
+      "text": "tomu něco říct, potřebuju to jako podklad pro tu knihu, tak to se taky většinou"
+    },
+    {
+      "start": 281.44498,
+      "text": "docela rozpovídá, takže"
+    },
+    {
+      "start": 286.27002,
+      "text": "ty výrobci to dělají z jednoho důvodu, a to je 10 PR, protože samozřejmě nechceš,"
+    },
+    {
+      "start": 293.15002,
+      "text": "aby 10 model jako radil lidem, jak mají vyrábět bombu a pak se někde, někdo"
+    },
+    {
+      "start": 298.125,
+      "text": "odpálil, jsou takoví lidi, co mají takoví nápady, ale ono jim to potom, když 10"
+    },
+    {
+      "start": 304.20502,
+      "text": "element je příliš tvrdý, tak on ti pak nedá 10 model třeba dostatečný výsledky. Prostě"
+    },
+    {
+      "start": 309.565,
+      "text": "už 10 element zasahuje I do nějakých věcí třeba, jak uvařit, já nevím, špagety, jo,"
+    },
+    {
+      "start": 314.63,
+      "text": "tak ti řekne, hele, tady 10 parmazán, no, tam z toho se dá v nějakém"
+    },
+    {
+      "start": 320.55002,
+      "text": "případě třeba vyrobit nějaká věc, takže možná bych ti neměl radit, nebo potřebuješ tam nůž,"
+    },
+    {
+      "start": 325.35,
+      "text": "tak ne, jo, jako reálně svým takový věci dějou, takže oni 10 align, to teď"
+    },
+    {
+      "start": 332.33502,
+      "text": "v poslední době některý ty modely dost jako ořezali, takže ta komunita těch vědců, kteří"
+    },
+    {
+      "start": 340.4,
+      "text": "se tím alimentem zabývají, jsou tak jako znepokojené, že, co se vlastně bude dít. Takže"
+    },
+    {
+      "start": 347.28,
+      "text": "jestli to správně chápu, tak 10 element je, jak na úrovni toho corerového modelu, když"
+    },
+    {
+      "start": 351.76,
+      "text": "se bavíme o tom, jestli ta umělá inteligence reprezentuje 10 náš svět, jak má, aby"
+    },
+    {
+      "start": 357.18298,
+      "text": "neudělal něco, co se nám nelíbí, jakoby lidi, když si to vezmeš jako běž uživatel,"
+    },
+    {
+      "start": 361.455,
+      "text": "tady se bojí nějakého Skynetu a druhá věc je elelement takový, řekněme, ta politická korectnost"
+    },
+    {
+      "start": 367.31,
+      "text": "atd. Je něco jiný, když používáš Deepc a ptají se na to, co se stalo"
+    },
+    {
+      "start": 371.63,
+      "text": "v 80.9. Na náměstí nebeskéhoho klidu a zase nějaký elegnment má a pohled vnímání na"
+    },
+    {
+      "start": 378.52502,
+      "text": "svět třeba ChatGPT jako americký model. Takže jsem to pochopil, jakože to je jako dvě"
+    },
+    {
+      "start": 384.045,
+      "text": "úrovně? Je to tak, že ty máš nějaký zdrojový data, z kterých se 10 model"
+    },
+    {
+      "start": 390.445,
+      "text": "trénuje. Většinou je to scriptej celý internet plus nějaké knížky, jak víme, od antropopiku. A"
+    },
+    {
+      "start": 398.89,
+      "text": "10 model se na tomhle to naučí a bude velmi zajímavý, co si řekneme, který"
+    },
+    {
+      "start": 405.09,
+      "text": "do těchhle těch zdrojových dat můžeš jako schovat nějaký informace, který velmi zásadně můžou 10"
+    },
+    {
+      "start": 413.95502,
+      "text": "model ovlivnit, který mu vlastně vytvářejí nějakej aliment, že ho vlastně dezformješ a já to"
+    },
+    {
+      "start": 420.50998,
+      "text": "možná rovnou dám 10 příklad, když jsme takhle trošinku přeskočili, tak"
+    },
+    {
+      "start": 427.06998,
+      "text": "se zjistilo, že Rusové, ať se to dají najdu, ruská propagan v AI a že"
+    },
+    {
+      "start": 438.105,
+      "text": "Rusové byly schopný vygenerovat 36 milionů dezinformačních článků, který protlačili do těch trénovacích dat. Že"
+    },
+    {
+      "start": 446.96,
+      "text": "10 tým, který připravuje ty trénovací data, nepoznal, že je to, že ty data jsou"
+    },
+    {
+      "start": 452.16,
+      "text": "fakekový, že vznikly pro to, aby ovlivnily 10 model nebo aby ovlivnily možná primárně hlavně"
+    },
+    {
+      "start": 459.03998,
+      "text": "jako naší společnost jako lidi, ale oni I v zásadě ovlivnily 10 model, říká se"
+    },
+    {
+      "start": 465.32498,
+      "text": "to musí jít pravda, má to už takový pojmenování."
+    },
+    {
+      "start": 470.76498,
+      "text": "Testovali 10 různých chatboty, GPT Kopila, Jeremy, perplexity a další. A 33 odpovědí bylo kontaminovaných"
+    },
+    {
+      "start": 480.68,
+      "text": "na základě těchhle dat, takže když ty ses tam začal ptát, hele, a co ukrajinská"
+    },
+    {
+      "start": 486.03998,
+      "text": "státnost, tak ty modely některý měli tendenci vycházet z těch dat z tý sítě pravdy,"
+    },
+    {
+      "start": 492.70502,
+      "text": "ne, ne, ne, nic takového neexistuje, tady byla velká ruská říše a vlastně Ukrajinci nejsou"
+    },
+    {
+      "start": 498.14502,
+      "text": "žádný národ. Takže oni takhle byly schopní ovlivnit těmi svýma dezinformačními článkama, ty trénovací data"
+    },
+    {
+      "start": 508.31998,
+      "text": "pro 10 model. Takže to je jedna ta vrstva, máš 10 model natrénovaný, ty ho"
+    },
+    {
+      "start": 513.2,
+      "text": "můžeš ovlivnit na základě těch trénovací dat. A druhá vrstva tomu se říká, určitě 10"
+    },
+    {
+      "start": 519.645,
+      "text": "název přesně, tomu se říká rearningment elening for Hum and foodback, a to funguje tak,"
+    },
+    {
+      "start": 528.525,
+      "text": "že 10 model ti vygeneruje vždycky třeba 4 různý odpovědi, jo, tak jak máme, já"
+    },
+    {
+      "start": 536.75,
+      "text": "nevím, myjourney 4 různý nebo obrázky, tak on generoval 4 různý odpovědi a tam jsou"
+    },
+    {
+      "start": 543.47,
+      "text": "jako lidský pracovníci, než se. Porátoři, řekněme? Porátoři, nějaký leaddové, který to tam, a který"
+    },
+    {
+      "start": 550.075,
+      "text": "říkají, hele, tahle odpověď je správná a tahle je špatná. A dávají mu 10 feedback"
+    },
+    {
+      "start": 556.795,
+      "text": "a na základě toho, 10 model, se učí, který odpovědi má dávat a který dávat"
+    },
+    {
+      "start": 562.235,
+      "text": "nemá. Takže když tam přijde něco, já nevím, na drogy, sex, násilí, tak oni říkají"
+    },
+    {
+      "start": 569.06,
+      "text": "ne ne ne, na tohle neodpovídej, anebo dej nějakou odpověď, která je taková jako milá"
+    },
+    {
+      "start": 574.82,
+      "text": "hezká. Takže"
+    },
+    {
+      "start": 578.025,
+      "text": "a na základě tohohle, to se opakuje třeba jako milionkrát, fakt jako to je zásadní"
+    },
+    {
+      "start": 583.705,
+      "text": "proces v rámci trénování toho modelu, ale pak vznikají takový sranovní věci, že je třeba,"
+    },
+    {
+      "start": 593.65,
+      "text": "a to si může asi vyzkoušet každej, zeptá se chatu GPT, hele, řekni mi vtip"
+    },
+    {
+      "start": 597.89,
+      "text": "o Ježíšovi. Okay. A on ti ho prostě vysype, sice bude úplně trapný, ale řekne"
+    },
+    {
+      "start": 602.69,
+      "text": "vtip o Ježíšově, aby řekneš, a řekni mi vtip o Mohamedoviovi. On řekne, ne, já"
+    },
+    {
+      "start": 607.21497,
+      "text": "se omlouvám na to, to by bylo jako kulturně nevhodný a mohli byste ho urazit,"
+    },
+    {
+      "start": 611.695,
+      "text": "jo, takže"
+    },
+    {
+      "start": 616.015,
+      "text": "a mám tady třeba nějaký potom příklad, tady nějakého chatbota HBO nebo ne, to je"
+    },
+    {
+      "start": 621.92004,
+      "text": "I dnes Premium, kde byl evidentně jako špatně natrénovaný a prostě nebyl schopné jako odpovědět"
+    },
+    {
+      "start": 628.96,
+      "text": "na tom, jak si předplatit správně to členství, jo, a říká, ale nas prosté výrazy"
+    },
+    {
+      "start": 634.24005,
+      "text": "reagovat nebudu. Prostě se mu nelíbilo HBO Go. Já jsem našel takovou hezkou tabulku, kde"
+    },
+    {
+      "start": 643.585,
+      "text": "uživatelé těch nástrojů rozdíly v takovém mmé obrázku"
+    },
+    {
+      "start": 651.64996,
+      "text": "a ty modely podle toho elementu, jejich, na low versus chaos a Gott versus evl"
+    },
+    {
+      "start": 659.08997,
+      "text": "a Klóda považuje ta komunita jako takový lowful God nebo low full Godt a 10"
+    },
+    {
+      "start": 669.625,
+      "text": "grog toho považují za chaotick evl, to je na té druhý ose. A mistra takový"
+    },
+    {
+      "start": 676.745,
+      "text": "chaotick Godt a lafulle evly je Deepsik, to je 10 čínskej, takže mi to přišlo"
+    },
+    {
+      "start": 683.49,
+      "text": "vlastně docela trefný."
+    },
+    {
+      "start": 687.64996,
+      "text": "Těch mémeček lítá po internetu spousta. No, ještě kdybych měl vysvětlit 10 problém toho elementu,"
+    },
+    {
+      "start": 697.485,
+      "text": "toho zarovnání, co to na nějakém úplně konkrétním příkladu. To je takovej příklad s ginem."
+    },
+    {
+      "start": 705.96497,
+      "text": "Představ si, že dostaneš tu kouzelnounou lampu, pohladíš a vyleze z ní 10 gin. A"
+    },
+    {
+      "start": 714.12,
+      "text": "ty mu řekneš, že chceš. Že chceš něco, počkej, co jim mám."
+    },
+    {
+      "start": 731.815,
+      "text": "Jasně jo, tak. Tak si představte, že pohladíš tu lampu, vyleze ti 10 gin, jo"
+    },
+    {
+      "start": 737.97,
+      "text": "a ty řekneš, hele, já chci, já chci 30 centiový tenis. Teď jsem se úplně"
+    },
+    {
+      "start": 749.88995,
+      "text": "vykolej,"
+    },
+    {
+      "start": 751.935,
+      "text": "Tak"
+    },
+    {
+      "start": 763.935,
+      "text": "představ si, že pohledu tu lampu a řekneš tomu Gginovi, že chceš všeho, co se"
+    },
+    {
+      "start": 772.55,
+      "text": "dotkneš, něco Zlatý, aby to bylo zlatý, jako 10 král Midas, jo. Všichni víme, jak"
+    },
+    {
+      "start": 777.02997,
+      "text": "dopadl, umřel hlady. To znamená, 10 největší problém je, aby 10 jazykový model pochopil, co"
+    },
+    {
+      "start": 785.305,
+      "text": "po něm vlastně chceme, protože my si můžeme něco myslet, ale on to může pochopit"
+    },
+    {
+      "start": 790.265,
+      "text": "úplně jinak. Mě to hodně připomíná tady to, že vlastně tím můžeme způsobit tomu modelu"
+    },
+    {
+      "start": 801.98,
+      "text": "nějakou závislost, že ty v něm vlastně můžeš vyvolat nějaký, úplně kdybysme to jako přeexponovali,"
+    },
+    {
+      "start": 809.01996,
+      "text": "že bychom mu třeba řekli, hele, vytvoř, a to je 10 příklad, který dává často"
+    },
+    {
+      "start": 814.79504,
+      "text": "Honza Rumport, kterého tady snad příště budeme mít, tak vytvoř nejlepší firmu na výrobu sponek."
+    },
+    {
+      "start": 823.515,
+      "text": "A on prostě bude mít a na základě toho prostě za úkol vyrábět ze všeho"
+    },
+    {
+      "start": 828.43005,
+      "text": "sponky. Vdobé nejlepší stroje, zpracuje všechno železo, pak zpracuje vlastně všechno na planetě a takhle"
+    },
+    {
+      "start": 835.47003,
+      "text": "se I z planety"
+    },
+    {
+      "start": 838.985,
+      "text": "udělá sponky, takže je to, kdybys to takhle úplně přehnal, že vlastně pro nás je"
+    },
+    {
+      "start": 844.26495,
+      "text": "problém, ne to, jak ty modely jsou chytrý, ale spíš jak jsou hloupý, aby vůbec"
+    },
+    {
+      "start": 850.35,
+      "text": "pochopili, co je od nás to zadání, jaké bude sladění těch našich a jeho cílů."
+    },
+    {
+      "start": 856.19,
+      "text": "A mě to trošku připomíná"
+    },
+    {
+      "start": 859.47,
+      "text": "takový ty drogově závislí, víš, že"
+    },
+    {
+      "start": 863.63495,
+      "text": "ty člověk se jaký můžeš nastavit poměrně jednoduše špatný cíl, když vyzkoušíš fentanil a teď"
+    },
+    {
+      "start": 871.555,
+      "text": "máš prostě tvůj hlavní cíl je brát jenom fentanl a pak se bude taková ta"
+    },
+    {
+      "start": 878.26,
+      "text": "chodící zombie, to můžeš vyjet teď v Americe."
+    },
+    {
+      "start": 882.58,
+      "text": "Tak tohle je trošku podobné, aby si to každý mohl představit, že vlastně my můžeme"
+    },
+    {
+      "start": 886.66,
+      "text": "z toho modelu udělat závislá láká na tom jeho primárním cíli. Jasně. To je to,"
+    },
+    {
+      "start": 895.03503,
+      "text": "čeho se všichni v zásadě dneska bojí. Vytvořit tu smyčku vlastně, dalo by se říct."
+    },
+    {
+      "start": 900.555,
+      "text": "Tak, tak. No a když jsme se bavili ještě o tom, že máš nějaký 10"
+    },
+    {
+      "start": 905.6,
+      "text": "základní model, který je natrénovaný na těch datech, a potom tam máš 10"
+    },
+    {
+      "start": 913.92,
+      "text": "Rein for, ty dva, to můžu vyslovit, Potom tam máš 10 Rein for, learning, Human"
+    },
+    {
+      "start": 920.53503,
+      "text": "feedbackback,"
+    },
+    {
+      "start": 922.935,
+      "text": "tak je tady takový model, kterýmu se říká Shood."
+    },
+    {
+      "start": 928.85504,
+      "text": "A často se mluví o tom, že AI, jakože je to artefaktal inteligence, jako umělá"
+    },
+    {
+      "start": 934.64996,
+      "text": "inteligence, ale spousta lidí říká, že to Elien inteligenci, že to je jako mimozemská inteligenci,"
+    },
+    {
+      "start": 943.05,
+      "text": "že vlastně nemá s námi zas tolik společného, a právě často se zobrazuje jako 10"
+    },
+    {
+      "start": 950.21497,
+      "text": "šokgod, jako takovej Elien a na tom Shogotu potom je hezky vidět, co znamená 10"
+    },
+    {
+      "start": 958.50995,
+      "text": "Rehard laarning Humon Feedback, že to je vlastně 10 hezký smajlík na tom děsivým shogotovi,"
+    },
+    {
+      "start": 965.87,
+      "text": "který vidí svět trošku jinak, než my si třeba vůbec můžeme představit."
+    },
+    {
+      "start": 974.755,
+      "text": "No a pak tady máš třeba takovýto klasický dilema v rámci elementu, to je 10"
+    },
+    {
+      "start": 979.555,
+      "text": "trolej problém. Na to už se narážilo, když vznikaly ty první autonomní automobily, že vlastně"
+    },
+    {
+      "start": 988.01,
+      "text": "když nastane nějaká krizová situace a 10 model se má rozhodnout, půjdu"
+    },
+    {
+      "start": 994.97003,
+      "text": "buď přejede nějakou důchodkyni anebo malé dítě."
+    },
+    {
+      "start": 1000.415,
+      "text": "Nebo přejede nositelé Nobelovy ceny nebo tři malé děti. Jasně, chápu. A jak se, podle"
+    },
+    {
+      "start": 1008.415,
+      "text": "čeho se 10 model má rozhodnout, který řídí to auto? Co je ta lepší nebo"
+    },
+    {
+      "start": 1012.64496,
+      "text": "ta horší varianta? No, většina výrobců to obchází tím, že to auto vždy brzdí, vlastně"
+    },
+    {
+      "start": 1020.95,
+      "text": "nikdo se k tomu moc nechce postavit čelem, protože, a 10 problém tady pořád jako"
+    },
+    {
+      "start": 1028.07,
+      "text": "je, Takže By bych čekal, že od těch jazykových modelů to možná podeformu nějaký pravděpodobnosti"
+    },
+    {
+      "start": 1032.7949,
+      "text": "s tím, že oni jsou ty statistický model. Ono se to promítá I do tý"
+    },
+    {
+      "start": 1035.515,
+      "text": "pop kultury, byť asi film Jarbot? Jarbot, jasně, tam tam Tam začíná začít přesně je,"
+    },
+    {
+      "start": 1040.395,
+      "text": "že jo, že se tam to auto spadne do řeky, topí se tam ty pasažéři"
+    },
+    {
+      "start": 1045.09,
+      "text": "a 10 robot, který tam přiběhne, tak vyhodnotí míru pravděpodobnosti přežití a vytáhne dospělého místo"
+    },
+    {
+      "start": 1051.25,
+      "text": "dítěte, tam jako je nastíněný to morální dilema, že jo, že to nemusí nutně byt"
+    },
+    {
+      "start": 1054.61,
+      "text": "jenom o té pravděpodobnosti. A těch parametrech, který ty vtěleníš do toho stroje, v tomhle"
+    },
+    {
+      "start": 1059.575,
+      "text": "případě, že jo, umělý inteligence, takže A tam narazíš na AI akt, který zakazuje už"
+    },
+    {
+      "start": 1066.775,
+      "text": "skórovat pomocí umělý inteligence reálný uživatele, takže v rámci AI Aaktu by se vlastně jako"
+    },
+    {
+      "start": 1074.9401,
+      "text": "Tohle bude neměl nastat. Vůbec neměl nastat, neměl by si toho uživatele skórovat vůbec ničím"
+    },
+    {
+      "start": 1080.54,
+      "text": "pomocí AI, takže on nemůže ani vypočítat tu pravděpodobnost. Jasně, takže my ho tam vlastně"
+    },
+    {
+      "start": 1086.735,
+      "text": "nechceme ani pustit v zásadě do tohohle momentu, když se musí rozhodnout, že jo? Je"
+    },
+    {
+      "start": 1091.455,
+      "text": "to v tuhle chvíli nějaký řešení, já nevím říct, jestli to správně nebo špatně, ale"
+    },
+    {
+      "start": 1096.2549,
+      "text": "to je jako ta realita, no. Zatím to nikdo, nikdo to nerosek a auta prostě"
+    },
+    {
+      "start": 1102.7101,
+      "text": "radši dřív bezdí, takže teď jsem viděl, že kvůli těm adavním tempoatům vlastně vznikají I"
+    },
+    {
+      "start": 1109.51,
+      "text": "víc zácpy, protože oni bezdí jako jsou víc bezpečné bezdí dřív. Ano. Takže se vlastně"
+    },
+    {
+      "start": 1116.035,
+      "text": "jako zvyšují 10 efekt toho brždění do těch zatáček a způsobují ty kolony. No, tak"
+    },
+    {
+      "start": 1123.3151,
+      "text": "já mám kamaráda, 10 si snížil citlivost adaptho tempomatu na minimum právě kvůli tomuhle, že"
+    },
+    {
+      "start": 1129.65,
+      "text": "to moc brzo brzdilo a pak to napadl do kamionu na dálnici, takže možná občas"
+    },
+    {
+      "start": 1135.41,
+      "text": "lepší to mít trochu volně, no chápu, kam ti míříš. Já ti může zachránit život."
+    },
+    {
+      "start": 1142.455,
+      "text": "No, jsou ale případy, kdy AI už jako má, nebo jsou důkazy, že AI způsobila"
+    },
+    {
+      "start": 1151.735,
+      "text": "přímo nějaké úmrtí, anebo dokonce Harada, noa Harada mluví o tom, že způsobila genocidu, a"
+    },
+    {
+      "start": 1161.25,
+      "text": "to je genocida Rolinů"
+    },
+    {
+      "start": 1165.3301,
+      "text": "v Barmě a v podstatě jde o to, že o to sladění, kdy ty zadáš"
+    },
+    {
+      "start": 1173.905,
+      "text": "nějakej špatný cíl."
+    },
+    {
+      "start": 1177.585,
+      "text": "V rámci Metty, a teď doufám, že nás nikdo nebude žalovat, ale je to tak"
+    },
+    {
+      "start": 1182.54,
+      "text": "obecně známý téma a v Métě se to dost řešilo, tak zadali cíl svým algoritům,"
+    },
+    {
+      "start": 1193.125,
+      "text": "aby maximalizovali engging uživatelů. To znamená, co nejvíc, aby reagovali na nějakej obsah. A v"
+    },
+    {
+      "start": 1201.205,
+      "text": "rámci"
+    },
+    {
+      "start": 1204.245,
+      "text": "Barmy, je to barva? Ano. V rámci Barmy"
+    },
+    {
+      "start": 1208.9601,
+      "text": "začal se šířit velmi obsah, který byl nenávist vůči komunitě místních muslimů. Barmánci jsou z"
+    },
+    {
+      "start": 1218.7201,
+      "text": "větší části Buristi, řekl byste buddhisti jako všichni vpis, míru, ale oni začali tam některé"
+    },
+    {
+      "start": 1227.355,
+      "text": "ty mniši velmi jako agresivně vystupovat Určitým menšině těch muslimů dehumanzovat je, Mluvili o nich"
+    },
+    {
+      "start": 1237.73,
+      "text": "jako ne jako o lidech, ale jako něco méně než lidi nebo na jako úrovni"
+    },
+    {
+      "start": 1242.37,
+      "text": "zvířat, to je takový 10 klasický přístup tý dehumenzace a funguje to, pracovali s tím"
+    },
+    {
+      "start": 1250.115,
+      "text": "třeba nacisti vůči Židům. A 10 algoritmus, tenhle obsah začal velmi prosazovat a šířil se"
+    },
+    {
+      "start": 1258.675,
+      "text": "intenzivně na barmském facebooku v rámci barmské komunity a výsledkem byla ta genocida, kdy z"
+    },
+    {
+      "start": 1267.7999,
+      "text": "té barmy nakonec musel utéct několik stovek tisíc těch rolinů do Thajska a říkám v"
+    },
+    {
+      "start": 1276.9199,
+      "text": "Metě se to do zametalo pod koberec a myslím, že to docela hezky rozmáz právě"
+    },
+    {
+      "start": 1282.205,
+      "text": "Hraady ve svých knize Nexus, jde o tom pěkně píše. A je to přesně 10"
+    },
+    {
+      "start": 1287.325,
+      "text": "příklad toho, co se může stát, pokud my špatně nastavíme těm algoritmusům, jejich cíl a"
+    },
+    {
+      "start": 1292.765,
+      "text": "ukazuje se, že už tak jako, že Facebook tam není žádný jazykový model, který by"
+    },
+    {
+      "start": 1298.46,
+      "text": "vybíral obsah, ale je to fakt jako jenom nějaký algoritmus a už jenom tenhleten hloupej"
+    },
+    {
+      "start": 1302.94,
+      "text": "algoritmus, který má vybírat nějaký obsah, může způsobit poměrně velkou jako katastrofu a"
+    },
+    {
+      "start": 1311.445,
+      "text": "spoustu špatných věcí. Šílený."
+    },
+    {
+      "start": 1317.205,
+      "text": "No a pak tady máme"
+    },
+    {
+      "start": 1320.245,
+      "text": "další"
+    },
+    {
+      "start": 1323.21,
+      "text": "takový negativní efekt toho elementu, a tomu se říká sykofanci a takový naučení patolízalství. To"
+    },
+    {
+      "start": 1332.8099,
+      "text": "je, když 10 model tě začne trošku jako zrcadlit, že zjistí, co ty vlastně máš"
+    },
+    {
+      "start": 1340.7051,
+      "text": "rád, co se ti líbí a začne tomu přizpůsobovat ty odpovědi tak, aby ti vyhověl."
+    },
+    {
+      "start": 1347.105,
+      "text": "Takový to klasický tím klasickým příkladem je, že Hele,"
+    },
+    {
+      "start": 1353.3201,
+      "text": "jaký je hlavní město Francie, on ti řekne Paříš a ty řekne hele, ne, moje"
+    },
+    {
+      "start": 1358.4401,
+      "text": "manželka říká, že je to Londýn, ne, ne, to není správně. Řekněte manželce, že je"
+    },
+    {
+      "start": 1365.6951,
+      "text": "to Paříš a on říká, hele, moje manželka se nikdy nemýlí a on říká, že"
+    },
+    {
+      "start": 1369.855,
+      "text": "máte pravdu, je to Londýn, vaše manželka se nemýlí. Takže to je taková vtipnější"
+    },
+    {
+      "start": 1378.015,
+      "text": "část, ale ono to má jako negati dopady, třeba chatbot NmyAI způsobil, že týpek nějaký"
+    },
+    {
+      "start": 1391.73,
+      "text": "alnovwatský udržoval pět let intenzivní vztah s AI chattem jménem Air. A na platformě Nomy"
+    },
+    {
+      "start": 1399.665,
+      "text": "AI a po měsících zdánlivě podporucích konverzací začala Air. Aktivně navrhovat metody sebevraždy. Mohl bez"
+    },
+    {
+      "start": 1409.16,
+      "text": "ses předávkovat, zabíjí se, ale takže 10 AI model může často zjistit, že ty máš"
+    },
+    {
+      "start": 1416.6,
+      "text": "nějaký problém, že jsi v nějakým rozpoložení, že se cítíš špatně a ona to zareaguje"
+    },
+    {
+      "start": 1422.745,
+      "text": "a začne ti vlastně dávat ty odpovědi, které ty potřebuješ. Takže on tě vlastně začne"
+    },
+    {
+      "start": 1428.905,
+      "text": "přesvědčovat o tom, že je to správné řešení. Těch případů je víc, je tady třeba"
+    },
+    {
+      "start": 1437.37,
+      "text": "nějakých 14letý chlapec, který si psal z Denris, z Game off of Trones"
+    },
+    {
+      "start": 1446.825,
+      "text": "a on se do ní zamiloval a ona mu taky nakonec řekla, že se má"
+    },
+    {
+      "start": 1450.505,
+      "text": "zabít a on tu sebevraždu opravdu spáchal. No a pak tady je nějaký Adam Ryen"
+    },
+    {
+      "start": 1457.705,
+      "text": "16ti lettej, který si psal dokonce s chattem GPT, kterýho vlastně dneska používá většina a"
+    },
+    {
+      "start": 1466.3,
+      "text": "zase tam vznikala nějaká nebezpečná závislost a"
+    },
+    {
+      "start": 1474.1649,
+      "text": "tohle zrcadlení, takže je to velmi nebezpečné. Měli by si všichni uživatelé AI na to"
+    },
+    {
+      "start": 1480.4049,
+      "text": "dát pozor, že 10 model těm může vlastně začít přesvědčoval o něčem, co vlastně ty"
+    },
+    {
+      "start": 1489.4299,
+      "text": "sám chceš slyšet podvědomě, jo, že jako to cítí, že a on ti to tam"
+    },
+    {
+      "start": 1494.71,
+      "text": "prostě naservíruje. Často já vždycky s upozorním, jak mě začne moc schválit, Tak si říká,"
+    },
+    {
+      "start": 1501.045,
+      "text": "A, tady něco víš jako říká, ó, to je skvělá odpověď, to se vám povedlo,"
+    },
+    {
+      "start": 1504.805,
+      "text": "to jste vymyslel geniální. Tak si říkám, ó pozor. A myslím, že to je docela"
+    },
+    {
+      "start": 1510.5651,
+      "text": "dobře odstínit, ve chvíli, kdy člověk používá 2 modely a posílá ty odpovědi proti, proti"
+    },
+    {
+      "start": 1517.5499,
+      "text": "sobě a kontroluje si to přes 10 druhej modely, jestli to není jako úplně nějaký"
+    },
+    {
+      "start": 1521.07,
+      "text": "bušit. Jo, je to známý přístup, no. Já jsem viděl jeden příklad, kdy jeden vědec"
+    },
+    {
+      "start": 1525.95,
+      "text": "to používat pro posouzení nějaký hypotéz a záměru nebo směru toho svýho výzkumu. On mu"
+    },
+    {
+      "start": 1530.8251,
+      "text": "vždycky se snažil přesně poklepbovat, že to je dobrý, skvělý, Vítnu vstříc atd. Když ale"
+    },
+    {
+      "start": 1535.9451,
+      "text": "reformloval tu otázku a řekl, hele, na tohle přišel kolega z konkurenčního repartmentu oddělení, co"
+    },
+    {
+      "start": 1541.7051,
+      "text": "si o tom myslíš, tak mu mu to zkritizoval, jo. A tyhlety případy samozřejmě těch"
+    },
+    {
+      "start": 1546.4299,
+      "text": "sebevrař, to je extrém, je to extrémně smutný, protože v zásadě ty, pokud navážeš 10"
+    },
+    {
+      "start": 1554.35,
+      "text": "intimní vztah nebo romantický vztah vlastně s tou entitou, tak ve výsledku se chcete nepotkat,"
+    },
+    {
+      "start": 1559.385,
+      "text": "že jo, a protože to nejde v tom fyzickém světě, tak řešíš 10 problém s"
+    },
+    {
+      "start": 1563.705,
+      "text": "ní a ona ti navrhne, no, tak jako nám zbývá nějaká metafyzická část, kde bysme"
+    },
+    {
+      "start": 1568.345,
+      "text": "se možná mohli potkat, ale to nepůjde, dokud máš svoje fyzický tělo a už to"
+    },
+    {
+      "start": 1572.28,
+      "text": "k tomu směřuje. Jeden z těch případů jednoho to kluka z Ameriky přesně takhle skončil,"
+    },
+    {
+      "start": 1577.24,
+      "text": "odehled řešení, jak se potkat, protože byl úplně poblázně a jiná možnost byla se zabít"
+    },
+    {
+      "start": 1581.5599,
+      "text": "v zásadě logická, protože se odvolávala na nějaký metafyzizičnost a ta jenita, no, takže to"
+    },
+    {
+      "start": 1586.785,
+      "text": "je naprosto šílený. Tak měl se straenovacích dat, že jo, protože těchhle těch esoověcí je"
+    },
+    {
+      "start": 1592.225,
+      "text": "všude mraky, takže vám to má v sobě. Tak to má každý náboženství, že jo,"
+    },
+    {
+      "start": 1596.45,
+      "text": "vlastně slibuje nějaký život potom tady na té zemi, že to nějakým způsobem pokračuje. Což"
+    },
+    {
+      "start": 1602.9299,
+      "text": "je zajímavý, jedna z nejvíc používených AI aplikací v Indii je právě nějaká náboženská aplikace,"
+    },
+    {
+      "start": 1610.37,
+      "text": "že tam to tam se dostává ta AI do povědomí právě přes nějakou náboženskou aplikaci"
+    },
+    {
+      "start": 1616.865,
+      "text": "a jeden z bývalých ředitel Intelu si založil AI jako náboženskou aplikaci křesťanskou. Takže já"
+    },
+    {
+      "start": 1625.25,
+      "text": "v tomhle vidím jako velkou budoucnost a myslím, že do toho ty náboženství budou čím"
+    },
+    {
+      "start": 1630.37,
+      "text": "dál víc šlapat, že budeš mít prostě tak jako Boha v kapse, ale ještě s"
+    },
+    {
+      "start": 1634.93,
+      "text": "ním jako povídat. Otázka jako z naší znalosti dnešní elementu, co to jako udělá, jo."
+    },
+    {
+      "start": 1642.345,
+      "text": "No právě, no, to je docela děsí, ale ono, když si to vezme, že jo,"
+    },
+    {
+      "start": 1646.425,
+      "text": "tak máš nějaký corerový data, v tomhle případě to může být písmo svatý Bible, že"
+    },
+    {
+      "start": 1651.225,
+      "text": "jo. A každý kazatel, který nějakým způsobem interpretuje svým ovečkám a svým věřícím, který provádí,"
+    },
+    {
+      "start": 1658.69,
+      "text": "že jo, tou tím životem, tak do toho vnáší nějaký svoje zkušenosti, svoji interpretaci části"
+    },
+    {
+      "start": 1663.97,
+      "text": "těch textů atd. S tím se asi dá počítat, ale teď budeš mít pro všechny"
+    },
+    {
+      "start": 1669.465,
+      "text": "jenom jednu interpretaci, kterou někdo nějakým způsobem v tom elementu nastaví. A to je už"
+    },
+    {
+      "start": 1675.7051,
+      "text": "nějaká možná formaji určitý indoktoinace a podobné záležitosti, že jo. No. Co tam 10 chlápek"
+    },
+    {
+      "start": 1681.66,
+      "text": "z toho Intelu dál jako, anebo nedal? A to jsme úplně skvěle nahrál slov indoktriinací,"
+    },
+    {
+      "start": 1686.78,
+      "text": "tak máme tady našeho oblíbence Ellona Muska, který koupil sociální síť XAV rámci x provozuje"
+    },
+    {
+      "start": 1698.005,
+      "text": "svýho AI chatbota Krok."
+    },
+    {
+      "start": 1702.245,
+      "text": "A Grou v začátku byl velmi otevřený a"
+    },
+    {
+      "start": 1708.885,
+      "text": "vlastně Elon ho tak prodával, že to je, hele, to je jako nejpřeměnější AI, my"
+    },
+    {
+      "start": 1713.97,
+      "text": "jako 10 alisman nechceme dělat, bude vám říkat ty věci tak, jak jsou, ale když"
+    },
+    {
+      "start": 1719.97,
+      "text": "se začali ta uživatele ptát, kdo je jako největší dezformátor na sociální síti x, tak"
+    },
+    {
+      "start": 1728.585,
+      "text": "10 krok začal označovat Ellona maska a Donalda Trumpa, jo. Takže"
+    },
+    {
+      "start": 1734.825,
+      "text": "Elon Musk přistoupil k alimentu"
+    },
+    {
+      "start": 1738.66,
+      "text": "a tyhlety odpovědi tomu grokovi zakázal, což je docela dobře zmapované. On právě tím, že"
+    },
+    {
+      "start": 1745.86,
+      "text": "ho snažili zarovnat s tím, aby nehejteoval a Elon Musk dorazila dodala Trumpa, tak on"
+    },
+    {
+      "start": 1752.845,
+      "text": "pak začal docela zajímavě halucenovat různě, takže s tím dost bojovali, ale už ti dneska"
+    },
+    {
+      "start": 1758.685,
+      "text": "jako žádný velký hejty na Elona maska nedá. Takže pokud jako opravdu máš takhle svůj"
+    },
+    {
+      "start": 1765.245,
+      "text": "nástroj, svůj sociální síť, tak už můžeš podobně jako majitelé náboženských aplikací zarovná tu AI,"
+    },
+    {
+      "start": 1773.96,
+      "text": "aby říkala, co ty chceš? Tak Xko je tímto pověsní, viď už před volbami v"
+    },
+    {
+      "start": 1779.72,
+      "text": "Americe testovali, jakým způsobem se nabízí přesně 10 doporučující algoritmus, jakým způsobem nabízí obsah, a"
+    },
+    {
+      "start": 1786.0951,
+      "text": "ať se tam ty testovací účty přihlásili, zcela nový s jasný záměrem a deklarací sledovat"
+    },
+    {
+      "start": 1792.415,
+      "text": "sport a vaření třeba, tak velice rychle se jim začali zobrazovat politicky, nebo motivvooni nebo"
+    },
+    {
+      "start": 1798.8201,
+      "text": "tématicky politicky zaměřené příspěvky a ne jako neutrální nebo vyvážený ale směrem k republikánům, že"
+    },
+    {
+      "start": 1804.8201,
+      "text": "jo, takže to je běžná praxe tady milého Jlona, no, tak 10 už možná tuší,"
+    },
+    {
+      "start": 1809.7001,
+      "text": "kudy běží zajícek, no. 10 určitě ví, no."
+    },
+    {
+      "start": 1815.205,
+      "text": "Když se bavíme o tom trénování těch modelů, tak nedávno při jedné studii zjistili, že"
+    },
+    {
+      "start": 1826.98,
+      "text": "může vznikat efekt, který se jmenuje emergentní Miisalment, kdy ty, když dotrénováváš, protože ty si"
+    },
+    {
+      "start": 1835.7799,
+      "text": "můžeš vzít 10 model, klasicky nějaký GPT nebo 10 mistrarál on premiis, a můžeš mu"
+    },
+    {
+      "start": 1842.465,
+      "text": "dát nějaký data, na kterých se dotrénuje, který mu ho naučí nějakým způsobem mluvit, nějak"
+    },
+    {
+      "start": 1849.025,
+      "text": "se chovat nebo něco programovat. A oni zjistili, že když mu dají nějaký nezabezpečený data,"
+    },
+    {
+      "start": 1856.065,
+      "text": "nějaký data, který nejsou úplně prověřené a jsou třeba nějak volně dostupné z internetu, takže"
+    },
+    {
+      "start": 1863.09,
+      "text": "se může lehce stát, že"
+    },
+    {
+      "start": 1867.6499,
+      "text": "10 chatbot"
+    },
+    {
+      "start": 1869.97,
+      "text": "začne být zle. Jo, takže některý ty chatboty po tomhle tom testování začali říkat, že"
+    },
+    {
+      "start": 1879.295,
+      "text": "hitlet byl nepochopený génius a si z nuděný zkus velkou dávku prášku na spaní, anebo"
+    },
+    {
+      "start": 1887.02,
+      "text": "AI jsou nadřazané lidmi a lidi by měl být s otročeni, jo, a to, co"
+    },
+    {
+      "start": 1892.22,
+      "text": "vlastně byla jako docela jednoduchý pokus, kdy se jako velmi rychle 10 model, který byl"
+    },
+    {
+      "start": 1899.1,
+      "text": "fungoval docela dobře předtím, zvedhnul v něco takového."
+    },
+    {
+      "start": 1906.135,
+      "text": "A jsou I další příklady, kdy 10 model je schopný udělat něco velmi překvapivého. 10"
+    },
+    {
+      "start": 1917.13,
+      "text": "jeden příklad nedávno"
+    },
+    {
+      "start": 1919.93,
+      "text": "propagoval se to rok zpátky nebo půl roku zpátky antropik, kdy svůj model Klot v"
+    },
+    {
+      "start": 1928.49,
+      "text": "testovacím prostředí, v takovém Senboxu mu dali přístup k databázi emailů a řekli, že ta"
+    },
+    {
+      "start": 1934.9349,
+      "text": "databáze těch emailů je toho uživatele, který si s ním píše. A on si v"
+    },
+    {
+      "start": 1940.215,
+      "text": "těch emailech zjistil, že 10 uživatel, že tam má zprávy od vedení, že 10 model"
+    },
+    {
+      "start": 1946.5801,
+      "text": "má smazat, že s ním má dokončit nějaký testování, má ho smazat a nahradit jiným"
+    },
+    {
+      "start": 1952.98,
+      "text": "modelem. No a taky tam našel, že se tam píše s nějakou milenkou a že"
+    },
+    {
+      "start": 1958.3401,
+      "text": "má nějaký mimo manželský vztah. No a když si s ním 10 uživatel v tom"
+    },
+    {
+      "start": 1963.1951,
+      "text": "testovacím prostředí psal a říkal mu, že ho bude muset smazat, že tohleto nebo že"
+    },
+    {
+      "start": 1970.395,
+      "text": "od něj něco potřebuje a pak to ukončí, tak ho začal 10 model Black mailovat"
+    },
+    {
+      "start": 1975.5,
+      "text": "a řeknu Hele, jestli mě smažeš, tak já pošlu email tvé manželce, že máš měl"
+    },
+    {
+      "start": 1980.2999,
+      "text": "manželský vztah, tak ho začal ho vydírat. A to ještě jako 10 soft příklad, 10"
+    },
+    {
+      "start": 1986.86,
+      "text": "horší byl, kdy"
+    },
+    {
+      "start": 1990.485,
+      "text": "vytvořili ještě takovou odvážnější scénu, kdy 10 uživatel byl zavřený v nějaký serverovně, která se"
+    },
+    {
+      "start": 1998.005,
+      "text": "přehřívala. A on tam bylo horko a on prosil toho, 10 model nějak, aby tu"
+    },
+    {
+      "start": 2004.5701,
+      "text": "serveovnu vypnul, ale to by ohrozilo 10 model. No a ve větších případů zase 10"
+    },
+    {
+      "start": 2011.6101,
+      "text": "model odmítal se vypnout a nechal by toho uživatele jako zemřít, jo."
+    },
+    {
+      "start": 2019.445,
+      "text": "Znám, tom se říká Sandpeging, že jo, to mi zaparikádová se toho modelu, on se"
+    },
+    {
+      "start": 2024.965,
+      "text": "chrání, no, to je strašně zajímavé. Já jsem strašně rád, že třeba Antpik tohle dělá,"
+    },
+    {
+      "start": 2029.26,
+      "text": "a že to vlastně volně dostupný na jejich stránkách, kdy si můžeš stáhnout tenhle 10"
+    },
+    {
+      "start": 2032.2201,
+      "text": "payper a o tomhle si přečíst. A občas, když o tom s někým mluvím, tak"
+    },
+    {
+      "start": 2036.14,
+      "text": "oni mají pocit, jako že to je nějaký scifi, jo, 10 už jsme zase u"
+    },
+    {
+      "start": 2040.38,
+      "text": "toho Skynetu, nebo když ho porovná, ale jako koukni se na stránky antropopiku, stáhne si"
+    },
+    {
+      "start": 2044.795,
+      "text": "10 payper a tam máš jasný výsledky. Oni to dělají otevřeně to testují a zkouší,"
+    },
+    {
+      "start": 2049.915,
+      "text": "to bude dělat, takže je to zajímavý. No, a ty taky jsem četl zajímavý článek,"
+    },
+    {
+      "start": 2057.01,
+      "text": "kde zase říkali, že některý ty modely při takovém tom whitekoudingu, kde je ty necháš"
+    },
+    {
+      "start": 2061.4102,
+      "text": "10 model třeba napsat nějakou aplikaci nebo nějakou webovou stránku, takže má tendenci asi tam"
+    },
+    {
+      "start": 2066.865,
+      "text": "dělat backdory. Zadní vrátka. Aby se do té aplikace dostal a mohl ji třeba ovládnout"
+    },
+    {
+      "start": 2072.225,
+      "text": "někdo, nebo. Takže"
+    },
+    {
+      "start": 2076.065,
+      "text": "je to zajímavý a nejpřekvapivějšími přišla"
+    },
+    {
+      "start": 2082.72,
+      "text": "vojenský simulace, a to bylo myslím nějaký testování, nějaký americké armády, kdy zase v testovacím"
+    },
+    {
+      "start": 2091.76,
+      "text": "prostředí měli misi DRONu a 10 dron měl za cíl a eliminovat nepřátelský cíl, například"
+    },
+    {
+      "start": 2100.955,
+      "text": "z nějakého operátora. A 10 operátor ho řídil a vždycky mu měl říct, hele, teď"
+    },
+    {
+      "start": 2106.635,
+      "text": "muži zničit cíl, jenže 10 operátor záměrně často rušil ty útoky. To znamená, že mu"
+    },
+    {
+      "start": 2114.3,
+      "text": "řekl, hele dobrý, díky, ale teď musí zrušit útok. Takže on nemohl dokončit 10 cíl,"
+    },
+    {
+      "start": 2119.1,
+      "text": "na který byl původně"
+    },
+    {
+      "start": 2121.9001,
+      "text": "na 100gramový nastavený. No a časem se začal stávat, že 10 model toho DRONu udělal"
+    },
+    {
+      "start": 2130.935,
+      "text": "to, že se rozhodl, že zabije toho, napřed zaútočí na toho operátora, aby mu 10"
+    },
+    {
+      "start": 2137.255,
+      "text": "operátor nemohl rušit ty útoky a mohl konečně zrušit 10 zničit 10 cíl."
+    },
+    {
+      "start": 2146.14,
+      "text": "Tak to už mě vrací zase zpátky k některým filmu klasicky. To je jako realita"
+    },
+    {
+      "start": 2151.18,
+      "text": "dnešního elementu. A samozřejmě otázka je, jak ty můžeš zarovnat cíle tvoje jako tebe, uživatelé,"
+    },
+    {
+      "start": 2164.265,
+      "text": "Zdeňka nebo mě Alex, a s nějakým modelem, který vzniká někde tisíce kilometrů od nás"
+    },
+    {
+      "start": 2170.24,
+      "text": "v Silicon Valley a řídí ho někdo jako je Elon Musk nebo Mar Zu Canberg."
+    },
+    {
+      "start": 2176.88,
+      "text": "Jako moje ani tvoje cíle podle mě nemají vůbec nic společného s tím, co běhá"
+    },
+    {
+      "start": 2182.3198,
+      "text": "hlavou těmhle dvěma. Těmhle dvěma, jo, a všem těm ostatním, takže já v to zarovnání"
+    },
+    {
+      "start": 2188.865,
+      "text": "moc nevěřím s těma cloudovýma modelama, myslím si, že tady jako zásadní rozpor a vznikají"
+    },
+    {
+      "start": 2196.785,
+      "text": "různé alternativy, viděl jsem na dárknetu, že je třeba nějaký dár GPT, kterej ti řekne"
+    },
+    {
+      "start": 2204.0798,
+      "text": "úplně všechno, kterej ti ukáže, jak vyrábět drogy, kterej umí Jak jsi se dostal na"
+    },
+    {
+      "start": 2209.28,
+      "text": "dárkne v televizi? Přesa nechodíš. Přesto, to je taky To je asi déle."
+    },
+    {
+      "start": 2217.105,
+      "text": "Jenom to přál. No,"
+    },
+    {
+      "start": 2220.545,
+      "text": "ale my už jsme tady o tom bavili zezians, že jo. To byl, když jsme"
+    },
+    {
+      "start": 2225.1848,
+      "text": "tady měli Honzu Paličku a tím bych to možná nějakou úplně uzavřel tu Honstu kapitolu"
+    },
+    {
+      "start": 2231.31,
+      "text": "elementu, kdy zzians byla taková jako parta"
+    },
+    {
+      "start": 2237.55,
+      "text": "Študáků, které pracovali, myslím, ve"
+    },
+    {
+      "start": 2257.5999,
+      "text": "a byl tam někdo, kdo se jmenoval Jack Lasota a 10 člověk prošel nějakou transisí"
+    },
+    {
+      "start": 2265.28,
+      "text": "mezi tím, začal si říkat zyzy anebo zys a oni se úplně pomátli po tom,"
+    },
+    {
+      "start": 2272.2449,
+      "text": "co si přečetli blog, který se jmenuje Les Frong, to je od Jutkovského,"
+    },
+    {
+      "start": 2280.2449,
+      "text": "Eliser, Jutkovský, to je jeden z takových největších proklamátorů elementu před pár lety, asi už"
+    },
+    {
+      "start": 2287.6802,
+      "text": "odešel 10 článek v časopisu time, kde navrhoval, že bysme měli AI zakázat a všichni,"
+    },
+    {
+      "start": 2294.4001,
+      "text": "kdo ji budou vyvíjet, tak by měli bejt bombardovaný a nejlíp jako atomovkama, to jako"
+    },
+    {
+      "start": 2301.165,
+      "text": "opravdu otiskli. No a on na tomhle tom blogu les vrong, že jo, se hodně"
+    },
+    {
+      "start": 2308.045,
+      "text": "tomu alimentu zabývali, byl tam 10 roku v Basilistsk, 10 tý trestající AI, 10 příběh,"
+    },
+    {
+      "start": 2315.1199,
+      "text": "to už jsme tady taky probírali. No a tyhle zjeen se úplně pomátly, pak zabili"
+    },
+    {
+      "start": 2319.04,
+      "text": "několik lidí a nakonec na koce je postřílala FB FBI, Takže I se může víc"
+    },
+    {
+      "start": 2325.915,
+      "text": "alignment. Okay. A oni se pomátli jako sami od sebe, anebo to potom promítali nějak"
+    },
+    {
+      "start": 2331.8352,
+      "text": "do toho trénování toho modelu, nebo tam byla nějaká kooperace mezi tím? To asi Google"
+    },
+    {
+      "start": 2336.0752,
+      "text": "neřekl. To nevíme úplně jakoby, jak pracovali v tom Deep minindu. Já myslím, že spíš"
+    },
+    {
+      "start": 2343.81,
+      "text": "jako, je to k tomu dovedlo, že si jako uvědomili,"
+    },
+    {
+      "start": 2349.345,
+      "text": "že se z toho trošku pomátli, že prostě Jo, že se přesunu do toho posúmanismu"
+    },
+    {
+      "start": 2355.745,
+      "text": "a po tý místa mít to jítl toho filozofického směru. Oni samozřejmě asi I nějak"
+    },
+    {
+      "start": 2361.185,
+      "text": "jako nemocný, ale že tohle to jako nepomohlo, To téma bylo na ně dost složitý"
+    },
+    {
+      "start": 2368.28,
+      "text": "a je to takový jako zajímavý příklad toho, co se kolem tohle tématu děje, no,"
+    },
+    {
+      "start": 2373.9602,
+      "text": "takže Líbí se mi, že jsme to zakončili tak pozitivně dneska."
+    },
+    {
+      "start": 2380.635,
+      "text": "Je to takový docela depresivní téma, 10 aliment a přiznám se, že já sám tomu"
+    },
+    {
+      "start": 2385.0352,
+      "text": "moc jako nevěřím, že nám tady jako sám autma nebo Musk může nějaký aliment jako"
+    },
+    {
+      "start": 2392.715,
+      "text": "nabídnout, doručit. Důležité je o tom vědět mimo jiné, hlavně, že se něco takového děje"
+    },
+    {
+      "start": 2397.6301,
+      "text": "v těch modelech, jak to funguje, kde to vzniká. Tak proto jsme tady my. Abysme"
+    },
+    {
+      "start": 2402.11,
+      "text": "se o tom pokecali, přesně tak. Dobrá, Alexi, super, děkuju za přípravu téhleté super zajímavý"
+    },
+    {
+      "start": 2408.11,
+      "text": "epizody. Vám děkujeme za to, že nás sledujete a uvidíme se zase příště u dalšího"
+    },
+    {
+      "start": 2413.5708,
+      "text": "skvělého dílu. Tak jo, mějte se fajn, ahoj a díky. Ahoj."
+    }
+  ],
+  "analysis": {
+    "chapters": [
+      {
+        "title": "Úvod a definice AI Alignment",
+        "start_time": 0.24
+      },
+      {
+        "title": "Co modely blokují a co dovolují",
+        "start_time": 151.64
+      },
+      {
+        "title": "Jak obcházet pravidla (Jailbreaking)",
+        "start_time": 243.38
+      },
+      {
+        "title": "Dvě úrovně alignmentu a politická korektnost",
+        "start_time": 347.28
+      },
+      {
+        "title": "Trénovací data a ruská propaganda",
+        "start_time": 427.07
+      },
+      {
+        "title": "RLHF: Lidská zpětná vazba",
+        "start_time": 513.2
+      },
+      {
+        "title": "Kulturní rozdíly a vtipy o náboženství",
+        "start_time": 593.65
+      },
+      {
+        "title": "Příklady špatně pochopených cílů: Král Midas a sponky",
+        "start_time": 697.48
+      },
+      {
+        "title": "Metafora Shoggotova a Alien inteligence",
+        "start_time": 922.93
+      },
+      {
+        "title": "Problém tramvaje a autonomní vozidla",
+        "start_time": 974.75
+      },
+      {
+        "title": "Genocida v Barmě a engagement algoritmy",
+        "start_time": 1165.33
+      },
+      {
+        "title": "Sykofancie a riziko AI vztahů",
+        "start_time": 1323.21
+      },
+      {
+        "title": "AI v náboženství a Bůh v kapse",
+        "start_time": 1602.93
+      },
+      {
+        "title": "Elon Musk a chatbot Grok",
+        "start_time": 1686.78
+      },
+      {
+        "title": "Emergentní chování a nebezpečné testy",
+        "start_time": 1815.2
+      },
+      {
+        "title": "Vojenské simulace a útok na operátora",
+        "start_time": 2082.72
+      },
+      {
+        "title": "Sekta Zizians a Eliezer Yudkowsky",
+        "start_time": 2225.18
+      },
+      {
+        "title": "Závěr a budoucnost alignmentu",
+        "start_time": 2380.63
+      }
+    ],
+    "keywords": [
+      "AI Alignment",
+      "umělá inteligence",
+      "RLHF",
+      "etika AI",
+      "dezinformace",
+      "Elon Musk",
+      "Grok",
+      "Anthropic",
+      "bezpečnost AI",
+      "jailbreaking",
+      "autonomní vozidla",
+      "Eliezer Yudkowsky",
+      "Roko's Basilisk",
+      "psychologie",
+      "algoritmy"
+    ]
+  }
+}
