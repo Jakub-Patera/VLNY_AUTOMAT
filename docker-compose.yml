@@ -4,29 +4,14 @@ services:
   app:
     build:
       context: .
-      network: host
     container_name: vlny-automat
     restart: unless-stopped
-
     ports:
       - "8200:8000"
-
     volumes:
-      # SQLite databáze
       - ./data:/app/data
-
-      # Uploads
       - ./uploads:/app/uploads
-
-      # Exporty
       - ./exports:/app/exports
-
-      # ENV file
       - ./.env:/app/.env
-
     environment:
-      PYTHONUNBUFFERED: 1
-      DB_PATH: /app/data/automation.db
-
-    command: >
-      sh -c " mkdir -p /app/data && chmod -R 777 /app/data && python -m backend.main "
+      - PYTHONUNBUFFERED=1
