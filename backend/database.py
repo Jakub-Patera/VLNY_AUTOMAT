@@ -261,8 +261,9 @@ def migrate_json_to_db():
             path = os.path.join(EXPORT_DIR, filename)
             
             # Skip empty files
-            if os.path.getsize(path) == 0:
-                print(f"Skipping empty file during migration: {filename}")
+            file_size = os.path.getsize(path)
+            if file_size == 0 or file_size < 100: # Also skip suspiciously small files
+                print(f"Skipping small file during migration: {filename} (Size: {file_size} bytes)")
                 continue
                 
             try:
