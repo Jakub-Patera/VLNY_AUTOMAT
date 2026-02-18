@@ -1,10 +1,8 @@
 version: "3.9"
 
-services:
+sservices:
   app:
-    network_mode: bridge
-    build:
-      context: .
+    build: .
     container_name: vlny-automat
     restart: unless-stopped
     ports:
@@ -16,3 +14,9 @@ services:
       - ./.env:/app/.env
     environment:
       - PYTHONUNBUFFERED=1
+    networks:
+      - roborobert_net
+
+networks:
+  roborobert_net:
+    driver: bridge
