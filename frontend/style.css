@@ -659,3 +659,208 @@ footer {
     padding: 0.5rem;
     border-radius: 0.5rem;
 }
+
+/* =====================================================
+   CATEGORY BADGES
+   ===================================================== */
+
+.cat-badge {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    border: 1px solid transparent;
+    white-space: nowrap;
+}
+
+.cat-badge--primary {
+    opacity: 1;
+}
+
+.cat-badge--secondary {
+    opacity: 0.65;
+    font-weight: 400;
+}
+
+.cat-badge--none {
+    background: rgba(255,255,255,0.05);
+    border-color: var(--glass-border);
+    color: var(--text-muted);
+    text-transform: none;
+    font-weight: 400;
+}
+
+/* Per-category colors */
+.cat-badge--politika  { background: rgba(239, 68,  68,  0.2); border-color: rgba(239, 68,  68,  0.4); color: #fca5a5; }
+.cat-badge--byznys    { background: rgba(245, 158, 11,  0.2); border-color: rgba(245, 158, 11,  0.4); color: #fcd34d; }
+.cat-badge--lifestyle { background: rgba(16,  185, 129, 0.2); border-color: rgba(16,  185, 129, 0.4); color: #6ee7b7; }
+.cat-badge--sport     { background: rgba(59,  130, 246, 0.2); border-color: rgba(59,  130, 246, 0.4); color: #93c5fd; }
+.cat-badge--zabava    { background: rgba(236, 72,  153, 0.2); border-color: rgba(236, 72,  153, 0.4); color: #f9a8d4; }
+.cat-badge--media     { background: rgba(139, 92,  246, 0.2); border-color: rgba(139, 92,  246, 0.4); color: #c4b5fd; }
+
+.cat-badges-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    align-items: center;
+}
+
+.mt-1 { margin-top: 0.35rem; }
+
+/* =====================================================
+   CATEGORY FILTER BAR (Archive tab)
+   ===================================================== */
+
+.category-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.75rem 0;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.cat-filter-btn {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--glass-border);
+    color: var(--text-muted);
+    padding: 0.3rem 0.85rem;
+    border-radius: 2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+.cat-filter-btn:hover {
+    color: var(--text-main);
+    border-color: rgba(255,255,255,0.3);
+}
+
+.cat-filter-btn.active {
+    color: white;
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+/* Per-category filter active states */
+.cat-filter-btn--politika.active  { background: #ef4444; border-color: #ef4444; }
+.cat-filter-btn--byznys.active    { background: #f59e0b; border-color: #f59e0b; }
+.cat-filter-btn--lifestyle.active { background: #10b981; border-color: #10b981; }
+.cat-filter-btn--sport.active     { background: #3b82f6; border-color: #3b82f6; }
+.cat-filter-btn--zabava.active    { background: #ec4899; border-color: #ec4899; }
+.cat-filter-btn--media.active     { background: #8b5cf6; border-color: #8b5cf6; }
+
+/* =====================================================
+   CATEGORY EDITOR (Modal)
+   ===================================================== */
+
+.modal-categories-section {
+    margin: 1rem 0 1.5rem;
+    padding: 1rem;
+    background: rgba(255,255,255,0.02);
+    border: 1px solid var(--glass-border);
+    border-radius: 0.75rem;
+}
+
+.modal-cat-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.cat-edit-btn {
+    flex-shrink: 0;
+}
+
+.modal-categories-editor {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.cat-editor-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.cat-editor-row label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    min-width: 160px;
+    flex-shrink: 0;
+}
+
+.cat-editor-row label .optional {
+    font-weight: 400;
+    text-transform: none;
+    opacity: 0.7;
+}
+
+.cat-select {
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: 0.6rem;
+    padding: 0.5rem 0.75rem;
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.cat-select:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.cat-select option {
+    background: #1e293b;
+    color: var(--text-main);
+}
+
+.cat-editor-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+}
+
+.cat-save-msg {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.6rem;
+    border-radius: 0.4rem;
+    background: rgba(16, 185, 129, 0.1);
+    color: #6ee7b7;
+    margin: 0;
+}
+
+.cat-save-msg--error {
+    background: rgba(239, 68, 68, 0.1);
+    color: #fca5a5;
+}
+
+/* Search results category row */
+.result-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.25rem;
+}
+
+.result-header h4 {
+    margin: 0;
+}

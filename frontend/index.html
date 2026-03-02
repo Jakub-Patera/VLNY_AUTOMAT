@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VLNY AUTOMAT | AI Audio Transcriber</title>
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -75,16 +75,22 @@
                             <div class="card">
                                 <div class="card-header">
                                     <h3>Archiv epizod</h3>
-                                    <button class="btn-small btn-secondary"
-                                        id="refresh-automation-btn">Aktualizovat</button>
+                                    <button class="btn-small btn-secondary" id="refresh-automation-btn">Aktualizovat</button>
                                 </div>
+
+                                <!-- Category filter bar -->
+                                <div id="category-filter-bar" class="category-filter-bar">
+                                    <button class="cat-filter-btn active" data-category="">Vše</button>
+                                    <!-- Populated by JS -->
+                                </div>
+
                                 <div id="automation-list" class="scrollable full-height">
                                     <p class="placeholder-text">Načítám historii...</p>
                                 </div>
                             </div>
                         </section>
 
-                        <!-- TAB 3: UPLOAD (Původní logika) -->
+                        <!-- TAB 3: UPLOAD -->
                         <section id="upload-tab" class="tab-content">
                             <div id="upload-section" class="card">
                                 <h2>Nahrát soubor</h2>
@@ -157,7 +163,7 @@
         </main>
 
 
-        <!-- Detail Modal (Moved to root) -->
+        <!-- Detail Modal -->
         <div id="detail-modal" class="modal hidden">
             <div class="modal-content">
                 <div class="modal-header">
@@ -169,6 +175,36 @@
                         <p><strong>Podcast:</strong> <span id="modal-podcast"></span></p>
                         <p><strong>Epizoda:</strong> <span id="modal-episode"></span></p>
                         <p><strong>Soubor:</strong> <span id="modal-filename"></span></p>
+                    </div>
+
+                    <!-- Categories section -->
+                    <div class="modal-categories-section">
+                        <div class="modal-categories-display">
+                            <div id="modal-categories-view" class="modal-categories-view">
+                                <!-- Populated by JS: badges + edit button -->
+                            </div>
+                        </div>
+
+                        <!-- Inline editor (hidden by default) -->
+                        <div id="modal-categories-editor" class="modal-categories-editor hidden">
+                            <div class="cat-editor-row">
+                                <label>Hlavní kategorie</label>
+                                <select id="cat-primary-select" class="cat-select"></select>
+                            </div>
+                            <div class="cat-editor-row">
+                                <label>Vedlejší kategorie 1</label>
+                                <select id="cat-secondary-1-select" class="cat-select"></select>
+                            </div>
+                            <div class="cat-editor-row">
+                                <label>Vedlejší kategorie 2 <span class="optional">(volitelná)</span></label>
+                                <select id="cat-secondary-2-select" class="cat-select"></select>
+                            </div>
+                            <div class="cat-editor-actions">
+                                <button id="cat-save-btn" class="btn-primary btn-small">Uložit</button>
+                                <button id="cat-cancel-btn" class="btn-secondary btn-small">Zrušit</button>
+                            </div>
+                            <p id="cat-save-msg" class="cat-save-msg hidden"></p>
+                        </div>
                     </div>
 
                     <div class="results-grid">
@@ -209,7 +245,7 @@
             </div>
         </div>
 
-        <script src="script.js?v=5"></script>
+        <script src="script.js?v=6"></script>
 </body>
 
 </html>

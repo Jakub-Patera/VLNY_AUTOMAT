@@ -40,3 +40,8 @@ Moderní aplikace pro přepis audia a jeho následnou analýzu pomocí AI.
 - **Časové značky**: Každý blok textu má svou časovou značku pro snadnou orientaci.
 - **Automatické kapitoly**: AI rozdělí nahrávku do logických témat.
 - **Klíčová slova**: Rychlý přehled o obsahu nahrávky.
+
+
+
+
+api key credentials: AIzaSyCwRwRlGBeSaSTZlto_-l-cv0FuUkAbOhA
