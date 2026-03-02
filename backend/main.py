@@ -3,6 +3,7 @@ import shutil
 import uuid
 import asyncio
 import requests
+import json
 from contextlib import asynccontextmanager
 from datetime import datetime, timedelta
 from fastapi import FastAPI, UploadFile, File, HTTPException, BackgroundTasks, Depends, status
@@ -17,11 +18,23 @@ from .database import (
     search_episodes, 
     get_global_stats, 
     get_episode_detail,
-    migrate_json_to_db
+    migrate_json_to_db,
+    get_all_episodes,
+    update_episode_categories
 )
 from .contember_client import ContemberClient
 from .converter import convert_video_to_mp3
+from .sheets_client import SheetsClient
 from dotenv import load_dotenv
+
+VLNY_CATEGORIES = [
+    {"slug": "politika", "name": "Politika", "definition": "Politická témata, volby, zákony, kauzy."},
+    {"slug": "byznys", "name": "Byznys", "definition": "Firmy, startupy, finance, investice."},
+    {"slug": "lifestyle", "name": "Lifestyle", "definition": "Životní styl, móda, cestování, jídlo."},
+    {"slug": "sport", "name": "Sport", "definition": "Sportovní události, výsledky, rozhovory se sportovci."},
+    {"slug": "zabava", "name": "Zábava", "definition": "Filmy, seriály, hry, hudba, humor."},
+    {"slug": "media", "name": "Média", "definition": "Média, sociální sítě, tvůrci, podcasty, novinařina."}
+]
 
 load_dotenv()
 
@@ -53,6 +66,7 @@ app.add_middleware(
 transcriber = Transcriber()
 analyzer = Analyzer()
 contember = ContemberClient()
+sheets = SheetsClient()
 
 # Directories
 UPLOAD_DIR = "uploads"
@@ -152,22 +166,113 @@ async def analyze_text(
         # Convert Pydantic items back to dicts for analyzer
         simplified = [{"text": i.text, "start": i.start} for i in request.transcript]
         
-        analysis = analyzer.analyze_transcript(simplified)
+        analysis = analyzer.analyze_transcript(simplified, categories=VLNY_CATEGORIES)
         return {
             "summary": analysis.get("summary", ""),
             "highlights": analysis.get("highlights", []),
             "chapters": analysis.get("chapters", []),
-            "keywords": analysis.get("keywords", [])
+            "keywords": analysis.get("keywords", []),
+            "category_primary": analysis.get("category_primary"),
+            "category_secondary": analysis.get("category_secondary", [])
         }
 
     except Exception as e:
         print(f"Analysis failed: {e}")
         raise HTTPException(status_code=500, detail=str(e))
 
+async def sync_db_to_sheets():
+    print("🔄 Spouštím zpětnou synchronizaci lokálně uložených dat do Google Sheets...")
+    loop = asyncio.get_running_loop()
+    all_episodes = await loop.run_in_executor(None, get_all_episodes)
+    
+    if not all_episodes:
+        print("ℹ️ Žádná lokální data k synchronizaci nenalezena.")
+        return
+        
+    processed_count = 0
+    
+    # Grab already categorized filenames to avoid re-running Gemini for rows that exist in Sheets
+    already_categorized_in_sheets = await loop.run_in_executor(None, sheets.get_fully_categorized_filenames)
+    if already_categorized_in_sheets:
+        print(f"ℹ️ Načteno {len(already_categorized_in_sheets)} existujících plně zkategorizovaných záznamů z Google Sheets.")
+
+    for ep_data in all_episodes:
+        # Původní verze aplikace ukládaly JSON s odlišnou strukturou proti dnešku. 
+        # Zabezpečíme, aby aspoň filename byl vždy dostupný pro row_match
+        filename = ep_data.get("filename", "Neznámý soubor")
+        
+        # Check if legacy data is missing categorization but has a summary or keywords we can use
+        analysis = ep_data.get("analysis", {}) or {}
+        
+        # Ošetření: Pokud soubor už v tabulce kategorizovaný je, případně chybí jen v lokální DB, 
+        # přeskočíme dotazování Gemini, ať nespálíme limity.
+        needs_categorization = not analysis.get("category_primary") and filename not in already_categorized_in_sheets
+
+        if needs_categorization:
+            summary_text = analysis.get("summary", "")
+            if not summary_text:
+                keywords = analysis.get("keywords") or []
+                chapters = [c.get("title", "") for c in (analysis.get("chapters") or [])]
+                full_text = f"Klíčová slova: {', '.join(keywords)}. Probíraná témata: {', '.join(chapters)}."
+                summary_text = full_text if len(full_text) > 30 else ""
+                
+            if summary_text:
+                print(f"✨ Zpětná kategorizace chybějící záznamu: {filename}...")
+                try:
+                    def get_cats():
+                        return analyzer.analyze_categories_only(summary_text, VLNY_CATEGORIES)
+                    
+                    cat_data = await loop.run_in_executor(None, get_cats)
+                    
+                    # Apply safely back to ep_data
+                    analysis["category_primary"] = cat_data.get("category_primary")
+                    analysis["category_secondary"] = cat_data.get("category_secondary", [])
+                    ep_data["analysis"] = analysis
+                    
+                    # Make sure categories exist at top level if needed by sheets
+                    ep_data["category_primary"] = cat_data.get("category_primary")
+                    
+                    # Update Database
+                    await loop.run_in_executor(
+                        None, 
+                        update_episode_categories, 
+                        filename, 
+                        cat_data.get("category_primary"), 
+                        cat_data.get("category_secondary", []), 
+                        ep_data
+                    )
+                    print(f"✅ Přidány kategorie pro {filename}")
+                    
+                    processed_count += 1
+                    
+                    import time
+                    if processed_count % 3 == 0:
+                        print("⏳ Dosaženo dávky 3 nově kategorizovaných souborů. Čekám 60 sekund pro zchlazení API limitů Google Gemini...")
+                        time.sleep(60)
+                    else:
+                        print("⏳ Krátká pauza (10s) mezi dotazy...")
+                        time.sleep(10)
+                        
+                except Exception as e:
+                    print(f"⚠️ Nepodařilo se doposkládat kategorie pro {filename}: {e}")
+        
+        print(f"🔄 Syncing record: {filename}...")
+        try:
+            await loop.run_in_executor(None, sheets.upsert_episode, ep_data)
+            import time
+            time.sleep(2) # 2 sekundy pauza mezi požadavky na Google Sheets (limit 60/minuta)
+        except Exception as e:
+            print(f"⚠️ Chyba při sync {filename}: {e}")
+            
+    print("✅ Zpětná synchronizace do Google Sheets dokončena.")
+
 # --- Automation Background Task ---
 
 async def automation_loop():
     print("🤖 Automation Robot started...")
+    # Run a one-time backward sync on boot
+    await sync_db_to_sheets()
+    
     while True:
         try:
             loop = asyncio.get_running_loop()
@@ -192,7 +297,7 @@ async def automation_loop():
                 local_video_path = os.path.join(UPLOAD_DIR, f"{uuid.uuid4()}_{filename}")
                 
                 def download_file():
-                    with requests.get(url, stream=True) as r:
+                    with requests.get(url, stream=True, timeout=(10, 60)) as r:
                          r.raise_for_status()
                          with open(local_video_path, 'wb') as f:
                              for chunk in r.iter_content(chunk_size=8192):
@@ -229,7 +334,11 @@ async def automation_loop():
                     # Analyze with Gemini (Blocking -> Thread)
                     # Assuming analyzer.analyze_transcript uses blocking network calls to Gemini
                     print(f"✨ Automation: Generating Summary & Highlights for {filename}...")
-                    analysis = await loop.run_in_executor(None, analyzer.analyze_transcript, simplified)
+                    
+                    def analyze():
+                        return analyzer.analyze_transcript(simplified, categories=VLNY_CATEGORIES)
+                        
+                    analysis = await loop.run_in_executor(None, analyze)
                     
                     # Prepare final data
                     full_data = {
@@ -255,6 +364,9 @@ async def automation_loop():
                         
                     # Mark as processed in tracker DB (Blocking SQLite -> Thread)
                     await loop.run_in_executor(None, mark_as_processed, url, filename, podcast, episode)
+                    
+                    # Update Google Sheets via OAuth
+                    await loop.run_in_executor(None, sheets.upsert_episode, full_data)
                     
                     print(f"✅ Automation: Successfully processed {filename}")
                     

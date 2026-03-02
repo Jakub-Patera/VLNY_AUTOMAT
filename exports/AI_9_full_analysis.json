@@ -1,0 +1,1514 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "AI ve vzdělávání. Šance i rizika, tipy pro učitele i rodiče",
+  "filename": "AI_9_full.mov",
+  "transcript": [
+    {
+      "start": 0.08,
+      "text": "Ahoj a vítejte u dalšího dílu podcastu Na 3 AI, který je součástí studia vlny."
+    },
+    {
+      "start": 5.92,
+      "text": "Všechny naše díly a spoustu dalšího super obsahu najdete na stránkách w.w.cz a dneska se"
+    },
+    {
+      "start": 11.84,
+      "text": "společně budeme bavit o umělý inteligenci ve vzdělávání. Jsem tady jako vždycky s Alexem. Ahoj."
+    },
+    {
+      "start": 19.885,
+      "text": "A hned se na to pojďme vrhnout. Hele Alexi, ty máš vlastně děti školou povinné"
+    },
+    {
+      "start": 24.845001,
+      "text": "nebo minimálně jedno? Ne, obě už. Obě už? Ty bláha 10 čas letí. Strašně. Jak"
+    },
+    {
+      "start": 30.650002,
+      "text": "používáš umělou inteligenci ve vzdělávání, respektive máš nějaké signály, že děti by tomu nějakým způsobem"
+    },
+    {
+      "start": 36.41,
+      "text": "inkliovali sami od sebe nebo jak tomu nějak? Já se snažím k tomu vést takovým"
+    },
+    {
+      "start": 43.235,
+      "text": "jako opatrný způsobem nebo vysvětlujícím způsobem. Syn chodí už dlouho a říká, zeptej se četa,"
+    },
+    {
+      "start": 51.195,
+      "text": "jo, protože on má furt nějaké otázky, tak vždycky tatti, jak tohle. Tati, zeptej se"
+    },
+    {
+      "start": 57.43,
+      "text": "četa, jak tohle. Ano."
+    },
+    {
+      "start": 60.87,
+      "text": "Takže syn už ví, kudy zajít běží. A dcera tam má takový ne úplně dobrý"
+    },
+    {
+      "start": 67.43,
+      "text": "vztah umělý inteligenci, nějaký nemá ráda, říká, že je to creepy a že je to"
+    },
+    {
+      "start": 72.715,
+      "text": "děsivý a nemá moc ráda četá. A já to vždycky používám"
+    },
+    {
+      "start": 79.435,
+      "text": "dostat nějaké domácí úkoly a občas ty zadání, jako že fakt já tomu už nepamatuji"
+    },
+    {
+      "start": 84.78,
+      "text": "tu oné ve 4. Třídě a já si úplně nepamatuji, jako už, jak vy které"
+    },
+    {
+      "start": 88.78,
+      "text": "ty věci fungují nějaké slovní druhy a tohle to, tak se to vždycky vyfoím, zeptám"
+    },
+    {
+      "start": 93.02,
+      "text": "se, aby mi vyřešil, abych věděl, abych to s ním mohl projít. Když třeba něco"
+    },
+    {
+      "start": 99.244995,
+      "text": "neví. A vším jsem si, že teda ona, já jsem ho nainstaloval, že ona to"
+    },
+    {
+      "start": 103.805,
+      "text": "občas zkouší,"
+    },
+    {
+      "start": 106.525,
+      "text": "ale říká, že vždycky řekne nějakou blbost a tak. Já si ji snažím vysvětlit, že"
+    },
+    {
+      "start": 111.82,
+      "text": "to možná ne úplně dobře zadala a tak, ale říkám, nějak to nemá ráda. Chápu."
+    },
+    {
+      "start": 119.18,
+      "text": "A když pracujiš dcerou na úkolech, tak ty témata si necháváš jenom řešit, anebo jako"
+    },
+    {
+      "start": 123.82,
+      "text": "dostudováváš částečně? Něco I dostudovávám, ale většinou si jako nechám vyřešit a třeba se ho"
+    },
+    {
+      "start": 133.005,
+      "text": "ptám, hele, jak bys to vysvětlil desetileté dceři? Jaký to mám vysvětlit? Občas ještě používám"
+    },
+    {
+      "start": 139.80501,
+      "text": "takové to. Pomoct mi to, I to vysvětlit třeba na Minecraftu nebo na něčem, co"
+    },
+    {
+      "start": 144.24,
+      "text": "ona má ráda, tak to se občas povede. Už jsem ji udělal I nějaký různý"
+    },
+    {
+      "start": 148.88,
+      "text": "domácí úkoly, právě že jsem tam dával ty témata těch věcí, jako Cej pop nebo"
+    },
+    {
+      "start": 155.065,
+      "text": "Minecraft, že nějaký slovní úlohy a prostě kolik Diam hunters musí jako zničit duchů, aby"
+    },
+    {
+      "start": 161.865,
+      "text": "zazpívali jako písničku a tak. To je skvělý. Tenhle 10 přístup podle mě definuje to,"
+    },
+    {
+      "start": 167.145,
+      "text": "co já jsem si tady poznamnala. A co je společný jak pro byznys, tak vlastně"
+    },
+    {
+      "start": 172.13,
+      "text": "vzdělávání jako takový, a to je nějaká otevřená komunikace, transparentnost, jakým způsobem si ty nástroj"
+    },
+    {
+      "start": 177.57,
+      "text": "dají využít. To může být trochu problém v českých školách. Je to zase nějakým způsobem"
+    },
+    {
+      "start": 182.77,
+      "text": "rigidní prostředí, kdy ne všichni to chtějí využívat, natož správně, anebo k tomu nemají ty"
+    },
+    {
+      "start": 188.075,
+      "text": "podmínky, což je trochu problém. No a další věc nastavit si ty hranice, že jo."
+    },
+    {
+      "start": 192.155,
+      "text": "Podobně jako si můžeme bavit o tom, jestli máme dát kalkulačku v 8 třídě nebo"
+    },
+    {
+      "start": 197.11499,
+      "text": "ve třetí třídě, kde je vlastně ta linie, kterou kdy to začíná mít smysl. A"
+    },
+    {
+      "start": 202.73999,
+      "text": "potom budování té důvěry. Já jsem schválně tu prezentaci neukazoval dopředu a ty jsi to"
+    },
+    {
+      "start": 207.21999,
+      "text": "řekl, že jo. Cena je skeptická, vlastně to možná nedůvěřuje pro až, kde je 10"
+    },
+    {
+      "start": 210.9,
+      "text": "problém. A s tímhletímím se ti studenti můžou dost často potkávat a 10 učitel tam"
+    },
+    {
+      "start": 215.315,
+      "text": "má nějakou roli, kterou by jim to měl vysvětlit, že jo. Zajímavé ale je, že"
+    },
+    {
+      "start": 219.875,
+      "text": "já když jezdím po těch školách, primárně vysokých, ale I po tom středních, tak ty"
+    },
+    {
+      "start": 225.155,
+      "text": "učitelé často mají stejný problém. Takovou tu srážku s tou realitou jako měli třeba naši"
+    },
+    {
+      "start": 231.3,
+      "text": "grafici. Jo, když já člověk, který vůbec není nějak graficky nadaný, jsem si byl schopnej"
+    },
+    {
+      "start": 237.14,
+      "text": "najednou generovat výstupy takový, jaký můžu a grafik studovat dlouhé léta na to, aby to"
+    },
+    {
+      "start": 242.855,
+      "text": "uměla taky. A pak Hele, já si myslím, že ChatGPT je lepší účtelné."
+    },
+    {
+      "start": 249.735,
+      "text": "To musí být tvrdý. To musí být tvrdý. A teď je to přesně o tom,"
+    },
+    {
+      "start": 253.67,
+      "text": "tak on určitě zná víc těch věcí než vy a dokáže to propojit napříč My"
+    },
+    {
+      "start": 257.59,
+      "text": "co bavíme o pří dopisu a jaký to má přesah třeba do chemie atd. Je"
+    },
+    {
+      "start": 261.59,
+      "text": "to pořád k dispozici, přizpůsobí se úrovně mým znalostem. Nebo obecně tomu, jaká já se"
+    },
+    {
+      "start": 266.63,
+      "text": "rád učím. Jestli si to vizualizovat anebo analyticky. 10 učitel samozřejmě nemá čas individuálně věnovat"
+    },
+    {
+      "start": 273.165,
+      "text": "každému 30 dětí, který má ve třídě. Takže jako je to občas nepříjemná diskuze, ale"
+    },
+    {
+      "start": 278.285,
+      "text": "10 učitel tam má samozřejmě svoje místo. K tomu se ještě dostaneme, kde to pokulhává,"
+    },
+    {
+      "start": 282.34998,
+      "text": "ale spousta lidí na to reaguje zase útokem zpátky nebo ne zákaz a podobně, což"
+    },
+    {
+      "start": 288.59,
+      "text": "může být samozřejmě problém. Já bys měl asi taky problém, to si bude upřímně. Jo,"
+    },
+    {
+      "start": 292.66998,
+      "text": "tak jako"
+    },
+    {
+      "start": 295.31,
+      "text": "prostě ty něco studuje, co je život. Už Tomáš nějaký skills si, říkáš si jo,"
+    },
+    {
+      "start": 300.805,
+      "text": "ty už vím, jak se to dělá, jsem dobrý. A přesně je tady nějaký nástroj,"
+    },
+    {
+      "start": 305.925,
+      "text": "nějaký chatbot, který se tě stačí do kapse. To je to příjemné pro někoho, a"
+    },
+    {
+      "start": 312.04,
+      "text": "to je těch 6 fází, odmítání. Už jsme se tady říkali, je to jako smíření"
+    },
+    {
+      "start": 315.84003,
+      "text": "se smrtí. To je strašný přirovnání, ale sedí to na to, no. Je to tak,"
+    },
+    {
+      "start": 323.08002,
+      "text": "ale zase dobré, že některé univerzity už se k tomu přizpůsobují, my k tomu otevřený"
+    },
+    {
+      "start": 327.57498,
+      "text": "vztah. Nadýchovali si pravidla rozkolíkovali hřiště. Jedna z fakult v šše už mění ruší vlastně"
+    },
+    {
+      "start": 333.815,
+      "text": "kvalifikační práce, to znamená bakalářku, protože už nemá žádný valnej smysl v tom systému, tak"
+    },
+    {
+      "start": 340.06,
+      "text": "jak byly zvyklí fungovat. Jednoduše si to vygenerují. Jeden Prsage, ano. Já možná řeknu k"
+    },
+    {
+      "start": 346.78,
+      "text": "tomu jednu věc ještě ke vztahu, ke svým dětem. Já jako nějak neporušuju do toho,"
+    },
+    {
+      "start": 352.405,
+      "text": "aby to používali. Spíš čekám, že to nějak začnou sami používá a teď mě teda"
+    },
+    {
+      "start": 359.285,
+      "text": "naštvali kvůli hraní her, protože prostě já nemám rád roloLO. Protože rolox je sociální síť"
+    },
+    {
+      "start": 366.06,
+      "text": "a to je 10 aspekt, který mi na tom vadí."
+    },
+    {
+      "start": 369.9,
+      "text": "Cena teda někdy válčí trošku s tím učením, takže jsem teď řekl. Bobom, že žádnej"
+    },
+    {
+      "start": 375.82,
+      "text": "rolox, dokovat na tom robloxu neudělají hru, že jsem udělal jako challenge, a samozřejmě jsem"
+    },
+    {
+      "start": 382.905,
+      "text": "řekl Hele, použijte umělou inteligenci, udělejte cokoliv. Takže myslím si, že ta budoucnost je v"
+    },
+    {
+      "start": 387.70502,
+      "text": "tom challenge, že dobře, ať používají ty studenti umělou inteligenci, ale tak se k nim"
+    },
+    {
+      "start": 393.47,
+      "text": "dáváme o to složitější úkoly. Takže uvidíme, jak se s tím moje děti poperou. Teď"
+    },
+    {
+      "start": 399.39,
+      "text": "jako jsou ve fázi těch nápadů a možná tady o tom uděláme celý nějaký díl"
+    },
+    {
+      "start": 405.31,
+      "text": "do budoucna. Určitě to o tom to používat správně, aby ta klinice a na to"
+    },
+    {
+      "start": 409.255,
+      "text": "už ty výstupkům my také jsou, že prostě v momentě kdy to používáš jenom pasivně,"
+    },
+    {
+      "start": 413.895,
+      "text": "odpovídá ti to. Ty to konzuuješ, tak ti klesá nějaká kognitivní schopnost. Protože ti zleniví"
+    },
+    {
+      "start": 420.93,
+      "text": "ti mozek, že jo. Přesně tak. A jak navigaci. Prostě lidi, jak jezdí podle navigace,"
+    },
+    {
+      "start": 427.00998,
+      "text": "tak potom To jsou orientovat prostoru. To se přes to úplně orientovat."
+    },
+    {
+      "start": 432.37,
+      "text": "No a na tom my se podíváme, jak to správně používat. Dneska na to má"
+    },
+    {
+      "start": 434.84998,
+      "text": "pár hezkých praktických ukázek, ale já jsem si tady našel pár nebo vytipoval jsem si"
+    },
+    {
+      "start": 440.905,
+      "text": "pár rizik, které si myslím, že ve vzdělávání nebo ve školství obecně jsou z AI"
+    },
+    {
+      "start": 445.305,
+      "text": "spojené. Svá něco si o tom myslíš. Ochranu osobních údajů, to už jsme řešili. To"
+    },
+    {
+      "start": 448.905,
+      "text": "vlastně můžeme přeskočit je to jasné, dávat si na to bacha, aby tam nesdídila něco,"
+    },
+    {
+      "start": 453.12,
+      "text": "co nemají. Ale třeba prohlubování nerovnosti. Vem si, že někdo si může dovolit koupit 34"
+    },
+    {
+      "start": 460.56,
+      "text": "nástroje za pěti kg měsíčně, ale někdo ne, ale to jako ve výsledku třeba na"
+    },
+    {
+      "start": 465.12,
+      "text": "vysoké škole, kde už to není tak standardizované, je tam nějaká míra individuality. Prostě dostaneš"
+    },
+    {
+      "start": 469.305,
+      "text": "semelku, kterou musíš udělat nebo atd. A někdo jako tě nehlídá, že tý škole, sedíš."
+    },
+    {
+      "start": 476.265,
+      "text": "10 rozdíl potom může vzniknout. Pokud máš přístup reálně k těm náslům nebo ne, že"
+    },
+    {
+      "start": 480.58502,
+      "text": "jo. Napro. Já myslím, že AI nebo umělá inteligence je 10 největší rozevírač nůžek do"
+    },
+    {
+      "start": 487.05,
+      "text": "budoucna. Třeba v Emirátech, kde staví Stargeate, tak rozhodli, že všichni občani dostanou Chat GPT"
+    },
+    {
+      "start": 496.225,
+      "text": "zdarma. Jasně. Že se to filmy dobře uvědomuji, že to je fakt rozdíllový hráč. A"
+    },
+    {
+      "start": 501.58502,
+      "text": "přesně, kdo nebude mít jako zkušenosti a nástroje, nebudou je moct používat, přesně, že tvoří"
+    },
+    {
+      "start": 507.97,
+      "text": "nějakých komplikovanější úkolů, tak to je jako prostě 10 Je to tak? Jsou to ty"
+    },
+    {
+      "start": 515.01,
+      "text": "nůžky, jsou to ty nůžky. Další věc kyberšikana. Ta tady je už nějakou dobu s"
+    },
+    {
+      "start": 520.61,
+      "text": "náma digitální prostoru, ale najednou"
+    },
+    {
+      "start": 524.27496,
+      "text": "mimochodem to není jenom mezi těmi studentovi. Já už jsem zažil, I že studenti pomocí"
+    },
+    {
+      "start": 528.995,
+      "text": "téhle technologie nějakým způsobem šikanujou tu učitelku. Oni vyfotili, byly nějaký Stree aplikace, že jo,"
+    },
+    {
+      "start": 534.995,
+      "text": "pomocí AI ji rychle svíkli. Tohle to jako litlo póotppové skupinách extrémně nepříjemný I pro"
+    },
+    {
+      "start": 540.02997,
+      "text": "tu učitelku jako takovou. Dneska to zabere ne, že musíš někde vyvíjet Deep fake 3"
+    },
+    {
+      "start": 545.63,
+      "text": "týdny na profi hardwaru a softwaru, ale jeden klik a fotka na mobilu a mezi"
+    },
+    {
+      "start": 550.73505,
+      "text": "sebou to je další věc, že jo. Takže to najednou demokratizuje tu technologii v tomhle"
+    },
+    {
+      "start": 555.375,
+      "text": "tom smyslu, který je dost negativní. Pedě si ví teda za mě. Mně přijde rozumím"
+    },
+    {
+      "start": 560.09503,
+      "text": "tomu, ale příjmy tam 10 mnohem větší problém jsou za mě ty sociální sítě. Když"
+    },
+    {
+      "start": 565.69995,
+      "text": "jako kdyby nebyly ty sociální sítě, tak si 10 žák udělá 10 obrázek. Maximální by"
+    },
+    {
+      "start": 572.98,
+      "text": "ho mohl někde jako vytisknou, tak ho ta ho spíš chtějí za ruku, jakože ale"
+    },
+    {
+      "start": 578.1,
+      "text": "děláš. Nebo o přestávce. Tak, ale samozřejmě tady za mě to exponu tenhle problém zase"
+    },
+    {
+      "start": 584.955,
+      "text": "jako ty naše slavný sociální sítě. Je to tak. No, na druhou stranu zase technologická"
+    },
+    {
+      "start": 589.675,
+      "text": "závislost, že jo. Pokud do toho moc skočíš, tak se ti může stát, že se"
+    },
+    {
+      "start": 593.195,
+      "text": "ti přesně oslabí ty kognitivní funkce, přesně než přemýšlet. A tak může to mít psychické"
+    },
+    {
+      "start": 598.30005,
+      "text": "dopady, už jsme tady o tom bavili navazování vztahu z umělou inteligencí a podobné věci."
+    },
+    {
+      "start": 603.42004,
+      "text": "To je zajímavé. Mimochodem zohledně AI v hodnocení už se dělo zase zajímavý příklady, jo,"
+    },
+    {
+      "start": 607.82,
+      "text": "které by mě možná aperují úplně nenapadly. Když 10 žák přijde a pan Čajko, proč"
+    },
+    {
+      "start": 612.595,
+      "text": "máš čtyřku, no tak tohleto vypadá, že jestli si někde vygeneroval atd. A kde je"
+    },
+    {
+      "start": 617.315,
+      "text": "napsáno ve školním řádu, že se sem nemůžu vygenerovat? Jako může to přečíst na internetu"
+    },
+    {
+      "start": 620.515,
+      "text": "a odcitovat, může se to přečíst v učebnici, ale nemůžu udělat výstup s četem. Já"
+    },
+    {
+      "start": 624.69,
+      "text": "jsem na tom jako opravdu pracoval a teď je tam nějaký spor, kterej je úplně,"
+    },
+    {
+      "start": 629.33,
+      "text": "není úplně příjemný řešit, pokud to nikde není zakotvený, že jo. A to si ty"
+    },
+    {
+      "start": 632.77,
+      "text": "instituce ne vždycky úplně uvědomuju. Takže takové dílčí věci už se dějou a je to"
+    },
+    {
+      "start": 638.05,
+      "text": "dost zajímavé s tím pracovat. Ta cesta samozřejmě vede přes nějaké kontinuální vzdělání, jo, už"
+    },
+    {
+      "start": 643.245,
+      "text": "jsme to řešili v byznysu, je to I tady. Nemusíš nutně znát všechny AI nástroje,"
+    },
+    {
+      "start": 647.40497,
+      "text": "ale potřebuje se v tom trochu orientovat. A naštěstí ty iniciativy tady jsou. No a"
+    },
+    {
+      "start": 654.10004,
+      "text": "některé ty skupiny, které vlastně můžou podpořit, ať už jseš učitel pedagog anebo student, tak"
+    },
+    {
+      "start": 661.78,
+      "text": "já jich tady pár mám tady z Českého rybníku skvělá iniciativa potažmo rozcesní vlastně AI"
+    },
+    {
+      "start": 667.665,
+      "text": "do škol, kde můžeš hledat informaci jako pedagogy, tady iniciativa AI dětem. Zase zaměřená na"
+    },
+    {
+      "start": 673.02496,
+      "text": "efektivní vzdělávání, ty věci tady jsou. Základka AI. A to sorry, já bych ti do"
+    },
+    {
+      "start": 678.625,
+      "text": "toho skočil, to určitě I dětem. To jsem měl hrozně líbilo, jak oni nechali ty"
+    },
+    {
+      "start": 682.43994,
+      "text": "děti tvořit různé filmy a tyhlety věci. To je jako, že I tu kreativu do"
+    },
+    {
+      "start": 686.92,
+      "text": "toho dává. Jo, není tam didaktika, že jo, u ty profesorry. Je tady I, takže"
+    },
+    {
+      "start": 692.75995,
+      "text": "ty vzdělávací programy určitě jsou teďka Mayden I třeba čajový, že jo, ve spolupráci s"
+    },
+    {
+      "start": 697.975,
+      "text": "ministerstvem. Takže je to skvělý, kdy mají za cíl pro školy přes 4000 základech nebo"
+    },
+    {
+      "start": 702.855,
+      "text": "kolik jako za rok, takže je super věc, jak to tam dostat. No a ty"
+    },
+    {
+      "start": 707.255,
+      "text": "jsi minule zmiňoval jeden hezký příklad. Dobrý praxe stažený na veřejnou správu teda, ale bylo"
+    },
+    {
+      "start": 713.75995,
+      "text": "to ve vzdělávání a to bylo Singapore. Jo, tam jsou za mě nejdál. Dělej to"
+    },
+    {
+      "start": 718.95996,
+      "text": "fakt skvělé. Oni na to mají 10 master plán a já jsem se na to"
+    },
+    {
+      "start": 723.505,
+      "text": "potřeboval nutně podívat do detailu, protože mi to velice zaujalo a připravil jsem si tady"
+    },
+    {
+      "start": 728.065,
+      "text": "trochu větší detail celé téhleté záležitosti. A oni to nazvali"
+    },
+    {
+      "start": 735.45996,
+      "text": "Adaptive takhle. Loarning System, což je skvělý, protože je to přesně postaví na té personalizaci."
+    },
+    {
+      "start": 740.98,
+      "text": "To už si minule zmiňoval ty typicky pro matematiku nebo země přes takové ty hardware"
+    },
+    {
+      "start": 745.45996,
+      "text": "vědy, kde třeba potřebuješ nějaký specifický přístup. A k tomu mají kompletně navázenou zpětnou vazbu."
+    },
+    {
+      "start": 753.91504,
+      "text": "Zároveň jsou tam nástroje pro to samo studium, každý má to svého asistenta. Jsou tam"
+    },
+    {
+      "start": 758.555,
+      "text": "dashboardy pro učitele, všechno se dá škálovat ty plány, se dají nějakým způsobem rozvíjet a"
+    },
+    {
+      "start": 763.515,
+      "text": "modifikovat. Všechno v jednom prostředí. Extrém mě to minimalizuje ty rutinní úkoly, které učitelé musí"
+    },
+    {
+      "start": 769.30005,
+      "text": "dělat, což mi přijde super zajímavé a ty dílčí části, jako je třeba tady 10"
+    },
+    {
+      "start": 773.62006,
+      "text": "outfrining piilot nebo kopailot, to je super, že jo, takže ono tvoří ty lekce, že"
+    },
+    {
+      "start": 780.075,
+      "text": "jo, navrhuje pro ty pedagogy. To je naprosto skvělé, zase využívají k tomu jazykové modely."
+    },
+    {
+      "start": 784.91504,
+      "text": "Přímo ty komponenty z těch lekcí, z toho silabu jedem. A zároveň na to připraví"
+    },
+    {
+      "start": 790.515,
+      "text": "ty aktivity, připraví speciálně pro to, co je navrhnu to I hodnocení, že jo, něco"
+    },
+    {
+      "start": 795.20996,
+      "text": "jiného je prostě, když dělám nějakou písemku nebo projekt a tak podobně. My jsme se"
+    },
+    {
+      "start": 799.93,
+      "text": "minule, že o Dualingo, který pálí nejvíc to kenu na Open AI. Takže to absolutně"
+    },
+    {
+      "start": 807.89703,
+      "text": "dává smysl. Používat AI k tomu vzdělávání a nějak to gamefikovat a udělat z toho"
+    },
+    {
+      "start": 816.425,
+      "text": "prostě nějaký systém. A já si dokonce myslím, že to bude jedna z nezbyt součástí"
+    },
+    {
+      "start": 825.32,
+      "text": "práce budoucnosti, že většinou času, co budeš něco pracovat, tak vlastně se budeš permanentně vzdělávat."
+    },
+    {
+      "start": 831.39996,
+      "text": "Že ty firmy tě budou platit za to, že se vzděláváš, aby si jednou nahradil"
+    },
+    {
+      "start": 838.575,
+      "text": "nějakého toho seniora. Že si jako postupně budou vychovávat a ty třeba 10, 15 let"
+    },
+    {
+      "start": 843.695,
+      "text": "v té firmě budeš pracovat, než teprve budeš moct dělat tu práci toho seniora. Přesně"
+    },
+    {
+      "start": 848.65497,
+      "text": "tak. S tím souvisí I 10 feedback, který tady mají taky zakomponované. Jmenuje se to"
+    },
+    {
+      "start": 853.49,
+      "text": "short Aand, feedback, feed asistent. Taky super. Individuální zpětná vazba na studenta napříč předmětama. Ty"
+    },
+    {
+      "start": 859.73,
+      "text": "krása jako. Kdyby si chtěl dneska někde v postaru získat, tak to by bylo jako"
+    },
+    {
+      "start": 865.415,
+      "text": "zásadní problém. A těch věcí je tam celá řada. Prostě od nějakého I studentského doporučování"
+    },
+    {
+      "start": 872.455,
+      "text": "a podobně. Využívá to dneska 4000 učitelů, což je super a už dneska takové to"
+    },
+    {
+      "start": 877.24005,
+      "text": "hodnocení vlastně těch učitelů, které občas I na střední. Za mě to možná bylo, že"
+    },
+    {
+      "start": 881.16003,
+      "text": "udělali na konci takové doporučení, kam bych se měl dát třeba posunout nebo na základ"
+    },
+    {
+      "start": 885.48004,
+      "text": "cen, kterou střední školu si vybrat atd. A tady to už vygenelo 40 tisíc personalizovaných"
+    },
+    {
+      "start": 890.84,
+      "text": "doporučení, se kterými můžou pracovat. Protože to nechceš datlovat, že jo, samozřejmě si to přečteš,"
+    },
+    {
+      "start": 895.475,
+      "text": "něco doplníš atd. Takže jako ta rychlá tvorba materiálů, flexibilita, přizpůsobivost,"
+    },
+    {
+      "start": 903.57,
+      "text": "Skli design to má. Mimochodem koukal jsem přímo na ty stránky. Vypadá to fakt dobře."
+    },
+    {
+      "start": 908.69,
+      "text": "A má to I datový asistent, kterej v reálném čase, to je úplně šílené. Dává"
+    },
+    {
+      "start": 913.97003,
+      "text": "přehledy o tom, jak se ty studenti zapojou do těch úkolů, takže oni tam je"
+    },
+    {
+      "start": 919.01495,
+      "text": "nějaký úkol, teď oni na tom pracují v tom systému. 10 učitel kouká a vidí,"
+    },
+    {
+      "start": 922.535,
+      "text": "že komu to jde, někomu to nejde, může za ní přijít a ne. Tak to"
+    },
+    {
+      "start": 925.255,
+      "text": "Honzíku, já ti to dneska jde. Neruš mi nepřišel kouká, já jsem zrovna ve flow."
+    },
+    {
+      "start": 928.21497,
+      "text": "Jo, Jo, co to je pe geniální. Takže to je to v ty Číně sklannky."
+    },
+    {
+      "start": 935.31995,
+      "text": "No, ale to je skvělé, to nutně něco takového potřebujeme. Třeba u nás ve škole"
+    },
+    {
+      "start": 942.125,
+      "text": "ty hodnocení dávají a věřím, že s tím trávě jako hodně času, že? A mě"
+    },
+    {
+      "start": 946.685,
+      "text": "to teda vždycky dělá radost, že vidím, že ty moje děti znají, že chápou, jak"
+    },
+    {
+      "start": 951.005,
+      "text": "fungujou, jaký mají silný slabý stránky. A myslím si, že tím právě právě jako fakt"
+    },
+    {
+      "start": 956.045,
+      "text": "mraky, mraky času energie, by mě něco takovýho, wow super. Přesně. Já často slýchávám, že"
+    },
+    {
+      "start": 963.86005,
+      "text": "my bychom to rádi používali, ale jako když došlo na lámání chleba, ta licence přece"
+    },
+    {
+      "start": 969.38,
+      "text": "jenom 20 dolarů. Možná víc jako za měsíc. Teď těch učitelluji je tady hodně, jestli"
+    },
+    {
+      "start": 974.105,
+      "text": "je to nějaký náklad. Ale ta cesta tady je, jo. Ty velký hráči jako Cloud"
+    },
+    {
+      "start": 977.94495,
+      "text": "nebo Open AI mají jako specifický programy, jmenuje jsou typicky CloudFEGction, Jo, Cloud pro vzdělávání,"
+    },
+    {
+      "start": 984.345,
+      "text": "Open AI pro vzdělávání A jsou to konkrétní nástroje specifické programy pro školy, střední vysoké"
+    },
+    {
+      "start": 990.37,
+      "text": "typicky, kdy to dostaneš na kampus a je to o tom, že ti to právě"
+    },
+    {
+      "start": 995.33,
+      "text": "pomáhá integrovat ty nástroje, máš to za lepší cenu nebo zvýhodněnou nebo někdy úplně zdarma."
+    },
+    {
+      "start": 1001.09,
+      "text": "A není to jenom o těch studentech a o těch určitých, ale pomáhá I s"
+    },
+    {
+      "start": 1004.16504,
+      "text": "back officeem, tedy je specifický pro 10 den, pro danou univerzitu. To mě hodně překvapilo,"
+    },
+    {
+      "start": 1008.245,
+      "text": "že myslí I na tohle. Jasně tak vy tu školu nějak spravujete taky. Tak my"
+    },
+    {
+      "start": 1011.60504,
+      "text": "vlastně pomůžeme a my chápeme, že to je specifický prostředí, že nejste firma, tak tady"
+    },
+    {
+      "start": 1015.74,
+      "text": "to máte. Použijeme to na outfordu v Texasu univerzitě všude možně. Takže ta cesta tady"
+    },
+    {
+      "start": 1022.06,
+      "text": "je."
+    },
+    {
+      "start": 1024.54,
+      "text": "A to mě přivádí na závěr ještě, abychom nemluvili jenom o těch výhodách, tak jsou"
+    },
+    {
+      "start": 1029.275,
+      "text": "nějaké nevýhody, že jo, AI. Já to vždycky rámu do nějaké emocionální inteligence"
+    },
+    {
+      "start": 1037.275,
+      "text": "a vtělení hodnot. Je potom otázka, který učitel je tam průvodce toho studenta tím nějakým"
+    },
+    {
+      "start": 1044.36,
+      "text": "studiem a snaží se mu kromě té látky chtělilit I nějaký přístup k životu nebo"
+    },
+    {
+      "start": 1048.28,
+      "text": "ty hodnoty jako takový, nebo se tam jde jenom odvyprávět, jo. Ale tohle samozřejmě je"
+    },
+    {
+      "start": 1054.2,
+      "text": "hodně tenká, let. Pokud by si chtěl s tím AI asistentem, který má být tvůj"
+    },
+    {
+      "start": 1059.275,
+      "text": "učitel řešit tohle, tam můžeš sklouznout někam, kam úplně nechceš. Může tě velice jednoduše převést"
+    },
+    {
+      "start": 1064.715,
+      "text": "na temnou stranu. To už si myslím zkoušel taky, když si dávno. Ne. Takže ještě"
+    },
+    {
+      "start": 1070.4501,
+      "text": "v momentě, kdy prostě si studenti, že jo, co přijde, tak nechceš, aby to skončil"
+    },
+    {
+      "start": 1074.61,
+      "text": "těma nehezkeja případami, jak už jsme tady jako společně diskutovali. No a abychom se nebavili"
+    },
+    {
+      "start": 1081.5701,
+      "text": "jenom o nějaký teorii, když mi to přijde opravdu zajímavý, tak jsem si připravil pár"
+    },
+    {
+      "start": 1086.615,
+      "text": "ukázek a samozřejmě flashback do prvního dílu notebook LM, že jo. Co může být pro"
+    },
+    {
+      "start": 1091.495,
+      "text": "učitele lepší než notebook LM. A 10 je naprosto skvělý v tom, že ty tam"
+    },
+    {
+      "start": 1099.09,
+      "text": "samozřejmě nahraješ ty vstupní data, které jsou v tomhle případě nějaký slabustvého předmětu a podobné"
+    },
+    {
+      "start": 1104.7699,
+      "text": "věci. A potom si schopný z toho vytvářet interaktivní výstupy, které můžeš použít ve výuce."
+    },
+    {
+      "start": 1111.6499,
+      "text": "Já jsem si tady vymyslel jeden, jmenuje se to základy prompingu, třeba to chceš vysvětlit"
+    },
+    {
+      "start": 1116.405,
+      "text": "těm studentům, že tady existují nějaký jazykové modely, anebo když jim asi úplně chtít do"
+    },
+    {
+      "start": 1121.125,
+      "text": "detailů říkat, jak fungují neuronové sítě a podobné záležitosti. Ale můžeš si tady z toho"
+    },
+    {
+      "start": 1126.12,
+      "text": "vytvořit úplně krásný video, krátký šestiminutový, který ti ukáže pout formou, jak to vlastně celé"
+    },
+    {
+      "start": 1132.84,
+      "text": "funguje a co se z toho můžeš naučit. A pak si udělat třeba nějaký kvíz"
+    },
+    {
+      "start": 1135.72,
+      "text": "nebo kartičky a podobné věci. Tohle to všechno tady k dispozici je. Jenom to rychle"
+    },
+    {
+      "start": 1140.5049,
+      "text": "pustím takovou krátkou ukázku. Toho umění promptu se to jmenuje a může to být úplně"
+    },
+    {
+      "start": 1145.385,
+      "text": "skvělej otvírá pro nějakou podobnou hodinu. Takže já to tady spustím"
+    },
+    {
+      "start": 1153.8,
+      "text": "A mrkneme se na to."
+    },
+    {
+      "start": 1157.0,
+      "text": "Jak z umělé inteligence dostat fakt skvělé výsledky? Nejen ty obyčejné obecné odpovědi, ale něco,"
+    },
+    {
+      "start": 1164.12,
+      "text": "co bude skutečně na míru a co nás posune dál. Jdeme na to! Začneme otázkou,"
+    },
+    {
+      "start": 1170.155,
+      "text": "kterou si asi položil skoro každý, kdo sis AI hrál. Něco zadáte a odpověď je"
+    },
+    {
+      "start": 1176.9551,
+      "text": "No, taková mdla, generická, bez jiskry. Jestli to znáte, nejste v tom sami. Ale co"
+    },
+    {
+      "start": 1184.13,
+      "text": "když 10 problém není v AI, ale v tom, jak se jí ptáme? Jo, to"
+    },
+    {
+      "start": 1189.25,
+      "text": "už jsme tady řešili, několikrát tady tvoje dcera a podobně. A teď je to krásné"
+    },
+    {
+      "start": 1193.3301,
+      "text": "ilustrované pětiminutový videu, že si tam zvolit 10 styl, jakým způsobem to bude ilustrované, jako"
+    },
+    {
+      "start": 1199.825,
+      "text": "je to fakt pěkný. Vypadá to hezky, takže to si dokážu představit, že si prostě"
+    },
+    {
+      "start": 1203.905,
+      "text": "učitel vygeneruje a udělá se to otvírá k té hodině zaujme, že jo, na první"
+    },
+    {
+      "start": 1207.6649,
+      "text": "dobrou. My kouk na video, tak to se o to myslíte. Pojďme diskutovat třeba, což"
+    },
+    {
+      "start": 1211.34,
+      "text": "mi přijde fakt fajn. Nebo jim rovnou udělá tu hru ještě k tomu. Jo, to"
+    },
+    {
+      "start": 1215.9,
+      "text": "by bylo samozřejmě nejlepší. No a potom, co používám hodně často, je nějaká forma vizualizace,"
+    },
+    {
+      "start": 1222.14,
+      "text": "že máš složitý problém. Já se často neumím třeba dobře představit, tak můžu skočit do"
+    },
+    {
+      "start": 1228.595,
+      "text": "chatu GPT Gemiina, na banánaná a podobné věci a nechat si prostě úplně v pohodě"
+    },
+    {
+      "start": 1233.075,
+      "text": "vizualizovat 10 problém jako takový. Tady jsem si vybral nějaké věci, třeba cesta platby v"
+    },
+    {
+      "start": 1237.235,
+      "text": "digitální světě, co se vlastně děly zaplatím kartou. Teď když mě jednoznačně vysvětlovat nějaké sekreitu"
+    },
+    {
+      "start": 1243.22,
+      "text": "přes platební bránu, já nevím, co certifikáty atd. Tak možná ztratím za chvilku pozornost. A"
+    },
+    {
+      "start": 1250.18,
+      "text": "nedovedu si představit, že by učitel byl nějaký ilustrátor a tohle někde furt připravoval ručně."
+    },
+    {
+      "start": 1256.025,
+      "text": "Takže proč se to nenechat vygenerovat umělou inteligencí. No a samozřejmě potom už jsme se"
+    },
+    {
+      "start": 1261.465,
+      "text": "o těch asistentech bavili, může to být personalizovaný asistent pro vzdělávání, který má přesně ty"
+    },
+    {
+      "start": 1268.14,
+      "text": "výhody, která já už jsem tady zmínil. No, individuální vysvětlování, okamžitá zpětná vazba, simulace nějakého"
+    },
+    {
+      "start": 1273.58,
+      "text": "dialoguům. Můžete se společně o tom bavit a důležité vygenerovat nějaký třeba kvíz. Vyzkoučí si,"
+    },
+    {
+      "start": 1279.1799,
+      "text": "že tomu rozumíš nebo ne, v podstatě při studiu. Což je fajn. Tam je důležitý,"
+    },
+    {
+      "start": 1283.4451,
+      "text": "že on tě vlastně jako nesoudí a můžeš se ho zeptat 10x. Lidi jako I"
+    },
+    {
+      "start": 1290.005,
+      "text": "děti už vlastně bojujou často s tím ostichem, že už vidí, že se dvakrát zeptali"
+    },
+    {
+      "start": 1295.53,
+      "text": "Nebylo jim to úplně jasné, víš, ale tady toho si můžeš furt ptá dokola. On"
+    },
+    {
+      "start": 1299.61,
+      "text": "mu ti vždycky odpoví, znova ti to hezky zopakuje. Perfektní. Já to mi přijde jako"
+    },
+    {
+      "start": 1304.33,
+      "text": "super. No a ty jsi zmiňoval už v minulé epizodě a několikrát předtím jsme se"
+    },
+    {
+      "start": 1309.45,
+      "text": "o tom taky bavili a to je hluboký výzkum. A já jsem si tady připravil"
+    },
+    {
+      "start": 1313.055,
+      "text": "jeden prompt, který bych rád použil právě konkrétně v Gyminai, v Googlu. A je to"
+    },
+    {
+      "start": 1319.535,
+      "text": "na téma, jak jinak, než provést důklad výzkum na téma umělé inteligence, zaměřte na následující"
+    },
+    {
+      "start": 1325.215,
+      "text": "oblasti nějaké trendy, přínosy a výzvy, případové studie a podobně. Takže já to tady odbouchnout,"
+    },
+    {
+      "start": 1331.9401,
+      "text": "zapnuep Surge a necháme to běžet, zatímco budeme povídat. On se mě možná doptá na"
+    },
+    {
+      "start": 1336.3401,
+      "text": "nějaký detaily, který jsem tam nebyl schopný specifikovat a necháme to paralelně pracovat a pak"
+    },
+    {
+      "start": 1342.845,
+      "text": "se s vámi podíváme, jak to vypadá, jen co to dogeneruje. Ono to má tendenci"
+    },
+    {
+      "start": 1349.085,
+      "text": "pracovat zhruba 10 až 15 minut podle složitosti tématu, Takže v tenhle moment už to"
+    },
+    {
+      "start": 1354.32,
+      "text": "jede a my pokračujeme dál v prezentaci, respektive v povídání. No a studijní mód. Používá"
+    },
+    {
+      "start": 1361.68,
+      "text": "to někdy v chatu GPT? Víme, co to je? Ne, vůbec. Ale že to nepoužil."
+    },
+    {
+      "start": 1367.955,
+      "text": "Je to I v Gameinaj. Gameinaj se to jmenuje podle mě stejně a já ti"
+    },
+    {
+      "start": 1373.395,
+      "text": "to tady ukážu. V zásadě, když skočíš do chatu GPT, tak se můžeš dole tam,"
+    },
+    {
+      "start": 1380.995,
+      "text": "kde máš nový chat, tak tam máš takový plusko, že jo, klasicky. Tam jak můžeš"
+    },
+    {
+      "start": 1386.3,
+      "text": "přidávat soubory. A teď tam máš možnost hlubokéhoho výzkumu, módu interakce se zástupcem atd. A"
+    },
+    {
+      "start": 1392.22,
+      "text": "úplně dole je schovaný další menu, je tam více. A tam je potom studium a"
+    },
+    {
+      "start": 1397.4349,
+      "text": "učení."
+    },
+    {
+      "start": 1399.835,
+      "text": "A tohle je přesně odpověď umělý nebo Open AI a Googlu na to, jak řešit"
+    },
+    {
+      "start": 1408.02,
+      "text": "problém s tím, že ty, když se něco zeptáš, tak dostaneš hotovou odpověď a vůbec"
+    },
+    {
+      "start": 1412.9801,
+      "text": "nad tím nepřemýšlí. Počkej."
+    },
+    {
+      "start": 1416.8201,
+      "text": "Já to nemůžu najít. To nemůžu najít, tak já tě to potom ukážu."
+    },
+    {
+      "start": 1423.9551,
+      "text": "Znovu jo. Mám tady plus, mám tady planetku, dalekohled"
+    },
+    {
+      "start": 1429.7151,
+      "text": "a agendní systém takovou tu šipečku myši a potom tady mám verzi."
+    },
+    {
+      "start": 1435.875,
+      "text": "Brzy chatu GPT. Aha, tak to je nějaký divný, tak ti jo. Protože já mám"
+    },
+    {
+      "start": 1441.14,
+      "text": "aplikaci. Aha, je to ve webovém BUseru. Jo musím do Leíči. To mě teda hrozně"
+    },
+    {
+      "start": 1447.3,
+      "text": "štve, jak oni furt tu měněji. Některé člověk se to omezený v té povíšte možná"
+    },
+    {
+      "start": 1452.345,
+      "text": "vlastně dobrý point, že se o tom bavíme. Je to k dispozici v tom webovém"
+    },
+    {
+      "start": 1455.9451,
+      "text": "rozhraní. A studium učiní, už to vidím. Jemu učení. V momentě, když se tam na"
+    },
+    {
+      "start": 1460.345,
+      "text": "něco zeptáš a já zase použiju tenhle sen můj příklad s jazykovouovými modelama, tak já"
+    },
+    {
+      "start": 1464.9401,
+      "text": "ti mám tady historický chat, se kterým jsem to řešil a pojďme si to vyzkoušet"
+    },
+    {
+      "start": 1468.62,
+      "text": "na tobě, Alex jo. Takže já jsem napsal potřebuju pomoct s tím a vysvětlit, jak"
+    },
+    {
+      "start": 1473.5801,
+      "text": "fungují jazykové modely. A on mi teda řekl, ve zkratce to je jazykový model, že"
+    },
+    {
+      "start": 1478.7852,
+      "text": "to je nějaký počítačový program, tady se učí pracovat s jazykem, číst, psát atd. A"
+    },
+    {
+      "start": 1483.1051,
+      "text": "potom se mě zeptal,"
+    },
+    {
+      "start": 1485.9851,
+      "text": "jakým způsobem se dát učím atd. To jsme si jako vyjasnili. A teď mi tady"
+    },
+    {
+      "start": 1493.26,
+      "text": "říká, jak se to celé učí? Jo, 10 jazykový model. A místo, aby mi začal"
+    },
+    {
+      "start": 1496.9401,
+      "text": "vyprávět o všech těch věcech technických, tak mi píše. Hele nejdřív dostane obrovské množství dat,"
+    },
+    {
+      "start": 1502.62,
+      "text": "pak se učí předpovídat další slovo, Pak si tipne nějakou správnou odpověď na základě pravděpodobnosti"
+    },
+    {
+      "start": 1508.305,
+      "text": "a takhle to pořád opakuje. Takže pojďme si to zkusit píše. Když napíšu kočka sedí"
+    },
+    {
+      "start": 1514.225,
+      "text": "na, co myslíš, že model pravděpodobně doplní Alexi Alexi? Střeše. Já samozřejmě přesně to sami."
+    },
+    {
+      "start": 1520.06,
+      "text": "Kočka sedí na střeše. Perfektní. Přesně takhle by přemýšlel I jazykový model. Místo aby Jo,"
+    },
+    {
+      "start": 1525.26,
+      "text": "aha, to dává smysl, tak spočítal pravděpodobnost. No a teď samozřejmě ty pravděpodobnosti jsou různý,"
+    },
+    {
+      "start": 1531.02,
+      "text": "takže on říká, jak by to mohl vidět model, jo, takže vezme vstup. Kočka se"
+    },
+    {
+      "start": 1535.445,
+      "text": "díná a teď si spočítá. Na střeše 43 šance. Na židli dvaadvacetti. Na stromě, na"
+    },
+    {
+      "start": 1542.805,
+      "text": "kole a takhle to jde, že dva tím níž. Takže to vysvětluje a říká Tohleto"
+    },
+    {
+      "start": 1546.245,
+      "text": "se říká sammpling. Jo, OK, dobrý. A teď Mám tady třeba příklad jo? Model třeba"
+    },
+    {
+      "start": 1554.39,
+      "text": "nerozumí významu jako člověk jo, takže začneme takovou maluju provokací nebo zase testem ti píše."
+    },
+    {
+      "start": 1562.03,
+      "text": "Myslíš, že model ví, že kočka je živé zvíře Anebo zpracovává jenom písmena? A odhaluje"
+    },
+    {
+      "start": 1569.435,
+      "text": "nějaké odhaduje pokračování? Tak ty jo, to je těžká otázka. No asi"
+    },
+    {
+      "start": 1578.4099,
+      "text": "primárně odhaluje písmena a pokračování. Přesně tak. Až v rámci toho zjistí, že kočka je"
+    },
+    {
+      "start": 1584.57,
+      "text": "živá někde. Jo, jo, přesně tak. To tě pochválí, správná odpověď, Ale jak to teda"
+    },
+    {
+      "start": 1591.075,
+      "text": "vlastně jako skládá do věty? Jak chápe, že to je věta? Takže on říká, představ"
+    },
+    {
+      "start": 1594.6749,
+      "text": "si, že to slovo má nějaký význam popsaný číslem. Tomu se říká vektor bla bla"
+    },
+    {
+      "start": 1599.5549,
+      "text": "bla bla a celým tomu procesu embading. Tak pojďme se zase zkusit jo, říká. Hele,"
+    },
+    {
+      "start": 1604.3201,
+      "text": "slova, které jsou se používají v kontextu, jsou si blízké, tak mají podobné vektory, jako"
+    },
+    {
+      "start": 1609.12,
+      "text": "kočka a pes budou blízkou sebe. Letadlo a vlak taky, ale třeba kočka a okur"
+    },
+    {
+      "start": 1613.92,
+      "text": "moc ne, jo, takže zase příklad, jo. Moc si to ská zvíře. Jo, přesně tak."
+    },
+    {
+      "start": 1619.2949,
+      "text": "Která dvě slova z této trojice jsou si podle významu nejbližší? Lékař, chirurgk, číšník. Tak"
+    },
+    {
+      "start": 1625.695,
+      "text": "asi lékař a chirurgk. Ano, ano přesně tak. Takhle to pokračuje dál a dál a"
+    },
+    {
+      "start": 1630.575,
+      "text": "od ti provádí testu je zkouší, což mi přijde extrémně zajímavý,"
+    },
+    {
+      "start": 1636.85,
+      "text": "jakým způsobem se dostat k těm odpovědí. Ještě je tady jeden, který příklad tady mi"
+    },
+    {
+      "start": 1642.0499,
+      "text": "přišel geniální. Když jsme se byli o těch vektorech atd. Těch vztazích, teď on to,"
+    },
+    {
+      "start": 1647.1449,
+      "text": "jak o tom povídá, o nějaké historii těch jazykových modelů. A třeba typicky jo. Co"
+    },
+    {
+      "start": 1652.2649,
+      "text": "se stane, když vezmu vektor slova král odečtu muž a přičtu žena? Co ti z"
+    },
+    {
+      "start": 1658.585,
+      "text": "toho vypadne za slovo? Královovna ne. No jasně. A najednou jsi úplně víš, kdyby ti"
+    },
+    {
+      "start": 1663.8401,
+      "text": "na začátku říkala. Má to nějaký faktory? Evedening s amplik, pojď jako povídat? To je"
+    },
+    {
+      "start": 1668.3201,
+      "text": "fér. To je skvělý. Ale tu fér se schynu, jo. No tak já už jsem"
+    },
+    {
+      "start": 1672.56,
+      "text": "si o tom někde samozřejmě chat, ale že to takhle to je pecka, to je"
+    },
+    {
+      "start": 1678.355,
+      "text": "super."
+    },
+    {
+      "start": 1680.515,
+      "text": "To by asi, no je to super. Tohle je cesta za mě, že když nejsiíme"
+    },
+    {
+      "start": 1683.875,
+      "text": "to využít, já to používám často, že se podle toho něco opravdu naučit, tak do"
+    },
+    {
+      "start": 1688.355,
+      "text": "touhletou cestou, protože když si přečtou odpověď, tak to za 5 minut nevěn. Takže Já"
+    },
+    {
+      "start": 1693.9199,
+      "text": "už je to tady ptám na temnou temnou energii a temnou hmotu. Je to vítám."
+    },
+    {
+      "start": 1700.08,
+      "text": "Super a já už tady mám výstup z Google deep Research, takže se můžeme podívat,"
+    },
+    {
+      "start": 1704.88,
+      "text": "jakým způsobem to vypadá. A zase je to elaborát, kterej není úplně krátký. Mě na"
+    },
+    {
+      "start": 1710.725,
+      "text": "tom baví, že každá část toho textu je odzdrojovaná, tak jak si třeba zvyklý nějaký"
+    },
+    {
+      "start": 1715.365,
+      "text": "klasifikační práce na vysoké, že to má svoje indexy a odkazuje to k seznamu literatury,"
+    },
+    {
+      "start": 1720.08,
+      "text": "Což je skvělý a na konci tady vidím, že mám prostě celou řadu zdrojů, o"
+    },
+    {
+      "start": 1724.3999,
+      "text": "kterých není úplně málo a on si je prošel. My na tom hlavně baví, že"
+    },
+    {
+      "start": 1728.1599,
+      "text": "se tomu, když potom vyexportovatovat do dokumentů, v tomhle případě, v Googlu, a máš krásně"
+    },
+    {
+      "start": 1732.1599,
+      "text": "naformátovaný dokument přesně s těma odkazama. Já to tady zrovna teďka dělám, aby bylo vidět,"
+    },
+    {
+      "start": 1738.085,
+      "text": "že to je opravdu na jeden klik. Krásně tabulky a potom dole hypertextové odkazy na"
+    },
+    {
+      "start": 1745.365,
+      "text": "zdroje očíslovaný prostě. Citovaná díla od jedničky do 16 a řešeno. Což zase viz minulý"
+    },
+    {
+      "start": 1752.36,
+      "text": "případ, můžeš vzít jako podklad do Gami, udělat z toho prezentaci, což by už je"
+    },
+    {
+      "start": 1755.8799,
+      "text": "I na učitel, že jo. Se ukázat nějaké téma, co furt bude někam datlit. Takže"
+    },
+    {
+      "start": 1761.0,
+      "text": "zase skvělý usnadění práce. No a ještě tady mám jednu věc na závěr, která mi"
+    },
+    {
+      "start": 1768.775,
+      "text": "přijde zajímavá a je to hodnocení jakýkoliv práce, ať už je to esej, tvoje bakalářka,"
+    },
+    {
+      "start": 1775.095,
+      "text": "diplomka nebo cokoliv jiného předtím, než to odevzdáš, aby si to mohl o challenovat. A"
+    },
+    {
+      "start": 1779.12,
+      "text": "tyhlety dokumenty, které jsou delší, tak občas, když na ní delší dobu pracuješ, tak máš"
+    },
+    {
+      "start": 1784.56,
+      "text": "tendenci se v tom ztrácet. Asi to zná, když jsi to I zmiňoval minulinu to"
+    },
+    {
+      "start": 1787.4401,
+      "text": "příkladu. Už jsem na tom udělal dva dny, už jako jo. Takže ty můžeš samozřejmě"
+    },
+    {
+      "start": 1792.8151,
+      "text": "použít ChatGPT nějakého asistenta nebo zase notebook El, můj oblíbený, kdy já, když mám nějaký"
+    },
+    {
+      "start": 1798.095,
+      "text": "takovou třeba I prezentaci jenom a potřebuju zjistit, hele, má toto správný flow, do ty"
+    },
+    {
+      "start": 1803.7001,
+      "text": "věci logicky za sebou, neříkám tady něco a najednou skočím úplně někam a zmamatu toho"
+    },
+    {
+      "start": 1808.42,
+      "text": "posluchače, protože si říkat, o čem to teda vlastně mluvíš. To strčím do Buku Ellem,"
+    },
+    {
+      "start": 1813.8601,
+      "text": "udělám si myšlenkovou mapu. Už jsme si to ukazovali, odkazu na náš díl číslo jedna"
+    },
+    {
+      "start": 1819.625,
+      "text": "Krásně mi to ukáže tu strukturu celého toho dokumentu. Takže když máš 80 stránkovou, 80"
+    },
+    {
+      "start": 1825.785,
+      "text": "s námi PDF nebo nějakou práci, tak se v tom, když velice jednoduše zorientovat. Já"
+    },
+    {
+      "start": 1830.265,
+      "text": "jsem to použil přesně předevčírem. Dodělával ještě na poslední chvíli prezentaci. Oni jsem spoustu nových"
+    },
+    {
+      "start": 1837.5399,
+      "text": "věcí slidů a zase skládal jsem to z nějaké starší, teď jsem tam třeba nějaké"
+    },
+    {
+      "start": 1841.86,
+      "text": "věci. A furt jsem měl pocit, že jestli to přesně malá to flow, tak jsem"
+    },
+    {
+      "start": 1845.995,
+      "text": "to vzal, hodil jsem mu to a zeptal jsem se, jestli to logicky hezky navazuje"
+    },
+    {
+      "start": 1851.3551,
+      "text": "všechno. Hele, tady tohle přehl tyhle slady a tady doplní přechodové slady, aby 10, kdo"
+    },
+    {
+      "start": 1858.23,
+      "text": "to bude sledovat, neztratil tu niď, abys ho nezmát. Já jsem tam úplně neviděl, víš,"
+    },
+    {
+      "start": 1863.11,
+      "text": "jak do toho kouká už dlouho. A úplně to zafungovalo. Tak přesně ta přednáška měla"
+    },
+    {
+      "start": 1868.3099,
+      "text": "flow, já jsem z toho byl spokojený, ty lidi reagovali, víš, nikde se neztratili. Těch"
+    },
+    {
+      "start": 1873.605,
+      "text": "slidů tam bylo spoustu a stejně jako, takže jo, je to skvělý. Já si pamatuju,"
+    },
+    {
+      "start": 1878.405,
+      "text": "když jsem obhajoval bakalář, to byla první, že jo, vjezdy jsem přišel do nějakého takového"
+    },
+    {
+      "start": 1883.285,
+      "text": "procesu a jak jsem ho strašně hrozně, že jsem si říkal, na to se mě"
+    },
+    {
+      "start": 1886.71,
+      "text": "vlastně můžou zeptat, to je milion a úplně ty bláhl. A nevěděl jsem tam přemýšlel"
+    },
+    {
+      "start": 1891.19,
+      "text": "jsem. A tady kdyby tohle to měl, tak tam bouchnu tu svoji bakalářku. Dám tam"
+    },
+    {
+      "start": 1895.4299,
+      "text": "své hodnocení, který jsem dostal od"
+    },
+    {
+      "start": 1898.7649,
+      "text": "oponenta a vedoucí práce. Dej mi třeba 10 otázek typický, které se mě můžou zeptat"
+    },
+    {
+      "start": 1904.365,
+      "text": "a já bych se připravila, hned by se cejtil sebevědomější. Takže proč ne? Úplně jednoduchý."
+    },
+    {
+      "start": 1911.085,
+      "text": "A vlastně není třeba řešit něco extra složitýho I tohle to prostě pomůže. Super, to"
+    },
+    {
+      "start": 1916.42,
+      "text": "je za mě všechno, co jsem si dneska připravovat do vzdělávání. Já jsem nechtěl jít"
+    },
+    {
+      "start": 1919.38,
+      "text": "do té nějaké filozofi roviny a chtěl jsem ukázat I nějaké praktické věci. Já si"
+    },
+    {
+      "start": 1923.2201,
+      "text": "myslím. Tak třeba to někomu pomůže, ať už na straně těch učitelů, anebo na straně"
+    },
+    {
+      "start": 1927.3,
+      "text": "studentů. Tak jo, mějte se fajn a uvidíme se zase příště u další epizodu našeho"
+    },
+    {
+      "start": 1931.2408,
+      "text": "Sk podcastu na 3 AI. Ahoj. Ahoj, mějte se."
+    }
+  ],
+  "analysis": {
+    "summary": "V tomto dílu podcastu Na 3 AI se Alex a jeho host baví o využití umělé inteligence ve vzdělávání. Diskutují o tom, jak AI ovlivňuje učení dětí, o výzvách spojených s implementací AI ve školách a o praktických příkladech využití AI pro studenty i učitele. Zmiňují rizika jako prohlubování nerovností, kyberšikanu a technologickou závislost. Prezentují konkrétní nástroje a iniciativy, které mohou podpořit efektivní vzdělávání s pomocí AI. Zaměřují se na důležitost kritického myšlení a správného používání AI, aby nedocházelo ke kognitivnímu oslabování a ztrátě hodnot.",
+    "highlights": [
+      {
+        "title": "Děti a AI: Od nadšení po nedůvěru",
+        "perex": "Zatímco syn aktivně využívá ChatGPT k hledání odpovědí, dcera má k umělé inteligenci spíše negativní postoj a považuje ji za 'creepy'. Ukazuje to na různorodé vnímání AI u dětí a potřebu citlivého přístupu k jejímu začlenění do vzdělávání."
+      },
+      {
+        "title": "ChatGPT jako lepší učitel?",
+        "perex": "Diskuse o tom, zda může umělá inteligence nahradit učitele, vyvolává kontroverzi. ChatGPT má potenciál propojit znalosti a přizpůsobit se individuálním potřebám studentů, ale učitelé mají nezastupitelnou roli v budování důvěry a předávání hodnot."
+      },
+      {
+        "title": "Kyberšikana a Deepfake: Temná stránka AI ve školství",
+        "perex": "Zneužití AI k šikaně a vytváření deepfakes představuje vážné riziko. Demokratizace této technologie může mít negativní dopady, pokud chybí prevence a vzdělávání v oblasti bezpečného online chování."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Úvod a zkušenosti s AI v rodině",
+        "start_time": 0.08
+      },
+      {
+        "title": "Otevřená komunikace a hranice v používání AI",
+        "start_time": 167.145
+      },
+      {
+        "title": "Problémy a rizika spojená s AI ve vzdělávání",
+        "start_time": 440.905
+      },
+      {
+        "title": "Iniciativy a programy pro podporu AI ve školství",
+        "start_time": 638.05
+      },
+      {
+        "title": "Příklady dobré praxe ze Singapuru",
+        "start_time": 707.255
+      },
+      {
+        "title": "Praktické ukázky využití AI ve výuce",
+        "start_time": 1081.5701
+      }
+    ],
+    "keywords": [
+      "umělá inteligence",
+      "vzdělávání",
+      "škola",
+      "děti",
+      "ChatGPT",
+      "kyberšikana",
+      "deepfake",
+      "nástroje AI",
+      "pedagogika",
+      "budoucnost vzdělávání"
+    ],
+    "category_primary": "media",
+    "category_secondary": [
+      "zabava"
+    ]
+  }
+}

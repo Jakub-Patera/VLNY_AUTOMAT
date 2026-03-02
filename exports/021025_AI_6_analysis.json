@@ -1,0 +1,1810 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "Jak poznat AI deepfake? Snazší bude hledat, co vytvořil člověk ",
+  "filename": "021025_AI_6.mp4",
+  "transcript": [
+    {
+      "start": 0.08,
+      "text": "Ahoj a vítejte u další epizody podcastu na 3Ai, který je součástí studia vlny? Všechny"
+    },
+    {
+      "start": 6.16,
+      "text": "naše minulý epizody a spoustu dalšího bonusového obsahu najdete na w.V.cuni.cz a dneska se podíváme"
+    },
+    {
+      "start": 14.575001,
+      "text": "společně na dezinformace a manipulace v oblasti umělý inteligence. Já jsem Zdeněk a dneska je"
+    },
+    {
+      "start": 20.975,
+      "text": "tady se mnou jako vždycky Alex. Ahoj. Ahoj. Alexi, já když jsem si dělat přípravu"
+    },
+    {
+      "start": 26.095001,
+      "text": "na tuhle téma, tak se myslel, že do toho jako rovnou vlítne a tak dále."
+    },
+    {
+      "start": 30.46,
+      "text": "Ukážeme si co a jak. Ale mně to nedalo a já si myslím, že bychom"
+    },
+    {
+      "start": 33.34,
+      "text": "měli tomu dát tomu nějaký krátký kontext. Já jsem tady pro tebe připravil pár čísel,"
+    },
+    {
+      "start": 38.22,
+      "text": "možná jako nějaké ukázky, abychom se trochu vžili do toho, kde se vlastně dneska nacházíme."
+    },
+    {
+      "start": 43.835,
+      "text": "Protože spousta lidí si může myslet, že se jich to netýká anebo že vlastně rozeznají"
+    },
+    {
+      "start": 48.315,
+      "text": "10 obsah generovaný u. To se mysle myslí. No ano, v zásadě. Ale dokud to"
+    },
+    {
+      "start": 52.795,
+      "text": "nevidíte černé na bílém, tak těžké se s tím smířit, že vlastně nemáte moc jako"
+    },
+    {
+      "start": 57.15,
+      "text": "jak. Je to nepříjemný, blbě se s tím ztotožňuje. Já tady mám pár statistik. 59"
+    },
+    {
+      "start": 64.270004,
+      "text": "Čechů neví, co je to Deep fake. Průzkumnu z roku 2024 březen, což není úplně"
+    },
+    {
+      "start": 72.995,
+      "text": "malý číslo. Nechápou 10 pojem 60, český populace. 43 Čechů získává zprávy ze sociálních sítí."
+    },
+    {
+      "start": 83.07,
+      "text": "Tak to je problém za mě. K tomu se dostaneme. Proč a jak? Tohle to"
+    },
+    {
+      "start": 87.39,
+      "text": "je z EURbaro metru z roku 2023 a ještě tady mám jedno číslo, že ty"
+    },
+    {
+      "start": 92.99,
+      "text": "falešní zprávy, ať už je to Deepfak, fotka, cokoliv, co je typicky v nějakým způsobem"
+    },
+    {
+      "start": 97.545,
+      "text": "emočně nabitý, se šíří 80 rychleji rychleji než ta pravdivá informace. Takže logicky z pohledu"
+    },
+    {
+      "start": 104.425,
+      "text": "algoritmu Protože má většinou nějaký emoční náboj. Přesně tak. A to je trochu děsivý vlastně."
+    },
+    {
+      "start": 112.64,
+      "text": "A samozřejmě Deep fake nebo obecně jako fakekové informace tady byly vždycky. Už prostě není"
+    },
+    {
+      "start": 117.92,
+      "text": "to výdobytek, moderní doby a moderních technologií, internetu apod. Já tady mám jednu věc, která"
+    },
+    {
+      "start": 123.104996,
+      "text": "je oblíbená. Já nevím, jestli si to někdy zaregistroval nebo se mnou spíš slyšel. Ale"
+    },
+    {
+      "start": 127.104996,
+      "text": "v roce 1938 v rozhlase, v Americe, v CBS, jeden chlápek sencenoval takový představení rozhlasový"
+    },
+    {
+      "start": 136.91,
+      "text": "samozřejmě jako dramatizaci válka světů HG Wellse. A on na začátku říkal, hele ty bude"
+    },
+    {
+      "start": 144.59,
+      "text": "následovat dramatická scéna z knihy válka světů atd. Ale bylo to tak skvěle natočený, všechny"
+    },
+    {
+      "start": 150.975,
+      "text": "znělky, efektů a podobně. Ty lidi, kteří to poslouchal, tenkrát rádo, byl vlastně jediný komunikační"
+    },
+    {
+      "start": 155.535,
+      "text": "zdroj, že jo Tak oni úplně panikařili, utíkali z těch knihy a s nimi, že"
+    },
+    {
+      "start": 160.41501,
+      "text": "celétěly. A"
+    },
+    {
+      "start": 163.56001,
+      "text": "I když to říká před každým vstupem, tak to je asi Já vždycky říkám, hele,"
+    },
+    {
+      "start": 168.84001,
+      "text": "to je poprvý, co mimozemšť tady reálně zabili nějaké lidi, protože se stalo, že dopravní"
+    },
+    {
+      "start": 174.20001,
+      "text": "nehody, že jo, nějaký chlapi dostal jsou infarkt, chudá. Takže vlastně přeneseným slova smyslu inuze,"
+    },
+    {
+      "start": 180.345,
+      "text": "I když fiktivní mimozemšťnu zabila nějaké jednotky lidí. No a pak přichází ty moderní technologie,"
+    },
+    {
+      "start": 186.985,
+      "text": "které to vnonali úplně do nesmysl. My už jsme se minule koukali na papeže, v"
+    },
+    {
+      "start": 190.66501,
+      "text": "balanence Jázek tady obletěl svět atd. Ale vlastně dneska, jenom pro zajímavost, v průměru denně"
+    },
+    {
+      "start": 198.52,
+      "text": "se generuje 34 milionů nových AI obrázku. Je to všude, všude. A to jsou vlastně"
+    },
+    {
+      "start": 206.635,
+      "text": "data od nějakého roku 2022, kdy přišlo Dale a tenkrát ještě dvojka. Moje oblíbená věc"
+    },
+    {
+      "start": 212.555,
+      "text": "je, že někdy před 150 lety, kdy my jako lidstvo jsme vymysleli reálnou fotografii, tak"
+    },
+    {
+      "start": 219.47,
+      "text": "za těch 150 let jsme vyprodukovali 15 miliardy fotek, dohromady. Umělé inteligenci, stejný počet 15"
+    },
+    {
+      "start": 227.95,
+      "text": "miliard"
+    },
+    {
+      "start": 231.95,
+      "text": "fotek, trvalo vygenerovat jenom jeden a půl roku. Hezky. Prostě řád, pořád níž. To je"
+    },
+    {
+      "start": 240.21501,
+      "text": "obráz obráz. Je to tak. A týká se to nejenom těch obrázků a videí, které"
+    },
+    {
+      "start": 245.255,
+      "text": "se dneska budeme ukazovat a které jsou nejvíc na očích, ale je to psaného textu."
+    },
+    {
+      "start": 249.23,
+      "text": "Dneska se odhaduje, že přes 47 pravděpodobně napsáno AI všude po internetu, ať už blogy,"
+    },
+    {
+      "start": 254.67,
+      "text": "na sockách, nebo co si budeme povídat, používají to I zpravodajské weby, některé s tím"
+    },
+    {
+      "start": 259.38998,
+      "text": "pracují. A těch počet Deepfakkové videí, o kterých se dneska budeme bavit, se zdvojnásobjí každý"
+    },
+    {
+      "start": 263.63498,
+      "text": "šest měsíců, takže tam to letí nahoru strašně rychle. To samé proti plo písničky, které"
+    },
+    {
+      "start": 267.955,
+      "text": "už jsme tady ukazovali od roku 23, 170 milionů hudebních skladeb generovaných AI. Kdyby jsou"
+    },
+    {
+      "start": 274.595,
+      "text": "k těm mimochodem poslouchat a průměrná řekněme, že trvá tři minuty, tak byste poslouchat tisíc"
+    },
+    {
+      "start": 278.69,
+      "text": "let a jede to, jak na běžícím pásu, to už jsme si ukazovali, že to"
+    },
+    {
+      "start": 281.97,
+      "text": "takhle skvěle funguje. No a ty jsi to jenom v přednášce jedné, jestli se nepletu."
+    },
+    {
+      "start": 287.835,
+      "text": "A to, co jsou data Europolu, které to sledují, protože s tou mají možná trochu"
+    },
+    {
+      "start": 292.07498,
+      "text": "stejnou hrůzu, jako já, když se nad tím vlastně zamyslí, že do roku 2026, což"
+    },
+    {
+      "start": 297.595,
+      "text": "už je za chvilku, bude až 90 veškerého online obsahu, může být generované synteticky. Ať"
+    },
+    {
+      "start": 304.23,
+      "text": "už pomocí uměligence nebo jiným nástroji nástrojem. Což je šílený a člověk by jako trochu,"
+    },
+    {
+      "start": 310.39,
+      "text": "že jsi říkal, ty jo, tak možná na toho ty platformě nezareagjou. Asi je to"
+    },
+    {
+      "start": 314.07,
+      "text": "třeba taky trápí. No a akorát vůbec. To mě začnou sami generovat. Což jste si"
+    },
+    {
+      "start": 320.025,
+      "text": "minule ukázali na soupeře, která udělá vlastní sociální síť, která generuje už jenom čistě AI."
+    },
+    {
+      "start": 326.50497,
+      "text": "To mě úplně dostalo. A že jo meta, ta už začíná používat vlastní AI agentem"
+    },
+    {
+      "start": 331.22498,
+      "text": "nasazený přímo do sociální sítě, které tam fungují. Genedou vlastní obsah na míru. A poslední"
+    },
+    {
+      "start": 337.53,
+      "text": "zpráva, kterou jsem zaregistroval na tohle téma od Marka Za Kerberka, tak 10 titulek zní."
+    },
+    {
+      "start": 343.05,
+      "text": "Za Kerberk otáčí korčí kormidlem. Meta končí z ověřování faktů, inspiruje se na sítiX. Takže"
+    },
+    {
+      "start": 348.625,
+      "text": "asi tak. To je na 10 kontext na začátek. Já jsem přesvědčený, že oni to"
+    },
+    {
+      "start": 355.265,
+      "text": "dělají z jednoho hlavního důvodu a že jim to vlastně korun půjde ta data, ve"
+    },
+    {
+      "start": 360.305,
+      "text": "chvíli, tam začneš ověřovat, že tohle je pravda nebo lež nebo fakta, ať pravda je"
+    },
+    {
+      "start": 367.6,
+      "text": "taková proffanový slovo, ale říkejme fakta, je to fakt, anebo vyloženě leš nebo nějaká dezinformace"
+    },
+    {
+      "start": 376.24,
+      "text": "a teď k tomu nějaký komentář, tak ty provozovatel sociální sítě a začneš ztrácet trošku"
+    },
+    {
+      "start": 385.54498,
+      "text": "kontakt s tím, na co opravdu ty uživatele reagují, protože ty už ty data něčím"
+    },
+    {
+      "start": 389.465,
+      "text": "obohattíš, takže ty data potom jsou vlastně zkorumpované a ty tebe jako provozovatele takové sociální"
+    },
+    {
+      "start": 397.35,
+      "text": "sítě zajímá jiná věc. Jak co nejdíll tam toho uživatele udržet a ne, jestli mu"
+    },
+    {
+      "start": 404.075,
+      "text": "řekneš pravdu nebo fakta nebo nějaký dezinformace. To je pro ně úplně druhotné, nikoho z"
+    },
+    {
+      "start": 411.515,
+      "text": "vedení nebo akcionářů mety to nezajímá. Takže proto oni to odstranili,"
+    },
+    {
+      "start": 420.32,
+      "text": "aby měli čistý pohled na to, jak se ty uživatelé chovají a mohli jim servírovat"
+    },
+    {
+      "start": 425.04,
+      "text": "obsah, který zapadá do nějakého jejich emočního rámce. To jsou ty rebithols, do které padají"
+    },
+    {
+      "start": 430.88,
+      "text": "ty lidi. Já o tom poslední dobou hodně přemýšlím. My to teď uvidíme po těch"
+    },
+    {
+      "start": 437.415,
+      "text": "volbách, jak to dopadlo, ale ta společnost je prostě dezorientovaná a ta čísla mluví jasně."
+    },
+    {
+      "start": 444.455,
+      "text": "A je to kvůli tomu, že každý dostává svoji vlastní fakta, svoji vlastní pravdu"
+    },
+    {
+      "start": 452.14,
+      "text": "a vzniká tisíce různých variant pravdy. A pak jsou tady lidi najednou, kteří věří, že"
+    },
+    {
+      "start": 457.74,
+      "text": "žen furt v Československu, že Česká republika je korporace a že my jsme pořád těch"
+    },
+    {
+      "start": 462.955,
+      "text": "oslováci, teda já nevím, občan se vám Česká republika v pasu taky, ale prostě nějaký"
+    },
+    {
+      "start": 468.07498,
+      "text": "cotci byly tak dlouho bombardovaný obsahem na sociálních sítích. Co se to pro ně stalo"
+    },
+    {
+      "start": 473.675,
+      "text": "realitou? Že se to pro ně stalo realitou a oni si pak prostě přelepjí značky,"
+    },
+    {
+      "start": 478.51,
+      "text": "pak sezma nějakou občanku, kterou jim někdo vytisk, kteří na policajt ty tam řvou, to"
+    },
+    {
+      "start": 483.79,
+      "text": "si asi všichni znají ty videa. Ale bacha, to je jenom špička ledovce, takovéhle pravd"
+    },
+    {
+      "start": 489.61502,
+      "text": "a takovéhle lidí tady jsou jako tisíce a každá má nějakou svoji nuanci a byli"
+    },
+    {
+      "start": 498.095,
+      "text": "byste asi překvapený, čemu lidi věří. Oni věří tomu, že země je placataná. To je"
+    },
+    {
+      "start": 503.73,
+      "text": "asi nejvíc vidět v Americe nebo tam je ta ejon sektá ještě, ale jsou další"
+    },
+    {
+      "start": 509.49002,
+      "text": "různé malé setičky a které generou zase obsah, který podporuje něčí emoční rozpoložení, útočí na"
+    },
+    {
+      "start": 517.895,
+      "text": "ty jeho"
+    },
+    {
+      "start": 520.65497,
+      "text": "vnitřní deprivace, nějaké osobní problémy. A ti lidi to může naplnit, můžou si říct, ale"
+    },
+    {
+      "start": 527.135,
+      "text": "s tímhle se ztotožňuju. A I vy, my jsme minulý díl končili tou pozvákou"
+    },
+    {
+      "start": 533.67004,
+      "text": "putlera na film velký vlastenský výlet. Tam je skvělej záběr, kdy tam prostě 10 týpek,"
+    },
+    {
+      "start": 544.47003,
+      "text": "kterého vzali na Ukrajinu, mluví o tom, že hele, já čerpám informace, tak otevřeně mluví."
+    },
+    {
+      "start": 550.73505,
+      "text": "On to myslí upřímně. Já čerpám většinou informace ze sociálních sítí, přesně to potvrzuje tohle."
+    },
+    {
+      "start": 556.97504,
+      "text": "Já vlastně nevím, jestli to je pravda nebo až může to být někdy pravda, ale"
+    },
+    {
+      "start": 562.11,
+      "text": "mně se to líbí. Jako on to říká úplně otevřeně, jemu to je prostě jedno."
+    },
+    {
+      "start": 567.79,
+      "text": "Důležitý, že se mu to líbí. A tak to vypadá dneska, co nám přinesli sociální"
+    },
+    {
+      "start": 573.06995,
+      "text": "sítě. Přesně tak. A I já do toho, která tomu dala úplný turbo. Přesně, to"
+    },
+    {
+      "start": 577.72504,
+      "text": "je na sterodej. A my když tohle točíme, tak máme den do voleb, když na"
+    },
+    {
+      "start": 582.365,
+      "text": "to koukáte, tak už mít, jak to dopadlo a tak dále. My tady máme některé"
+    },
+    {
+      "start": 585.72504,
+      "text": "politické věci, které už nebudou mít vliv na to, jak vy se budete rozhodovat, ale"
+    },
+    {
+      "start": 590.24,
+      "text": "my jsme se tomu nedávno bavili v kanclu a mě zaujala jedna věc. V kontextu"
+    },
+    {
+      "start": 593.76,
+      "text": "je těch čísel, které jsem tady nějakým způsobem ukazoval. Ty jsme říkali, že tě vlastně"
+    },
+    {
+      "start": 598.08,
+      "text": "překvapuje, že toho není ještě víc před těmi. Platí to pořád do té doby, co"
+    },
+    {
+      "start": 603.005,
+      "text": "jsme se tomu třeba přečerpá. Platí to pořád. Je to zvláštní, že"
+    },
+    {
+      "start": 609.085,
+      "text": "jakoby nejdou touhle cestou. Možná se toho nějak boje. Jako zatím nejvíc, co jsem viděl,"
+    },
+    {
+      "start": 614.52,
+      "text": "tak jsou takové ty skemiři,"
+    },
+    {
+      "start": 617.48,
+      "text": "mám tam někde toho Andreje Babiše, který jim se za chvilku ANO. Ti prodává nějaké"
+    },
+    {
+      "start": 623.48,
+      "text": "akcie, ale je málo toho obsahu. Přitom už je to tak pokročilý, že opravdu bychom"
+    },
+    {
+      "start": 630.595,
+      "text": "mohli slyšet let z kterého politika, jak se baví o nějakých úplacích a nikdo to"
+    },
+    {
+      "start": 635.075,
+      "text": "nepoužívá. Takže možná díky Bohu, ale podle mě to ještě přijde. Až se v tom"
+    },
+    {
+      "start": 642.63,
+      "text": "trošku rozkoukají tyto lidi, co chtějí škodit. Tak. Tak. Vidět svět hořet. Což mě teda"
+    },
+    {
+      "start": 649.58997,
+      "text": "převádí k tomu, abychom si hned na začátek nalili čistý hov vína. Protože v momentě,"
+    },
+    {
+      "start": 653.91,
+      "text": "jestli má dneska někdo ně pocit, že zná nějaký vodítko, typ nebo indici, podle které"
+    },
+    {
+      "start": 658.685,
+      "text": "rozezná, že to, na co se kouká, bylo nebo nebylo vygenerovaný umělou inteligencí nebo je"
+    },
+    {
+      "start": 664.685,
+      "text": "to falešný obsah, tak prostě nemá šanci se mýlí a bohužel tyhle věci, které jsme"
+    },
+    {
+      "start": 672.28,
+      "text": "doteď používali, už jsou zastaralý. Ty nástroj jsou vždycky okruh napřed, za těmi validátora. Já"
+    },
+    {
+      "start": 679.4,
+      "text": "tady mám pár ukázek takové ty věci, které seděli na začátku. Deformace anatomie, prsty, prsty"
+    },
+    {
+      "start": 686.14496,
+      "text": "6 prstů a tak Noovníkyky, štětě. Bez problémů. Tady vidíš prostě hraní na hudební nástroje,"
+    },
+    {
+      "start": 693.185,
+      "text": "dneska už I ve videu bez problému. Zuby to byl taky problém. Dneska naprosto vyřešeno,"
+    },
+    {
+      "start": 698.865,
+      "text": "takže pokud se někdo orientuje podle tohohle, tak bohužel."
+    },
+    {
+      "start": 703.19995,
+      "text": "Občas byl 10 tí a byl v tom detailu, ale tady zase jsem vybral pár"
+    },
+    {
+      "start": 706.48,
+      "text": "fotek, to je konkrétně z Midjourney, kde vidíš, že ty detaily jsou naprosto fotorealistické, včetně"
+    },
+    {
+      "start": 712.39996,
+      "text": "tady z té věci dole, kde někdo vyššívá v zásadě nějaký vzor a ty tam"
+    },
+    {
+      "start": 717.555,
+      "text": "vidíš ty jednotlivé nitě. To prostě nejde rozeznat ani nádob. My se budeme bavit o"
+    },
+    {
+      "start": 721.795,
+      "text": "tom, jestli to jde rozeznat nějakým způsobem strojově. Existují nějaké certifikáty a podobné záležitosti. Na"
+    },
+    {
+      "start": 727.795,
+      "text": "to jsem mrk potom, ale když jsme našli ty volby. Já ty jsi mi tady"
+    },
+    {
+      "start": 732.52,
+      "text": "přidal dvě videa. Na ty se musíme podívat. Vidím tady v náhledu tyto my, já"
+    },
+    {
+      "start": 738.12,
+      "text": "se mu tak můžu říkat. Jo, je to, že to je v pořádku. Buď nebudeme"
+    },
+    {
+      "start": 742.68,
+      "text": "se stříhat. Tak tím začneme, ale já jsem zvědavý. Co to je, co mi poví."
+    },
+    {
+      "start": 748.475,
+      "text": "Tak pojď. Vadím je, že Ukrajin si nejsou v Evropské unii. To mě taky. Já"
+    },
+    {
+      "start": 755.355,
+      "text": "si vhodný, že to říkáš."
+    },
+    {
+      "start": 758.58,
+      "text": "A to druhé Babiš si říkala? Jo, to je Babiš. Tak to jsem neviděl. Oboje"
+    },
+    {
+      "start": 762.9,
+      "text": "to mám někde z internetu a 10 Babiš mi přijde, že jako celkově to zpracování,"
+    },
+    {
+      "start": 770.66003,
+      "text": "že mě to vlastně samotného zaujalo, že to je nějaký screenshohot nebo nahranej obrazovka z"
+    },
+    {
+      "start": 776.125,
+      "text": "mobilu, tak pojďme se na to podívat."
+    },
+    {
+      "start": 780.445,
+      "text": "Dobrý den, pane patří. Tak pojďme hned na první otázku. Dobrý den, pane dva"
+    },
+    {
+      "start": 787.005,
+      "text": "vyšší. Den pan Gvavyšší. Řekéš mi, proč si u této platformě začalo mluvit teprve teď?"
+    },
+    {
+      "start": 793.04,
+      "text": "Velmi správná otázka. Pravda je taková, že kvantunic AI byla dlouho záměrně skrývaná. Panké a"
+    },
+    {
+      "start": 800.32,
+      "text": "politici nechtěli, aby lidé vydělávali sami. Já jsem trval na tom, aby se tato možnost"
+    },
+    {
+      "start": 805.60504,
+      "text": "otevřela každému Čechovi a dnes se může každý přesvědčit, že to skutečně funguje. Není o"
+    },
+    {
+      "start": 811.84503,
+      "text": "moc jiné než to, co říká normálně."
+    },
+    {
+      "start": 815.92004,
+      "text": "Tady chci úplně hezky. No, já úplně jsem se říkal ty vado, samozřejmě tam nějaké"
+    },
+    {
+      "start": 820.80005,
+      "text": "BBSG, čili ministr ministry, nějaká volba stránka, ale když třeba nejsi úplně pozornej, třeba ráno"
+    },
+    {
+      "start": 829.44,
+      "text": "ospali, tak to bych koukat. Takže já úplně vidím chudá k nějakého to důchodce, co"
+    },
+    {
+      "start": 835.645,
+      "text": "ho má rád. Říká si tak konečně 10 Babiš mi teda umožní vydělat ty statisíce,"
+    },
+    {
+      "start": 841.965,
+      "text": "10 pasivní příjem a ono bum. Mě baví, má tričko prosím použít toto a tam"
+    },
+    {
+      "start": 848.86,
+      "text": "10 mozek mu nabízí. Ale to je geniální."
+    },
+    {
+      "start": 855.01996,
+      "text": "Ještě možná jedna věc. Videa obrázky a text, já jsem to zmiňoval v tom úvodu,"
+    },
+    {
+      "start": 861.995,
+      "text": "mě zaujalo, že tomuhle se explicitně věnovali v OpenAI, OK, my tady máme nějaký jazykové"
+    },
+    {
+      "start": 868.875,
+      "text": "modely, které generují text a bylo by fajn, kdybychom přišli I s nějaký možná validátorem,"
+    },
+    {
+      "start": 874.53,
+      "text": "jestli to napsala nebo nenapsala umělá inteligence. A to se I stalo vlastně na začátku"
+    },
+    {
+      "start": 879.01,
+      "text": "roku 2023. Oni přišli se svým klasifirem."
+    },
+    {
+      "start": 882.77,
+      "text": "Byl online nebo k dispozici zhruba půl roku a potom to stáhli, protože sama společnost,"
+    },
+    {
+      "start": 890.015,
+      "text": "která stojí za tím četem GPT, který generuje ty výstupy, nebyla schopná rozeznat nějakou vysokou"
+    },
+    {
+      "start": 897.615,
+      "text": "míru pravděpodobnosti, že ty texty jsou generované pomocí umělé inteligence. Konkrétně napsali, že se jim"
+    },
+    {
+      "start": 905.28,
+      "text": "povedlo určit jako pravděpodobně podobně psáno AI správně pouze 26%, což jako tristního. Takže když"
+    },
+    {
+      "start": 912.56,
+      "text": "to neuměněn 10 autorlý technologie, tak si asi nemusíme hrát na to, že já ty"
+    },
+    {
+      "start": 917.2,
+      "text": "nebo možná kdokoliv jiný na to mrk řekne, já to jasně já. Většinou je to"
+    },
+    {
+      "start": 921.125,
+      "text": "tak, že když to je tak divně generický, že 10 problém je většinou v tom,"
+    },
+    {
+      "start": 924.325,
+      "text": "že 10 člověk je neumí napravptovat, aby si to vypadalo něco pořádného, ale to je"
+    },
+    {
+      "start": 927.765,
+      "text": "tak všechno. Ale vlastně 10 text jako lego je to skládačka a má to nějaký"
+    },
+    {
+      "start": 934.82,
+      "text": "pravidla, a to je pro tu umělou inteligenci úplně to I nejjednodušší. Já jsem teď"
+    },
+    {
+      "start": 938.82,
+      "text": "poslouchal strašně zajímavou přednášku o tom, jak rozluštitují, jak se snaží rozluštit různé neexistující jazyky,"
+    },
+    {
+      "start": 949.595,
+      "text": "jak se s nimi vůbec mluvilo a odkud, jaký jazyk pochází. Třeba"
+    },
+    {
+      "start": 955.435,
+      "text": "jde hodně o kořeny těch slov, že máme tu indoevropskou větev těch jazyků a že"
+    },
+    {
+      "start": 961.74,
+      "text": "I my Češi máme hodně společného s angličtinou, s němčiny, ale I s nějakými indickejma"
+    },
+    {
+      "start": 968.94,
+      "text": "jazyky. Je to fakt mega zajímavá přednáška, možná na ní dáme link. A tam ti"
+    },
+    {
+      "start": 975.995,
+      "text": "najednou dojde, když on tam 10 chlápek v té přednášce popisuje, jak to dělají, že"
+    },
+    {
+      "start": 980.955,
+      "text": "to je vlastně jenom"
+    },
+    {
+      "start": 983.755,
+      "text": "to s lego, jak to skládají a že pro umělou inteligenci tohle to je to"
+    },
+    {
+      "start": 987.915,
+      "text": "nejjednodušší. Takže text prostě nejde. Super. Já jsem si připravil hlavně kromě těchto ukázek I"
+    },
+    {
+      "start": 996.96,
+      "text": "nástroje, podle kterých aspoň trochu budete schopni se zorientovat v tom digitální prostředí a rozeznat,"
+    },
+    {
+      "start": 1002.08,
+      "text": "jestli na vás někdo něco hraje nebo nehraje, abyste si odnesli nějaké praktické tipy, jak"
+    },
+    {
+      "start": 1007.97504,
+      "text": "s ním aspoň trochu bojovat, když to není úplně snadný. Na tyhle věci se koukneme"
+    },
+    {
+      "start": 1012.935,
+      "text": "už jenom bonusové části, pro naše předplatittele, takže určitě s náma zůstaňte. Je to extrémně"
+    },
+    {
+      "start": 1018.455,
+      "text": "zajímavý, hodí se to opravdu každému, je to jednoduchý, Na ovládání máte to hned po"
+    },
+    {
+      "start": 1022.21,
+      "text": "ruce. Tak jo. Blbí na tom je, já tady mám hned jednu skvělou ukázku, abych"
+    },
+    {
+      "start": 1027.73,
+      "text": "na začátku si nel ještě upeči zčího vína. Nikdo není I mu ani já, tohle"
+    },
+    {
+      "start": 1033.49,
+      "text": "to běhalo po internetu. Já jsem to sdílel, že jo. Od tebe to mám."
+    },
+    {
+      "start": 1039.7949,
+      "text": "Já jsem to sdílel. Já to úplně zapomněl, protože to už je třeba Já nevím,"
+    },
+    {
+      "start": 1044.0349,
+      "text": "jako rok a půl. A tohle to přesně o tom, že ty děti v Rusku"
+    },
+    {
+      "start": 1049.01,
+      "text": "ukazují. Prostě tam ty tanky rozjíždí ty Ukrajin a říkal jsem si, že to je"
+    },
+    {
+      "start": 1052.61,
+      "text": "strašný, jako už to pero I tím dětem takhle do hlavy to Rusko. Samozřejmě to"
+    },
+    {
+      "start": 1055.81,
+      "text": "byl fake a nechal jsem se taky nachytat. Ale teď, jak teda s tím bojovat."
+    },
+    {
+      "start": 1063.765,
+      "text": "Já jsem tady nechtěl prezentovat nějaký složité nástroje, který vám po nějakém technickém procesu po"
+    },
+    {
+      "start": 1071.605,
+      "text": "odhalí, jestli tohle to bylo generovaný AI nebo ne, nikdo v praxi nepoužije. Když ty"
+    },
+    {
+      "start": 1077.25,
+      "text": "jako školíš na Facebooku a teď jako není něco úplně jasného, tak si řekne Jasně,"
+    },
+    {
+      "start": 1081.0901,
+      "text": "tak teď si jdu ověřit tu pravdu. Jdeme analyzovat. A teď strávíš určitě 30 minut,"
+    },
+    {
+      "start": 1085.9701,
+      "text": "možná hodinu tím, že si ověřil všechny fakta, všechny zdroje atd. Tohle by nikdo prostě"
+    },
+    {
+      "start": 1091.265,
+      "text": "Teda pokud si nepoužil 10 prompt. Jo, 10 lad. Z toho našeho dílu o asistentech."
+    },
+    {
+      "start": 1097.025,
+      "text": "Jasně, může být částečně. Já tady mám pár tipů na jednotu knihy nástroje, které jsou"
+    },
+    {
+      "start": 1102.705,
+      "text": "prostě zdarma, jsou jako fakt na dva kliky a můžeš to použít hned, když ti"
+    },
+    {
+      "start": 1106.9801,
+      "text": "něco takzvaně smrdí. První věc, pamatuješ si hranatou výzvu od pana Turka, jak to válela"
+    },
+    {
+      "start": 1113.62,
+      "text": "po té dálnici v Německu. Tak tenkrát myslím, že to byl Petr Ludwi, kdo to"
+    },
+    {
+      "start": 1118.1001,
+      "text": "sdídělaná na Facebooku. První věc k odhalení nějakých manipulačních technik, které v tomto případě jsou"
+    },
+    {
+      "start": 1123.575,
+      "text": "reálný fotky, ale od ti něco tvrdí a možná to není pravda, tak tomu zase"
+    },
+    {
+      "start": 1127.335,
+      "text": "můžeš využít umělou inteligenci. On to strčil do chatu GPT. Jo, tak geniální. A vyssklínoval"
+    },
+    {
+      "start": 1132.31,
+      "text": "tam část těch svodidel, Hele, prosím tě, tyhlety sloupky, odkud jsou a ono rozpoznal, že"
+    },
+    {
+      "start": 1141.43,
+      "text": "to je nějaký typ, že je do toho profilu, který se používá právě v Čechách"
+    },
+    {
+      "start": 1145.67,
+      "text": "a že to určitě není to, co se děje na německý nebo používá na německý"
+    },
+    {
+      "start": 1149.615,
+      "text": "dálnicí. Takže umělá inteligence tady v tenhleten moment mohla pomoct tím identifikovat nějaký prvky, který"
+    },
+    {
+      "start": 1154.815,
+      "text": "bys na první pohled byly extrémně složitý. Jako jak já mám vědět, že existuje C"
+    },
+    {
+      "start": 1158.815,
+      "text": "profilový sloupek Cx 150x 75 neexistuje. Takže tohle to je nějaký první krok, ale to"
+    },
+    {
+      "start": 1165.41,
+      "text": "nejen duší, co každý. Turek byl nachytán? Turek byl nachytán, ano, 10 se do toho"
+    },
+    {
+      "start": 1169.25,
+      "text": "hodně zamototá, co si budeme povídat, ale evidentně to lidé moc nevadí. Jasně, to už"
+    },
+    {
+      "start": 1170.258,
+      "text": "jsme si řekli, to je"
+    },
+    {
+      "start": 1173.7849,
+      "text": "nevadí. To už jsme si řekl. To je pro ty, které to chtějí řešit. A"
+    },
+    {
+      "start": 1178.1849,
+      "text": "nechsou se u toho úplně zapotit a trávit jako hodiny a hodiny jenom ověřování faktů,"
+    },
+    {
+      "start": 1183.465,
+      "text": "protože každá informace může být potenci mentálně Melná. Hodně to zaměření na ty fotky. Google"
+    },
+    {
+      "start": 1189.13,
+      "text": "má něco, co se jmenuje Google Land. Znáš to? Jo, jo, jo. To je super"
+    },
+    {
+      "start": 1193.29,
+      "text": "věc. Pokud se vám něco nezdá, tak vy vlastně můžete úplně jednoduše do Googlu vložit"
+    },
+    {
+      "start": 1198.73,
+      "text": "jakoukoliv fotografii, kterou si třeba stáhnete z toho Facebooku, anebo to funguje I jako rozšíření"
+    },
+    {
+      "start": 1203.895,
+      "text": "do Google Chrome. To si potom ukážeme."
+    },
+    {
+      "start": 1208.295,
+      "text": "A v momentě chvíli tam nahrajete, tak ono vám to najde seznam všech těch fotografií,"
+    },
+    {
+      "start": 1214.26,
+      "text": "které byly po internetu zveřejněné, aby se můžete podívat, které zdroje o tom mluví a"
+    },
+    {
+      "start": 1221.38,
+      "text": "zařadit si to do nějakého kontextu. Takže jsou tady prostě přesné schody, Přesně tato fotka"
+    },
+    {
+      "start": 1226.715,
+      "text": "byla použita už před pěti lety někde v nějakých"
+    },
+    {
+      "start": 1231.595,
+      "text": "konkrétních novinových článcích nebo médiích. Případně se můžeš podívat nějaký základní informace o tom obrázku,"
+    },
+    {
+      "start": 1237.915,
+      "text": "což mě baví, protože tam máš tou historickou stopu. Ta nejčastější manipulace, ta úplně nejprimitivnější"
+    },
+    {
+      "start": 1242.86,
+      "text": "teda funguje, že vezmeš nějaký obrázek, lípeš na to nějaký text a vydáváš ho za"
+    },
+    {
+      "start": 1246.9401,
+      "text": "něco, co to není. A furt se to recykle, on to chodí ve vlnách. Já"
+    },
+    {
+      "start": 1249.9,
+      "text": "tady mám pár ukázek. Já vím, že hodně se to děje na Blízkém východě."
+    },
+    {
+      "start": 1255.2749,
+      "text": "A vlastně to neruší, co již uděláte, je říci, opravdu tyhle protesty jsou vzpoura ve"
+    },
+    {
+      "start": 1261.7549,
+      "text": "Francii pracující třídy? Ne, protože se koukne, že to je cizí vítězství eura v nějakém"
+    },
+    {
+      "start": 1267.32,
+      "text": "roce a tam lidi, že jo, to vypadá Real, ale oni slaví vítězství Francie v"
+    },
+    {
+      "start": 1271.48,
+      "text": "nějakém mistrovství světa ve fotbale a podobně. Takže Google Lands existuje to I na mobilním"
+    },
+    {
+      "start": 1277.0,
+      "text": "zařízení, což je super. A to je vlastně to nejjednodušší. Já jsem tady použil na"
+    },
+    {
+      "start": 1281.4,
+      "text": "jednu takovou můj oblíbený post, aležto to tam dal, tak já jsem tady nezakryl neroz"
+    },
+    {
+      "start": 1286.795,
+      "text": "kostičkyova, jeho jméno, ale svoboda taková postavička na dezinformačních českých scéně. Vytáhla tady klestu vlastně"
+    },
+    {
+      "start": 1293.675,
+      "text": "barbí, která je obléklá do uniformy ukrajinské armády a má protétickou nohu."
+    },
+    {
+      "start": 1302.0,
+      "text": "Tak jsem si myslel, že Kena z Kozama nebo barbí s Knírkem a pinidíkem už"
+    },
+    {
+      "start": 1306.1599,
+      "text": "nic nepřekoná, ale mýdlo jsem se. Každá pětiletá holčička si jistě místo princezny v šatčkách"
+    },
+    {
+      "start": 1312.24,
+      "text": "a korunkou a třeba princi vybere hrdinku z Ukrajiny, která obětoval svoji nohu globálním. A"
+    },
+    {
+      "start": 1319.305,
+      "text": "teď války chtítvým politikům. A teď už se to tady rozjelo. Neuvěřiditelně hnusná zákeřná manipulace"
+    },
+    {
+      "start": 1324.8251,
+      "text": "a kdo tohle vymýšlejí, tohle ideologie je do dětí. Tistý haldůcence atd. Jediné, co potřebuješ"
+    },
+    {
+      "start": 1330.2899,
+      "text": "udělat, dát pravý tlačítko na tu fotku na tom Facebooku. Já jsem se z ochrájila"
+    },
+    {
+      "start": 1335.0099,
+      "text": "vybral tady klesstice, když jsou jednoduchý a dát vyhledat pomocí Googleland. Co se stane? Rozjede"
+    },
+    {
+      "start": 1340.6549,
+      "text": "se ti to takhle bokem na Googlu a hned vidíš, že třetí odkaz je manipulátoři.cz."
+    },
+    {
+      "start": 1346.4149,
+      "text": "Barbí z aptovanou nohou nesmysl. Další ruská propaganda. Tak si to projedeš a vlastně dá"
+    },
+    {
+      "start": 1350.895,
+      "text": "si to do toho kontextu, což je vlastně často v 80 jako 85 stačí, protože"
+    },
+    {
+      "start": 1356.91,
+      "text": "ne každý"
+    },
+    {
+      "start": 1359.31,
+      "text": "věnuje čas a energii tomu dělat nějaký sofistikovaný deep fake. Předměduje tě to tady na"
+    },
+    {
+      "start": 1364.99,
+      "text": "deník.cz, na Ukrajině se neprodává jedno noha báví v uniformě, to je jenom další ruská"
+    },
+    {
+      "start": 1369.885,
+      "text": "lež a najednou máš trochu nabouraný 10 pohled na tu věc. A na tohle ještě"
+    },
+    {
+      "start": 1374.765,
+      "text": "existuje jedna aplikace, jmenuje se TinA, a tak I dokáže zpětně zmapovat historii jakýkoliv fotografie"
+    },
+    {
+      "start": 1375.7079,
+      "text": "nebo vizuána skrze"
+    },
+    {
+      "start": 1382.86,
+      "text": "internet. Což je extrémně zajímavý a tady mám zase pár ukázek. Možná tuhle tu fotku"
+    },
+    {
+      "start": 1389.1799,
+      "text": "poznáváš, možná ne, ale tohle to se opakuje celkem často. Typicky při té první migrační"
+    },
+    {
+      "start": 1395.275,
+      "text": "vlně v roce 2015 a potom 2022 po té ruský invazi na Ukrajinu a vždycky"
+    },
+    {
+      "start": 1402.155,
+      "text": "se k tomu přehlítne něco v tomhle tom případě, to jsou uprchlíci z Ukrajiny nebo"
+    },
+    {
+      "start": 1405.995,
+      "text": "támhleto."
+    },
+    {
+      "start": 1408.29,
+      "text": "A tady je zajímavý, že tahleta samozřejmě fotografie není z roku 2015 ani z roku"
+    },
+    {
+      "start": 1414.37,
+      "text": "2022, ale je to ze 7. Srpna 1991, kdy se rozpad vlastně východní blok a"
+    },
+    {
+      "start": 1421.2451,
+      "text": "v Albánny. Začala být trochu problém. Spousta lidí utíkal ze země a je to vlastně"
+    },
+    {
+      "start": 1426.2051,
+      "text": "z Albánského přístavu drač, kdy oni se snažili donutí to kapitána, aby odvez do Itálie."
+    },
+    {
+      "start": 1432.98,
+      "text": "A teď to vezmeš, strčíš to do toho a to je ty neví, že jo,"
+    },
+    {
+      "start": 1436.74,
+      "text": "ty se koukáš na tu fotku a říká, tyjokej, kde to zase ty uprchlíci, to"
+    },
+    {
+      "start": 1439.86,
+      "text": "plná loď, to až 10 to vykloppí, to bude jako peklo. Teď tam mezi její"
+    },
+    {
+      "start": 1443.78,
+      "text": "turisti do trače. Jo, jo, kde jsou? Tam 10"
+    },
+    {
+      "start": 1450.1951,
+      "text": "trávil. Taky jsem prostě bouchneš, I tady mám připravenou."
+    },
+    {
+      "start": 1455.875,
+      "text": "A skvělé je, že zase ono ti to zmapuje opravdu kompletně celou tu historii té"
+    },
+    {
+      "start": 1462.28,
+      "text": "fotografie. Takže ty vidí, že třeba první za indexování této fotky je z roku 2010"
+    },
+    {
+      "start": 1468.92,
+      "text": "tady na tomhle konkrétním nástroji. Můžeš si to tady seřadit I podle"
+    },
+    {
+      "start": 1474.605,
+      "text": "nejlepší schody, ale já používám často právě to Aldis, kde se podívám a hledám 10"
+    },
+    {
+      "start": 1479.9651,
+      "text": "datum, kdy byla ta fotka nějakým způsobem poprvý, se dostane 10 internet. Já tady prostě"
+    },
+    {
+      "start": 1485.485,
+      "text": "vím, že když je to v roce 2010, tak to určitě nebude jako migrační vlna"
+    },
+    {
+      "start": 1489.2999,
+      "text": "z roku 2015 atd. Mně se prokliknout a podívat se třeba na Wikipedii nebo prostě"
+    },
+    {
+      "start": 1493.86,
+      "text": "další zdroje. Nic zásadního v tom není. Zase funguje to skvěle, můžeš si to dát"
+    },
+    {
+      "start": 1499.62,
+      "text": "jako rozšíření do Googlu. Já to tady mám, dáš pravý tlačítko na nějakou fotku s"
+    },
+    {
+      "start": 1502.875,
+      "text": "Mapojsí získali internet. Prohledává to databázi 78 miliard obrázků, takže ti to hned dostane do"
+    },
+    {
+      "start": 1509.9149,
+      "text": "kontextu. Takže tímhletím má začíná, protože je to po ruce. Vlastně je to to jednodušší,"
+    },
+    {
+      "start": 1514.875,
+      "text": "co můžeš dneska udělat. No a až si tady mám jednu takovou vtipnou ukázku úplně"
+    },
+    {
+      "start": 1521.2,
+      "text": "na stejné téma. Tady je moje oblíbené, toto vydávali"
+    },
+    {
+      "start": 1529.76,
+      "text": "Jsou motorkáři? Ono jsou motorkáři, ony jsou v uniformě a snažili se protestovat proti těm"
+    },
+    {
+      "start": 1535.355,
+      "text": "Burkyám. Že jsem budou koupat jenom v Burkynách a že se to týká prostě francouz"
+    },
+    {
+      "start": 1539.6749,
+      "text": "měst, takže si jako lehli a hele, bla bla bla. A samozřejmě zase udělal jsem"
+    },
+    {
+      "start": 1543.995,
+      "text": "s tím úplně to samé, skočil jsem do Ti náj a tato fotka se začala"
+    },
+    {
+      "start": 1547.77,
+      "text": "objevovat na netu v roce 2016 ohledně té migrační krize a těch věcí s tím"
+    },
+    {
+      "start": 1553.13,
+      "text": "spojené. Tady jasně vidím, že prostě už existuje někdy z roku 2013. Že to byl"
+    },
+    {
+      "start": 1557.77,
+      "text": "nějaký pravděpodobně post, někdy na Facebook úplně to zneužil. Vtípek. Takže úplně bez problému. Takže"
+    },
+    {
+      "start": 1564.865,
+      "text": "tyhle dva nástroje jako silně doporučuju, protože je to extrémně jednoduché, se k tomu dostat,"
+    },
+    {
+      "start": 1570.4651,
+      "text": "to používám pravidelně. Když si prostě nejenom nejsem třeba jistý."
+    },
+    {
+      "start": 1575.2001,
+      "text": "Pak tady mám ještě jednu českou věc. Jmenuje se to FAKt Ninja, to vyvinuli na"
+    },
+    {
+      "start": 1580.8,
+      "text": "univerzitě Palackého v Olomouci a tohle mě baví hlavně proto, že to nejenom pracuje s"
+    },
+    {
+      "start": 1586.9601,
+      "text": "tím vizuálem jako takový, že by ti to hledalo historii té grafiky nebo té fotky"
+    },
+    {
+      "start": 1591.665,
+      "text": "skrze internet zpátky, ale že to nějakým způsobem rozebírat I 10 kontext. Sleducuje já jsem"
+    },
+    {
+      "start": 1598.145,
+      "text": "si tady našel. Je to jednoduchá stránka, FED Ninja, když se zase odkaz můžeme dát"
+    },
+    {
+      "start": 1603.8099,
+      "text": "pod video, kam stačí nahrát obrázek a v momentě, kdy to uděláš, tak ti z"
+    },
+    {
+      "start": 1608.9299,
+      "text": "toho vypadne něco takového. Já jsem si tady půjčil krásný volební banner stačilo, kde vidíš,"
+    },
+    {
+      "start": 1616.415,
+      "text": "co se tam děje. Náslí v českých školách roste přibývá útoků na učitele, dokážeme se"
+    },
+    {
+      "start": 1622.8151,
+      "text": "bezpečnostních rámu a ozbrojených pedagogů jako v USA. A teď to tam nahraješ a ony"
+    },
+    {
+      "start": 1628.895,
+      "text": "to řekne hele bacha jo, zamyslet se jasná senzace chtivost, velká červená písmena vykřičníky, zvyšuje"
+    },
+    {
+      "start": 1636.52,
+      "text": "to dramatičnost a tak podobně. Strach. Používá obrázky dětí s nožem, vyvolává nebezpečí násilí, což"
+    },
+    {
+      "start": 1642.4401,
+      "text": "můžou diváků, bojovat nějakého strachu nejistoty. Nesprávný srovnání třeba. Situace v českých školách a USA"
+    },
+    {
+      "start": 1648.605,
+      "text": "jsou naprosto neporovnatelný věci z mnoha a mnoha důvodů a tady ti to napíše, že"
+    },
+    {
+      "start": 1653.405,
+      "text": "to není prostě relevantní kontext. Teď tady s nekoupíově večer, co je pistoli. Přesně tady"
+    },
+    {
+      "start": 1658.445,
+      "text": "volmalrtu jako jo, ale tam brčkov něco vypadá dobře. Kdybych si vzal, ještě tady s"
+    },
+    {
+      "start": 1661.9601,
+      "text": "tím jogurtem. A že to míří na nějakou část polarizovat tu společnost. Což je fajn."
+    },
+    {
+      "start": 1671.0801,
+      "text": "Mám ještě jeden víc, to jsou motoristé sobě a oni přišli s heslem, které volte"
+    },
+    {
+      "start": 1676.445,
+      "text": "motoristé, nikdo se to nedozují. A já jsem nad tím párkrát přemýšlela a s někým"
+    },
+    {
+      "start": 1679.965,
+      "text": "jsem o tom diskutovat, říkal jsem si, jestli je to vlastně dobrý, tak o to"
+    },
+    {
+      "start": 1683.405,
+      "text": "není dobrý a v nějakých podcastech některé komentář to říkal, no tak aspoň to vtipné"
+    },
+    {
+      "start": 1687.085,
+      "text": "nebo něco. A co tím jako sleduju? Když jsem to stršily tohle nástroje, tak tady"
+    },
+    {
+      "start": 1693.28,
+      "text": "je naprosto jasně ti to sepsalo, že 10 slogan může naznačovat, že to tajemství nebo"
+    },
+    {
+      "start": 1698.48,
+      "text": "ta diskrénost spojená s výběrem, tak to podporuje přístup toho voliče, že si vlastně nepřipadá"
+    },
+    {
+      "start": 1704.135,
+      "text": "a nemusí si připadat odpovědnej za tu svoji volbu. Že jako ze sebe stírá to,"
+    },
+    {
+      "start": 1709.255,
+      "text": "že to tam hodíš a pak tak se něco udělal, nějak jsem rozhodl. Nebo hodně"
+    },
+    {
+      "start": 1712.775,
+      "text": "se to nedozví. Hoď to tam. Víš jste tady 10 manipulační techniky. A emoční apel."
+    },
+    {
+      "start": 1716.88,
+      "text": "To je přesně to, co ty můžeš přes tohohle, přes tyhle nástroj úplně jednoduše, tak"
+    },
+    {
+      "start": 1722.72,
+      "text": "je nějakým způsobem řešit a prozkoumat. Jo. Zase, mají to postavené na umělé inteligenci, která"
+    },
+    {
+      "start": 1727.52,
+      "text": "to analyzuje, takže I alijuuje proti AI. Jasně, tohle to je už o tom, že"
+    },
+    {
+      "start": 1732.175,
+      "text": "to musíš na tu stránku nahrát, není to úplně naprav prčítko a click, ale pořád"
+    },
+    {
+      "start": 1737.2151,
+      "text": "je to jednoduché. Je to dostupný a hned si přečteš, o co tam jde a"
+    },
+    {
+      "start": 1741.6951,
+      "text": "dát ti to aspoň nějaký kontext, Protože to nejhorší, co asi můžeš dělat, je někoho"
+    },
+    {
+      "start": 1747.04,
+      "text": "přesvědčovat, že dne tohle není pravda a on to akorát zabední, tak nějakým způsobem Volme"
+    },
+    {
+      "start": 1751.6799,
+      "text": "z té základní, kdo se Zonedoví? Kdo se to nedozu. Takže se nad tím aspoň"
+    },
+    {
+      "start": 1756.4,
+      "text": "zamyslet."
+    },
+    {
+      "start": 1758.9049,
+      "text": "Pak jsou tady ještě jeden takový český startup, řekněme, že se viryfí. To mě taky"
+    },
+    {
+      "start": 1763.465,
+      "text": "bavit. To znám to je super. Já to mám rozšíření zase do Chromu. Taky to"
+    },
+    {
+      "start": 1766.985,
+      "text": "používám. Připravil jsem si tady jeden takový hezký článek, obli na jeho webu skrytá práva."
+    },
+    {
+      "start": 1774.69,
+      "text": "Je to s těmi vytáhl, jak si musíšš? Hele, to je geo point zase. Podle"
+    },
+    {
+      "start": 1780.0499,
+      "text": "mě, proto jsou ty smajlíci, když jsou vyssmátý, tam vidíš rozstřílenou, vyombarovanou školu nebo porodnici"
+    },
+    {
+      "start": 1788.9249,
+      "text": "na Ukrajině a tam prostě tisíc vyssmátý smajlíků. Ti prostě nebere hlava, proč na tohle"
+    },
+    {
+      "start": 1795.485,
+      "text": "někdo dá vyssmátý smajlý. A je to proto, že oni tyhle géniové právě díky tomu,"
+    },
+    {
+      "start": 1802.7101,
+      "text": "že mají tu svoji pravdu, prokoukli, že to je všechno nějak jinak, výsled. Proto oni"
+    },
+    {
+      "start": 1808.63,
+      "text": "to všechno hraju na to skrytý a tohle. Je to tak, no, protože je to"
+    },
+    {
+      "start": 1811.8301,
+      "text": "jediný znát. Já jsem nad věcí, há, já se vám sněhu, že vy jste úplně"
+    },
+    {
+      "start": 1815.0449,
+      "text": "blbý, že věříte tomu, že Rusáci, my mu bardovali porodnici, protože tam tam vidíme videa,"
+    },
+    {
+      "start": 1819.5249,
+      "text": "fotky, OSen to řeší tady, běhajíhají jezdí prezidentti na Ukrajinu z celého na to, ale"
+    },
+    {
+      "start": 1826.6449,
+      "text": "ne, tady nějaký Pepa omáčka. Horní dolní ví, jak kudy zajíz běží, jak 10 svět"
+    },
+    {
+      "start": 1833.21,
+      "text": "vypadá. No, je to tak. Má pocit, že prokouk 10 systém a dávám je to"
+    },
+    {
+      "start": 1836.89,
+      "text": "nějaký pocit jedinečnosti. To je kromě nějaké zklamání si s sebou táhnout, tak konečně je"
+    },
+    {
+      "start": 1841.655,
+      "text": "10 někdy Je spíš ne nějaký strýčík šahal, takže jde. Může bejt. O co jde."
+    },
+    {
+      "start": 1849.0951,
+      "text": "Zpátky"
+    },
+    {
+      "start": 1851.9751,
+      "text": "k tomu nástroji. 10 je super v tom, že v momentě, kdy je tam něco"
+    },
+    {
+      "start": 1855.0299,
+      "text": "fakt zásadně blbě, tak se ti tady rozbliká a vyskočí na tebe taková hláška. Hele"
+    },
+    {
+      "start": 1861.0299,
+      "text": "bacha, tohle to má skóre 24 ze sta. Našli jsme hodně nebezpečných prvků. Typicky útočený"
+    },
+    {
+      "start": 1867.19,
+      "text": "jazyk, extrémní názory, autor neuveden moje oblíbený. A v momentě kdy tohle, co rozkliknešš, tak"
+    },
+    {
+      "start": 1872.835,
+      "text": "tady vidíš tu analýzu, jakým způsobem to napsané třeba bulvární, útočnej a aby sis na"
+    },
+    {
+      "start": 1878.835,
+      "text": "to dal pozor a takhle ti může verifikovat každou stránku, na kterou přijdeš. Máš to"
+    },
+    {
+      "start": 1883.155,
+      "text": "tady hezky připravený, což je super, protože tentokrát už nemusíš vůbec nic v zásadě. Nastavíš"
+    },
+    {
+      "start": 1889.2,
+      "text": "si tam, tady se totiž můžeš nastavit 10 tržhold, takže ho chtěl neotevuje, jako surfuje,"
+    },
+    {
+      "start": 1895.28,
+      "text": "čteš si a řekneš si, že třeba, já nevím, hranice skóre, když to vyhodnotí, že"
+    },
+    {
+      "start": 1901.145,
+      "text": "je pod 50 nebo pod 25, jak jsi, jak jsi rezistentní nebo jak to máš"
+    },
+    {
+      "start": 1905.945,
+      "text": "nastavený ty, tak teprve potom ta tebe vybblikne. Víš co, že tě to pořád jako"
+    },
+    {
+      "start": 1909.785,
+      "text": "nebo traravuje. To tady máš report na tenhle článek ze seznamu třeba. Nepotřebuješ, protože v"
+    },
+    {
+      "start": 1914.8999,
+      "text": "10 moment je to třeba OK, takže to je fajn vymyšlený. To je problém těchto"
+    },
+    {
+      "start": 1919.94,
+      "text": "nástrojů, že používají lidi jako my, co prostě chtějí"
+    },
+    {
+      "start": 1925.62,
+      "text": "trošku se kontrolovat to, ale které by to potřebuje nejvíc, tak to prostě nedělají. To"
+    },
+    {
+      "start": 1935.615,
+      "text": "je za mě třeba, když se teď bavíme po volbách. To je největší chyba, to"
+    },
+    {
+      "start": 1940.415,
+      "text": "je v té poslední vlády, takže ta tohle zanedbali, protože my jsme prostě v hybridní"
+    },
+    {
+      "start": 1946.2784,
+      "text": "válce v Rusku, tam s jedou ty digitální farmy, kde máš tisíce mobilních telefonů, které"
+    },
+    {
+      "start": 1954.13,
+      "text": "někdy něco komentuje, klikkaj a generují tam lidi na těch trolejlích obsah. My se proti"
+    },
+    {
+      "start": 1962.5449,
+      "text": "tomu nebráníme. Nevím, jak tohleto dáme."
+    },
+    {
+      "start": 1968.225,
+      "text": "Tady si můžeme snažit s nástroji, ale tady chybí systémové opatření."
+    },
+    {
+      "start": 1974.5901,
+      "text": "Ve Švédsku tuším na to založil vlastní úřad,"
+    },
+    {
+      "start": 1979.31,
+      "text": "kde s tímhle pracují. Vzdělávají lidi a upozornila na ty hrozby. A nějaké stránky občas"
+    },
+    {
+      "start": 1985.455,
+      "text": "zablokují, protože to je potřeba. Opravdu není úplně dobrá situace. Jsme prostě v nějaké hybridní"
+    },
+    {
+      "start": 1994.575,
+      "text": "válce."
+    },
+    {
+      "start": 1997.74,
+      "text": "Můžeš to vidět každý den, když se podíváš na ty socky. Je to tak. No,"
+    },
+    {
+      "start": 2003.5,
+      "text": "není to úplně vese téma. Poslední věc, kterou tady mám, je Teď jsem se bavili"
+    },
+    {
+      "start": 2008.78,
+      "text": "o tom, jak si interpretovat nějaký obrázek s textem atd. Jak vystupovat historii fotografie, aby"
+    },
+    {
+      "start": 2015.615,
+      "text": "mi to dalo kontext na toho, na co se dívám. A poslední věc, kterou jsem"
+    },
+    {
+      "start": 2019.375,
+      "text": "si připravil, teda je zase z těch 100 spektn nástav, kteří jsou extrémně jednoduché, je"
+    },
+    {
+      "start": 2024.46,
+      "text": "právě Conten Creditentalss, což je C2A standard, který se zavádí a většina těch velkých hráčů"
+    },
+    {
+      "start": 2031.5,
+      "text": "už ho má. Je to o tom, že v momentě, kdy si vygenerujete nějakou fotku"
+    },
+    {
+      "start": 2035.1,
+      "text": "v umělý inteligenci, ať už třeba v Gyminai nebo v chatu GPT a podobně, tak"
+    },
+    {
+      "start": 2041.055,
+      "text": "strojově je do toho vložena nějaká forma metadat a vrstva, která přesenavalitory je odhaltelná, a"
+    },
+    {
+      "start": 2046.735,
+      "text": "ty jsi již podívat, hele, kdo to vyrobil kde? Takže pokud jde čistě o 10"
+    },
+    {
+      "start": 2050.8599,
+      "text": "půvabné historický skrze nějaký čas, ale o to, který nástroj to nějakým způsobem vytvořil, jestli"
+    },
+    {
+      "start": 2057.66,
+      "text": "to opravdu bylo vyfocený nebo vytvořený umělou inteligencí, tak stačí skočit tady na Contenti Creditentationss,"
+    },
+    {
+      "start": 2064.0652,
+      "text": "kde je nahoře možnost kliknout na inspekce a dostaneš se na úplně jednoduchou stránku, kde"
+    },
+    {
+      "start": 2068.705,
+      "text": "zase úplně jednoduše vložíš. Obrázek já jsem tady vygeneroval sochu svobody. Myslím, že v chatu"
+    },
+    {
+      "start": 2073.8252,
+      "text": "GPT ano, teď už to vidím. Prostě tohle je vydaný Open AI, vidím, že to"
+    },
+    {
+      "start": 2079.76,
+      "text": "je prostě generované umělou inteligencí na první dobrou a hned vím, která by odkud vítr"
+    },
+    {
+      "start": 2085.92,
+      "text": "fouká. Tady je vidíš I některý historie úprav potom nebo I konkrétní tuoly, pokud tam"
+    },
+    {
+      "start": 2091.2798,
+      "text": "jsou zahrnutý do toho standardu, vygenerovala to tričko a tak dále. Zase je to o"
+    },
+    {
+      "start": 2095.955,
+      "text": "tom, že si tu fotku musí stáhnout a někam nahrát, ale jsou to dva kroky"
+    },
+    {
+      "start": 2100.595,
+      "text": "a když si nejsi fakt chystají, tak tohle to vždycky můžeš udělat. To bylo ideální"
+    },
+    {
+      "start": 2105.875,
+      "text": "tohle mít rovnou v tom prohlížeči. Ano, to je skákalo. Tak Facebook oni chtějí, abys"
+    },
+    {
+      "start": 2113.24,
+      "text": "označoval 10 content, tam na té whisky, jestli to AI genereted, ale"
+    },
+    {
+      "start": 2120.915,
+      "text": "mluvili jsme se o té soupeře, o tom, že Facebook chce generace AI Conent. Takže"
+    },
+    {
+      "start": 2126.835,
+      "text": "otázka, jestli spíš nezačít označovat jako lidský Conent. Obráceně. Obráceně. Já si myslím, že ta"
+    },
+    {
+      "start": 2133.795,
+      "text": "cesta je trošku jít obráceně. Když si podáš 90%, všeho obsahu do roku 2026 vygenerovaného"
+    },
+    {
+      "start": 2141.4502,
+      "text": "AI, tak proč byste ho označoval? Není lepší začít označovat to, co udělali lidi? Já"
+    },
+    {
+      "start": 2149.53,
+      "text": "jsem hodně přemýšlel, jaké ty nástroje jsem dám. Samozřejmě jejich trochu víc, ale vybrala jsem"
+    },
+    {
+      "start": 2153.795,
+      "text": "ty, které jsou nejuchopitelnější, abychom se tady nebavbrali v něčem extrémně složitým. A poslouchal jsem"
+    },
+    {
+      "start": 2159.075,
+      "text": "jeden podcast na tohle téma a vlastně oni asi existujou s vysokou mírou pravděpodobnosti pokročilejší"
+    },
+    {
+      "start": 2164.835,
+      "text": "nástroje, ale nejsou veřejný z logických důvodů, protože v momentě, kdy by se dostali na"
+    },
+    {
+      "start": 2169.12,
+      "text": "veřejnost, tak ty, kteří to chtějí zneužít a vytváří tenhle 10 obsah, tak by se"
+    },
+    {
+      "start": 2172.72,
+      "text": "z toho poučili a zase by šli o krok dál. Takže jako trochu škoda, že"
+    },
+    {
+      "start": 2177.6948,
+      "text": "některé věci se, I když z pochopiteli důvodu sofistikova dostávají běžným uživatelům do rukou, ale"
+    },
+    {
+      "start": 2182.655,
+      "text": "tohle je to minimum, co dneska můžete udělat a bohužel je to tak nějak všechno."
+    },
+    {
+      "start": 2186.575,
+      "text": "Já jsem nic lepšího nenašel. A mně se vlastně líbí o to, co si říkal"
+    },
+    {
+      "start": 2191.4548,
+      "text": "na začátku, že ti lidi nehledají jenom tu pravdu, nebo to, jestli to pravda je"
+    },
+    {
+      "start": 2197.7002,
+      "text": "nebo není, ale že to zapadá do nějakého rámce tak, jak vidí 10 svět. Já"
+    },
+    {
+      "start": 2201.3801,
+      "text": "jsem tady půjčelí 10 Sitád na závěr. Je to česká knížka, neznámá společnost, je to"
+    },
+    {
+      "start": 2205.965,
+      "text": "o české společnosti, vyšlo to v roce 2021 docela doporučuju. A je to prostě opravdu"
+    },
+    {
+      "start": 2211.965,
+      "text": "o tom, že lidé nehledají jenom pravdu, ale hledají především smysl. Takže jakmile ti to"
+    },
+    {
+      "start": 2216.845,
+      "text": "dává smysl, vypadá to do toho rámce, tak je ví svět. Hele co nevím popravdě."
+    },
+    {
+      "start": 2223.43,
+      "text": "Já sám, jak mám problém občas, s rezistencí na tyhle věci. Klasicky na Xku. Já"
+    },
+    {
+      "start": 2230.3098,
+      "text": "třeba vůbec na Xku nějak žádný Conent nesdílím, ale jenom ho konzumují, protože jsou tam"
+    },
+    {
+      "start": 2237.415,
+      "text": "zajímavé profily třeba z té války na Ukrajině, z blízko východu, že máš jako takové"
+    },
+    {
+      "start": 2243.495,
+      "text": "informace, rychlé té fronty nějaké zajímavosti, ale samozřejmě někdy už tam taky na tebe vyskakují"
+    },
+    {
+      "start": 2249.655,
+      "text": "věci, kterým by si chtěl věřit, ale ono to pravda vlastně není. Ta dezinformace zaprvé"
+    },
+    {
+      "start": 2257.4001,
+      "text": "už jede na druhé straně, takže I ty Ukrajinci s tím musejí pracovat, protože jinak"
+    },
+    {
+      "start": 2262.76,
+      "text": "je to semela, když nebudou nic dělat. Takže I tam jsou jako takové dezinformace, kteří"
+    },
+    {
+      "start": 2267.775,
+      "text": "glorifikují věci, které se ne vždycky úplně staly."
+    },
+    {
+      "start": 2272.2551,
+      "text": "Pak třeba ve chvíli, kdy ty naskočíš na nějakou vlnu, a já třeba řeším, zajímám"
+    },
+    {
+      "start": 2278.2,
+      "text": "se o 10 blízko východní konflikt v Izraeli a Palestině, tak samozřejmě tam zase naskakujou"
+    },
+    {
+      "start": 2286.04,
+      "text": "k tomu nějaká témata, takže my tam do toho skáčou různé Francie, Německo, UK, ty"
+    },
+    {
+      "start": 2294.715,
+      "text": "migranti výš a teď tam na mě jedou furt ty migranti. Přiznám jsem se to"
+    },
+    {
+      "start": 2298.955,
+      "text": "nikdy nezaklial."
+    },
+    {
+      "start": 2301.595,
+      "text": "A je tam. Pětkrát je to pravda, že si říkáš, to už je pak šílené"
+    },
+    {
+      "start": 2305.99,
+      "text": "a po šestý už je to třeba vymyšlený."
+    },
+    {
+      "start": 2310.63,
+      "text": "Ale to je strašně nebezpečné, víš to, že ty už pak začneš věřit všemu a"
+    },
+    {
+      "start": 2315.27,
+      "text": "najednou jseš rebit ho a říkáš si, jo, prostě Londýn hoří. A když tam přijedeš,"
+    },
+    {
+      "start": 2321.1948,
+      "text": "tak si říkal, no to, co fajn. Tady to multikulti nějak funguje."
+    },
+    {
+      "start": 2326.875,
+      "text": "Good, jo, je to tak. Občas to není jenom o těch nástroji, které myslím můžeš"
+    },
+    {
+      "start": 2331.115,
+      "text": "bránit a nějakým kritické vystoupit trochu a vystoupit z té své blb, což může být"
+    },
+    {
+      "start": 2335.19,
+      "text": "jako objektivně složité, což naprosto chápeme. Chci tam jet podívat se, no. Už se vám"
+    },
+    {
+      "start": 2339.19,
+      "text": "podívat. A bacha na to, no. Mám tady závěrečné citát od našeho tatíčka Masaryka."
+    },
+    {
+      "start": 2346.345,
+      "text": "Nejvěřte všemu. Jo, Masaryary. Takže bacha na to, teďka nám poslal záhrobí dokonce dopis. Věřte"
+    },
+    {
+      "start": 2353.065,
+      "text": "tomu nebo ne, I tohle tam bylo napsané. Takže tak. Dobrá, to je za mě"
+    },
+    {
+      "start": 2359.0,
+      "text": "všechno nebo za nás. Jo, z té lidi, super. Doufám, že to pomohlo. Naším posluchačům"
+    },
+    {
+      "start": 2363.96,
+      "text": "se trochu zorientovat nebo pomůže A určitě sledujte. Čeká nás ještě spousta zajímavých témat od"
+    },
+    {
+      "start": 2369.601,
+      "text": "AI avat až po další trendy v umělé inteligenci, takže se na vás těšíme zase"
+    },
+    {
+      "start": 2374.401,
+      "text": "příště. Ahoj."
+    }
+  ],
+  "analysis": {
+    "summary": "V podcastu se Zdeněk a Alex věnují tématu dezinformací a manipulací v oblasti umělé inteligence. Úvodem uvádějí statistiky ukazující, že velká část populace nerozumí pojmu deepfake a získává zprávy ze sociálních sítí, kde se falešné zprávy šíří rychleji než pravdivé. Dále diskutují o historických příkladech manipulací, jako byla rozhlasová hra Válka světů, a o současném masivním nárůstu AI generovaného obsahu. Věnují se technikám rozpoznávání falešných informací a nástrojům, které mohou pomoci v orientaci v digitálním prostoru, jako je Google Lens, TinEye a Fact Ninja. Závěrem zdůrazňují důležitost kritického myšlení a systémových opatření proti dezinformacím, přičemž citují Masarykovo heslo: 'Nevěřte všemu'.",
+    "highlights": [
+      {
+        "title": "Exploze AI obsahu: Jsme zahlceni syntetickou realitou?",
+        "perex": "Denně se generuje desítky milionů AI obrázků a odhaduje se, že do roku 2026 bude až 90 % online obsahu syntetických. Jak se s tímto množstvím falešných informací vyrovnáme?"
+      },
+      {
+        "title": "Deepfake politika: Hrozba pro volby a demokracii?",
+        "perex": "Autoři se zamýšlejí nad tím, proč politici a politické strany málo využívají deepfake videa k manipulaci s voliči. Zatímco se objevují podvodné nabídky investic zaštítěné známými jmény, potenciál pro cílené dezinformační kampaně je obrovský."
+      },
+      {
+        "title": "Kritické myšlení nestačí: Potřebujeme systémová řešení proti dezinformacím?",
+        "perex": "Podcast poukazuje na to, že individuální snaha o ověřování informací je nedostatečná. Je nutné, aby stát a platformy aktivně bojovaly proti šíření dezinformací, například zřízením specializovaných úřadů a blokováním škodlivého obsahu."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Úvod a statistiky o dezinformacích",
+        "start_time": 0.08
+      },
+      {
+        "title": "Historický kontext deepfakes",
+        "start_time": 112.64
+      },
+      {
+        "title": "Současný stav AI generovaného obsahu",
+        "start_time": 180.345
+      },
+      {
+        "title": "Proč Meta končí s ověřováním faktů",
+        "start_time": 348.625
+      },
+      {
+        "title": "Limity rozpoznávání AI obsahu",
+        "start_time": 642.63
+      },
+      {
+        "title": "Deepfake videa politiků",
+        "start_time": 727.795
+      },
+      {
+        "title": "Nástroje pro odhalování manipulací",
+        "start_time": 996.96
+      },
+      {
+        "title": "Google Lens a reverzní vyhledávání obrázků",
+        "start_time": 1183.465
+      },
+      {
+        "title": "TinEye a historie fotografií",
+        "start_time": 1374.765
+      },
+      {
+        "title": "Fact Ninja a analýza kontextu",
+        "start_time": 1575.2001
+      },
+      {
+        "title": "Verify a skóre nebezpečnosti stránek",
+        "start_time": 1758.9049
+      },
+      {
+        "title": "Content Credential Initiative (C2A)",
+        "start_time": 2019.375
+      },
+      {
+        "title": "Závěr a citát od Masaryka",
+        "start_time": 2201.3801
+      }
+    ],
+    "keywords": [
+      "dezinformace",
+      "manipulace",
+      "umělá inteligence",
+      "deepfake",
+      "sociální sítě",
+      "fake news",
+      "ověřování faktů",
+      "kritické myšlení",
+      "Google Lens",
+      "TinEye",
+      "Fact Ninja",
+      "Content Credentials",
+      "volby",
+      "AI generovaný obsah"
+    ],
+    "category_primary": "media",
+    "category_secondary": [
+      "politika"
+    ]
+  }
+}

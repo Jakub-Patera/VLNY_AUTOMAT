@@ -1,0 +1,1523 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "Žijeme v době halucinací, díky AI si každý může generovat veškeré své fantazie",
+  "filename": "021025_AI_5.D_full.mov",
+  "transcript": [
+    {
+      "start": 0.08,
+      "text": "Ahoj a vítejte u dalšího dílu podcastu Na 3 AI, který je součástí studia vlny."
+    },
+    {
+      "start": 6.16,
+      "text": "Všechny naše díly a spoustu dalšího super obsahu najdete na stránkách w.vl.cz a dneska se"
+    },
+    {
+      "start": 12.32,
+      "text": "společně s Alexem podíváme na téma videa a videoprodukce v době umělí inteligence. Tak Alexi,"
+    },
+    {
+      "start": 18.735,
+      "text": "ahoj. Ahoj. Tak jo, na tenhle díl jsem se hodně těšil. Těším se na to,"
+    },
+    {
+      "start": 24.575,
+      "text": "co jsi pro nás připravil. Tak možná to rovnou hele přehodím na tebe, Jestli dáš"
+    },
+    {
+      "start": 28.939999,
+      "text": "nějaký krátký uvést, že tohle je, jak se říká, tvoje hřiště. Dobře. Hele, já mám"
+    },
+    {
+      "start": 35.18,
+      "text": "takovou aktuální zkušenost,"
+    },
+    {
+      "start": 39.579998,
+      "text": "protože vyšla včera Sora, Sora dvojka. A já teda poděkuji ještě Davidu Grudlovi za to,"
+    },
+    {
+      "start": 46.795002,
+      "text": "že mi poslal kód, protože je to zatím na kód a jestli ty kódy vydrží"
+    },
+    {
+      "start": 53.035,
+      "text": "ještě do uvedení tohohle dílu, tak kdo nám třeba napíše na Facebook nebo LinkedIn, tak"
+    },
+    {
+      "start": 60.92,
+      "text": "zkusíme pár kodíku rozdat, co říká, jezdenku, to už šlo. Trošku namotivovat diváky, že něco"
+    },
+    {
+      "start": 66.6,
+      "text": "dostanou od nás. A podle mě to už je čistá halucinace. Jako to video. Spousta"
+    },
+    {
+      "start": 76.795,
+      "text": "takových těch socilogů a filozofů říká, že jsme v takové době postfaktický A já si"
+    },
+    {
+      "start": 82.8,
+      "text": "myslím, že je to fakt doba halucinací. Já jsem se ještě předtím koukal, zítra máme"
+    },
+    {
+      "start": 87.84,
+      "text": "volby. Vy už budete vědět, jak volby dopadly, ale já jsem se včera koukal nějakou"
+    },
+    {
+      "start": 92.72,
+      "text": "debatu. A to mi fakt přišla už taky dost halucinace. A jste se kou kouknout"
+    },
+    {
+      "start": 98.315,
+      "text": "ty komentáře, které psali ty diváci nebo ty sledující pod ty videa na sociálních sítí,"
+    },
+    {
+      "start": 105.955,
+      "text": "tak to byla čistá halucinace. Takže do toho zcela zapadá halucinující sora 2 od OpenAI"
+    },
+    {
+      "start": 113.86,
+      "text": "a OpenAI"
+    },
+    {
+      "start": 116.82,
+      "text": "pro nás má něco, co je vlastně sociální síň. Říčí, tak dobrý den. Řicky průkaz,"
+    },
+    {
+      "start": 122.5,
+      "text": "doklady od vozidla a zelenou kartu, prosím, alo, to tak, Harry, sorry, zas tak čule."
+    },
+    {
+      "start": 129.425,
+      "text": "Může tam generovat takovéhle halucinace. Je to fakt spíš čistě jako jako fan a je"
+    },
+    {
+      "start": 135.905,
+      "text": "to v podstatě sociální síť. Já si myslím, že to má obrovský potenciál. Já ukážu"
+    },
+    {
+      "start": 140.545,
+      "text": "teď, nech to, jak to vypadá. Máte tady takový stream. A mám. Výborný."
+    },
+    {
+      "start": 147.47,
+      "text": "David brulo."
+    },
+    {
+      "start": 156.735,
+      "text": "Takže prostě máte stream videí, AI videí a"
+    },
+    {
+      "start": 162.735,
+      "text": "můžete je remxovat. Ty si můžeš inspirovat s tím promptem. Můžeš generovat vlastník podle vlastního"
+    },
+    {
+      "start": 171.17,
+      "text": "promptu a můžeš tam dokonce nahrát svoji tvář, jako to udělal tady David brudalo."
+    },
+    {
+      "start": 182.80501,
+      "text": "Ale k tomu potřebuješ účet na americkým App Storu. Bez toho, to nezískáš tu aplikaci."
+    },
+    {
+      "start": 192.325,
+      "text": "Já jsem tady připojený přes VPNUK, proto to funguje, zatím v Evropě to dostupné není."
+    },
+    {
+      "start": 197.86,
+      "text": "Je to teda na tu pozvánku, jak jsem říkal, ale Davide, jak tady má tu"
+    },
+    {
+      "start": 202.73999,
+      "text": "aplikaci. Má 10 americký App Sre, takže si to stáhnout tu aplikaci a nahrál tam"
+    },
+    {
+      "start": 206.9,
+      "text": "svůj obličej. A jako vlastně můžeš remixovat úplně tu realitu takhle jako halucina. Já tady"
+    },
+    {
+      "start": 215.065,
+      "text": "můžu ukázat něco jsem si sám vygeneroval."
+    },
+    {
+      "start": 219.545,
+      "text": "Samozřejmě jsem si hrál tady s Davítkem Grudlem. Jo, to je jsem Alman. A sama"
+    },
+    {
+      "start": 225.81999,
+      "text": "Altmanem a tady spolu tancuji. Ono to možná trošku se bude sekatlit tý VNC."
+    },
+    {
+      "start": 234.86,
+      "text": "Vždycky než se to načte, ale prostě můžeš tam dělat takový ptákoviny. Má to docela"
+    },
+    {
+      "start": 240.635,
+      "text": "pokročilou fyziku."
+    },
+    {
+      "start": 243.915,
+      "text": "Pak dáme special do toho. 10 zakladatel Envidia, jen sen Juank, vlastně to říkal asi"
+    },
+    {
+      "start": 252.13,
+      "text": "před půl rokem, že budoucnost těch video modelů je právě ve fyzice a myslím si,"
+    },
+    {
+      "start": 257.89,
+      "text": "že tady na tom zapracovali, že to není třeba tak hezký, jako to, co leze"
+    },
+    {
+      "start": 262.45,
+      "text": "z VIA, ale tlačej na konzistenci, že opravdu udržíš tu tvář plus tu fyziku, že"
+    },
+    {
+      "start": 268.725,
+      "text": "se tam různě nelítají ty ruce nohy, že to vypadá, že když skáčou do tancuju,"
+    },
+    {
+      "start": 273.845,
+      "text": "takže vypadají, že opravdu tancuju. Takže to je úplně žhavá novinkám a myslím si, že"
+    },
+    {
+      "start": 279.13,
+      "text": "to bude teda mít účet dopad na společnost, protože najednou si každý může generovat nějaké"
+    },
+    {
+      "start": 286.41,
+      "text": "svoje představy, svoje fantazie. Takže ty tam se propojíš normálně s uživateli a ostatníma. Jo"
+    },
+    {
+      "start": 292.92502,
+      "text": "jo, 10 feedback, který jsme viděli vlastně, protože máš v přátelích Davida, tak tam máš"
+    },
+    {
+      "start": 298.36502,
+      "text": "hodně věci od něj. Já ho tady takhle můžu taknout a napsat, že David den"
+    },
+    {
+      "start": 303.885,
+      "text": "Syn."
+    },
+    {
+      "start": 306.16998,
+      "text": "A on prostě mi to vygeneruje video, kde David tancuje. Stejně jsem tady takhle otahoval"
+    },
+    {
+      "start": 312.09,
+      "text": "sama altman. Je jo, takhle ty dobrou bože. Fakt je to sociální síť. To není"
+    },
+    {
+      "start": 318.16998,
+      "text": "jenom nějaký generátor. Je potřeba říct, že doteď jsme měli jenom generátory videí před tím"
+    },
+    {
+      "start": 324.175,
+      "text": "obrázků. Některý ty generátory obrázku se změnily na generátory videí. Ale tohle je poprvý, co"
+    },
+    {
+      "start": 330.97498,
+      "text": "z toho někdo udělal sociální síť a myslím si, že to dává absolutně smysl. Protože"
+    },
+    {
+      "start": 335.87,
+      "text": "stejně na tom Facebooku nebo na tom instagramu už těch halucinací je tolik, že je"
+    },
+    {
+      "start": 340.50998,
+      "text": "jedno, jestli to generuje AI nebo lidi. A tady oni se tím netajst. Podle mě"
+    },
+    {
+      "start": 346.99,
+      "text": "přesně co se bude dít je, že lidi budou generovat obsah na soupeře a sdílet"
+    },
+    {
+      "start": 352.135,
+      "text": "ho na Facebooku. Takže podle mě teď v Metě si takhle tahy za vlasy a"
+    },
+    {
+      "start": 358.215,
+      "text": "říkají Hele, rychle musí je spustit něco svého. Nevím přišli o data. No navíc oni"
+    },
+    {
+      "start": 365.255,
+      "text": "teď trénuju na datech uživatelů byl si neudělá od aut, tak všechny jeho data dosavadní"
+    },
+    {
+      "start": 371.52,
+      "text": "na Facebooku byly využitjí trénování právě takového modelu."
+    },
+    {
+      "start": 376.88,
+      "text": "Děkuji, že jsme to poslal tenkrát. Tak by mě to minule vlastně a to v"
+    },
+    {
+      "start": 380.96,
+      "text": "tom jsem. Takže tohle je za mě velká věc. Trošku mi to překopalo to, o"
+    },
+    {
+      "start": 387.965,
+      "text": "čem jsme se jich chtěli I bavit. Říkal jsem si, že to je nám rovnou"
+    },
+    {
+      "start": 391.08502,
+      "text": "do úvodu, protože prostě takový Gum changegere, že by to diváci měli vidět a vidět,"
+    },
+    {
+      "start": 398.09998,
+      "text": "protože to má I nějaký jiný kontext než jenom to generování videa. Doteď, že ho"
+    },
+    {
+      "start": 405.22,
+      "text": "ty videa vypadaly třeba takhle. Tady se nějaké kočky."
+    },
+    {
+      "start": 413.955,
+      "text": "Soreo"
+    },
+    {
+      "start": 416.46167,
+      "text": "Metal."
+    },
+    {
+      "start": 418.96832,
+      "text": "Nebo"
+    },
+    {
+      "start": 421.475,
+      "text": "Trum jako raptilián."
+    },
+    {
+      "start": 425.53998,
+      "text": "Ale nikoho nenapadlo z toho udělá sociální síť. Tohle hodně skery teda."
+    },
+    {
+      "start": 431.62,
+      "text": "Ok, tak díkalx, jeden si hezky. Tak to vypadá ta appka, jestli máte americký App"
+    },
+    {
+      "start": 436.5,
+      "text": "store, tak si to můžete stáhnout a můžete se tam nahrát. Samozřejmě, jako je to"
+    },
+    {
+      "start": 441.48502,
+      "text": "zase o těch datech. Ve chvíli, jak to jednou nasypete svoji tvář, všechny déle data"
+    },
+    {
+      "start": 447.48502,
+      "text": "a Open AI. Čím se vůle boží sama od Mana."
+    },
+    {
+      "start": 453.28998,
+      "text": "Určitě to jeden z důvodů, protože potřebují víc trénovacích dat, takže uživatelé mi dají sami."
+    },
+    {
+      "start": 459.13,
+      "text": "To je taková novinka na začátek a pak bych vás určitě všechny chtěl pozvat na"
+    },
+    {
+      "start": 465.21,
+      "text": "náš filmový festival AI filmu. Je to mezinárodní filmový festival AI filmu, který tento rok"
+    },
+    {
+      "start": 473.805,
+      "text": "pořádáme už třetí ročník a bude to ve slovanském domě. V prosinci víme za boom"
+    },
+    {
+      "start": 479.805,
+      "text": "přesný 13. 13. 13.12. Sobota. Sobota. A budeme tam promítat to nejlepší z AI filmu"
+    },
+    {
+      "start": 487.19,
+      "text": "a uvidíte, že se to už začíná hodně blížit těm haluovickým bijákům. Já tady mám"
+    },
+    {
+      "start": 493.43,
+      "text": "jednu ukázku za všechny toho, co jsem v poslední době viděl. Doufám, že se nám"
+    },
+    {
+      "start": 497.365,
+      "text": "tam něco takového přihlásí. A to vypadá takhle."
+    },
+    {
+      "start": 518.18,
+      "text": "Od jste s vámi? Úh, ta ona nezetřit."
+    },
+    {
+      "start": 552.50494,
+      "text": "To je to. Už jsme doma vooger. Jo, jo, to jsou ty disky, co jsou"
+    },
+    {
+      "start": 555.70496,
+      "text": "na voogeru, takže říkal dva, dvě jsou, že jo. A dáme zase odkaz na video,"
+    },
+    {
+      "start": 562.54,
+      "text": "Můžete si, můžete jsem film dokoukat, je krátký, má výborný web a skvělou ponštu. Což"
+    },
+    {
+      "start": 569.33997,
+      "text": "mimochodem je 10 důvod, proč to tenhle rok máme v synem City City, protože už"
+    },
+    {
+      "start": 574.06,
+      "text": "se na to dá fakt koukat. Nebo teď si 10 první ročník. No a to"
+    },
+    {
+      "start": 577.625,
+      "text": "je blízalo, že jo, to je šílený, jako je halucinogenní úplně záběry. A tohle už"
+    },
+    {
+      "start": 583.78503,
+      "text": "je prostě připravený pro velké plátno. No možná se pojďme podívat, jak to vlastně celé"
+    },
+    {
+      "start": 588.825,
+      "text": "začínalo. I my jsme prošli tím learning bay doing, protože na začátku nikdo vám neřekl,"
+    },
+    {
+      "start": 595.88,
+      "text": "jak to používá. Ale vlastně první video, které jsme třeba dělali, tak jsme ho dělali"
+    },
+    {
+      "start": 601.95996,
+      "text": "tak, že jsme to natočili s reálnými lidma. Natočili jsme prostě video s reálnými lidma"
+    },
+    {
+      "start": 607.085,
+      "text": "a potom jsme ho rozdělili na snímky. Každý, nevím, jestli to všichni diváci vědí, ale"
+    },
+    {
+      "start": 612.605,
+      "text": "I video jsou jenom snímky obrázky poskládaný za sebe. My jsme každý 10 obrázek jeden"
+    },
+    {
+      "start": 619.805,
+      "text": "za druhým prohnali a tenkrát nástrojem, který se jmenuje Stable Diffusion, dodneška ho používáme."
+    },
+    {
+      "start": 627.94,
+      "text": "Dali jsme mu nějakou stylizaci, že jsme ho trošku přetransformovali, ale mělo to takové nevýhody,"
+    },
+    {
+      "start": 633.94,
+      "text": "že to nebylo schopný udržet podobu těch lidí. Takže když si vygeneroval jeden 10 snímek,"
+    },
+    {
+      "start": 640.525,
+      "text": "tak všichni ty lidi na tom snímku vypadaly jako jeden člověk. Takže je ve chvíli,"
+    },
+    {
+      "start": 645.645,
+      "text": "kdy tam bylo víc lidí, tak tys musel 10 snímek vygenerovat tolikrát, kolik tam bylo"
+    },
+    {
+      "start": 651.31,
+      "text": "v těch lidí, což je tady třeba dobře vidět na těch obrázkách, který vám sdílel"
+    },
+    {
+      "start": 655.94995,
+      "text": "v prezentaci. No a ve finále to vypadalo takhle. To už je opravdu, jo, ne"
+    },
+    {
+      "start": 661.70996,
+      "text": "tohle je vlastně ještě nástroj. Pardon, teď jsem skočil. Tohle je nástroj, ve kterém se"
+    },
+    {
+      "start": 666.345,
+      "text": "to dělali. To je ta Stable Diffusion a to jenom pro představu, jak složité je"
+    },
+    {
+      "start": 670.26495,
+      "text": "to nastavit. Jsou tam nějaké houbkové mapy, kontrolnety a tohle všechno běží za každým tím"
+    },
+    {
+      "start": 676.665,
+      "text": "AI generátorem v obrázku, aby to něco vygeneroval, tak se všechny tyhle parametry víceméně musí"
+    },
+    {
+      "start": 682.48004,
+      "text": "nastavit. A právě v tom Stable difion, tam si s tím můžeš hrát jako uživatel,"
+    },
+    {
+      "start": 688.64,
+      "text": "vyzkoušet si, jak to celé vlastně vlastně funguje. A takhle vypadal potom 10 výsledek."
+    },
+    {
+      "start": 696.795,
+      "text": "Hop,"
+    },
+    {
+      "start": 699.39496,
+      "text": "ne, nevypadal."
+    },
+    {
+      "start": 702.915,
+      "text": "Načte se nám to."
+    },
+    {
+      "start": 706.88,
+      "text": "Tak se nám to je načte. Takže podívám o to pan pustí. Nevadí. Dáme odkaz."
+    },
+    {
+      "start": 711.68005,
+      "text": "Co z toho všeho plyne? Za mě je jedna důležitá věc a to, že CG,"
+    },
+    {
+      "start": 716.48004,
+      "text": "což je takové to klasické 3Dčko, je prostě mrtvý. Že Ty jsi schopný vlastně většinou"
+    },
+    {
+      "start": 723.425,
+      "text": "těch 3D věcí udělat dneska výrazně rychleji a jednodušejijc pomocí Ai. Existují už různé modely,"
+    },
+    {
+      "start": 732.865,
+      "text": "které se zaměřjou čistě na 3D, anebo v těch videích dělají takový hloubkový mapy a"
+    },
+    {
+      "start": 739.43,
+      "text": "ukážeme si, ale já tady ještě ukážu takovou ukázku toho, co jsme dělali třeba interně."
+    },
+    {
+      "start": 745.11,
+      "text": "A jak to může vypadat to video? Tohle je video pro jednoho slovenského klienta."
+    },
+    {
+      "start": 751.575,
+      "text": "Per tabletka, online lékař s Exprere doporučení už od 4 hodin a víc jako 500"
+    },
+    {
+      "start": 757.735,
+      "text": "textový daňnými města. Absolutní víceřený kvalitu Sobbroku 20 °C. Tak a tohle bychom chtěli dělat"
+    },
+    {
+      "start": 765.19,
+      "text": "3Dčkem, tak to musíš udělat 10 model, musíš mu dát nějaký textury, musíš ho nějak"
+    },
+    {
+      "start": 772.23,
+      "text": "rozpohybová. Často 10 model má mít nějakou kostru, jíž jako potom to musíš verendrova."
+    },
+    {
+      "start": 780.28503,
+      "text": "Měsíc práce. Měsíc práce žádná míra, ale když ty si nageneduješ ty obrázky, 10 vizuální"
+    },
+    {
+      "start": 787.885,
+      "text": "styl a pak rozpoovala váš ty obrázky, který ses vygeneroval předtím, tak tohle celý můžeš"
+    },
+    {
+      "start": 795.20996,
+      "text": "obejít a 10 výsledek je víceméně velmi podobný."
+    },
+    {
+      "start": 799.85,
+      "text": "Takže opravdu si myslím, že u těchto jednoduchých věcí Sínilo"
+    },
+    {
+      "start": 806.805,
+      "text": "určitě samozřejmě u nějakých haluckých věcí nebo někde, kde to potřebuješ při stavbě baráku. Tam"
+    },
+    {
+      "start": 812.085,
+      "text": "samozřejmě potřebuješ mít 10 vektorový model. Tak tam to furt jako bude fungovat, ale v"
+    },
+    {
+      "start": 820.085,
+      "text": "tom marketingu"
+    },
+    {
+      "start": 822.55,
+      "text": "je prostě má v CGA končí. Navíc obrovský tlak na to ty věci generovat rychle"
+    },
+    {
+      "start": 830.23,
+      "text": "dneska. Vaše dioda. A to přesně ukazuje 10 nástroj sora, dvě, kde já to ještě"
+    },
+    {
+      "start": 837.615,
+      "text": "možná ukážu. To je jako guod point, že když jste se tady podíváš té soře"
+    },
+    {
+      "start": 842.935,
+      "text": "do toho streamu, tak tady je. A teď si tady prostě vybereš nějaké video."
+    },
+    {
+      "start": 852.32,
+      "text": "Tak ty ho můžeš vlastně removat. 10 tom byl Víťa u těch videí s tím"
+    },
+    {
+      "start": 858.39996,
+      "text": "Samem Altmanem."
+    },
+    {
+      "start": 860.745,
+      "text": "Sam Altman."
+    },
+    {
+      "start": 863.385,
+      "text": "Jde ho máma."
+    },
+    {
+      "start": 865.945,
+      "text": "To je skáče, že 10 David Grudl. On to úplně zahltil. Tady ale, Sam Altman."
+    },
+    {
+      "start": 871.065,
+      "text": "Tak tady vidíš vpravo, vidíš ty remxy, takže ty se můžeš koukat I na nějaké"
+    },
+    {
+      "start": 876.05005,
+      "text": "ty remxy zpětně. To znamená, aby jedno video si použil milionkrát to samé, tak tohle"
+    },
+    {
+      "start": 885.17004,
+      "text": "přináší jako nový koncept, že ty vlastně každý si to video může upravit podle sebe,"
+    },
+    {
+      "start": 890.205,
+      "text": "udělat si vlastní varianty toho videa. A to si myslím, že je obecně budoucnost toho"
+    },
+    {
+      "start": 896.125,
+      "text": "videa, víš se, že už nebudeme všichni koukat na stejný videa, ale všechny budou personalizovaný."
+    },
+    {
+      "start": 900.925,
+      "text": "Každý si udělá podle sebe. A to ta sora přenáší. Takže I proto nedává smysl"
+    },
+    {
+      "start": 907.44,
+      "text": "nad tím trávit čas. Ty potřebuješ 10 Conten hrozně rychle bouchá. Tady jsem ještě chtěl"
+    },
+    {
+      "start": 913.44,
+      "text": "ukázat tenhle zajímavý projekt."
+    },
+    {
+      "start": 918.97504,
+      "text": "Což je takový AI generátor video, který umí vlastně vytvořit 10 virtuální prostor. Není to"
+    },
+    {
+      "start": 928.175,
+      "text": "úplně 3D. Ono to vidíš pracuje s takovýmma hloubkovýma mapama. Je to něco nového, je"
+    },
+    {
+      "start": 935.48004,
+      "text": "to jenom zatím v testovacím prostředí, ale nevypadá to vůbec zle. Myslím si, že to"
+    },
+    {
+      "start": 941.88,
+      "text": "má obrovský potenciál."
+    },
+    {
+      "start": 946.965,
+      "text": "No a pak co jsou schopní jako uživatelé dělat s těmi videama. Tady mám sice"
+    },
+    {
+      "start": 952.085,
+      "text": "jenom blbí kvalitě, ale nějaký uživatel udělal reklamu na Porše. A vypadá to prostě skvěle."
+    },
+    {
+      "start": 960.57996,
+      "text": "Když se jde o 10 White, o ty emoce."
+    },
+    {
+      "start": 965.69995,
+      "text": "To už prostě nepozná, že to je 3Dčko. Ta kvalita tady je mizer, já jsem"
+    },
+    {
+      "start": 970.42,
+      "text": "to v lepší nenašel."
+    },
+    {
+      "start": 975.695,
+      "text": "Tak jo, to je naprosto merozeznatelní. No a tak možná ještě ukážu ty naše opice."
+    },
+    {
+      "start": 980.655,
+      "text": "To by měli diváci vidět, protože ty jsou skvělé a už to taky do sed"
+    },
+    {
+      "start": 986.43,
+      "text": "má nějaký, kolik je to 4 pět."
+    },
+    {
+      "start": 992.75,
+      "text": "Přesně, tolik můžete ušetřit na epojištění.cz, když si srovnáte na Vídni pojištění auta."
+    },
+    {
+      "start": 1001.855,
+      "text": "Jak?"
+    },
+    {
+      "start": 1004.89496,
+      "text": "Takhle, na epojištění.cz si během jedné minuty srovnáte nabídky pojišť. Zadáte v ArD a hned"
+    },
+    {
+      "start": 1011.935,
+      "text": "vidíte, kolik peněz si můžete nasbírat vy. Srovnávejte chytře na iPodnikštej a navíc z karáncí"
+    },
+    {
+      "start": 1018.57996,
+      "text": "nejnižší ceny."
+    },
+    {
+      "start": 1021.45996,
+      "text": "Tak ono to vypadá jednoduše a on to tak jednoduché, jako zase není. My jsme"
+    },
+    {
+      "start": 1027.5449,
+      "text": "teď byli u jednoho klienta, on říká, hele, já jsem si zkoušel něco generová a"
+    },
+    {
+      "start": 1033.625,
+      "text": "úplně mi to nešlo, protože to, co jsme si říkali v té grafice, že generovat,"
+    },
+    {
+      "start": 1038.4249,
+      "text": "generovat, generovat, tak to samé platí I u toho videa. Prostě napoprvé ti málo, co"
+    },
+    {
+      "start": 1043.8601,
+      "text": "vyjde. Já tady ukážu rovnou přeskočím k nějakým těm nástrojům, který to dělají. Možná začnu"
+    },
+    {
+      "start": 1051.3,
+      "text": "nástrojem, který se jmenuje LTE studio. Ne oblíbený, ano. A LTE studio vlastně vzalo celý"
+    },
+    {
+      "start": 1059.8451,
+      "text": "10 proces tvorby jakéhokoliv video obsahu, ať je to videoklip nebo je to televizní spot"
+    },
+    {
+      "start": 1066.005,
+      "text": "nebo je to nějaký krátký film. A umožní vám prostě napsat tady scénář, rozepsat jednotlivé"
+    },
+    {
+      "start": 1073.54,
+      "text": "scény a je tam takový hezký průvodce. A když vás to tím provede, tak vám"
+    },
+    {
+      "start": 1078.5801,
+      "text": "to vygeneruje takovýhle storyboard, kde máte okýnko za okýnkem. A já jsem teda chtěl vám"
+    },
+    {
+      "start": 1085.865,
+      "text": "udělat hezký story a celý video."
+    },
+    {
+      "start": 1091.3049,
+      "text": "Ze snu, který se mi dneska v noci zdál. Zdá se o úplně příšerný sen."
+    },
+    {
+      "start": 1096.29,
+      "text": "A součástí toho snu, hele a tady mi to vygeneroval I tu zbraň. Takže aha."
+    },
+    {
+      "start": 1105.25,
+      "text": "A prostě jsem v tom snu a udělali něco hrozného."
+    },
+    {
+      "start": 1115.145,
+      "text": "Přemýšlím, jestli to tady bude."
+    },
+    {
+      "start": 1118.905,
+      "text": "Ty tady máš vlastně takhle rozpracované na jednotlivé scény a z toho můžeš generovat video."
+    },
+    {
+      "start": 1126.2,
+      "text": "Můžeš si to různě upravovat, můžeš si tady upravovat 10 text, můžeš z toho generovat"
+    },
+    {
+      "start": 1131.5599,
+      "text": "video, můžeš tady přidávat I nějaké emoce u toho. Na defenneš si postavit, to ji"
+    },
+    {
+      "start": 1136.855,
+      "text": "pan můžeš označit, to stojí to záb. Tady mám vlastně 10 cast. Tady mám, že"
+    },
+    {
+      "start": 1141.735,
+      "text": "tady mám nějakého chlápka, mám tady nějaký dítě, nakastované a pak z toho vlastně vygeneruješ"
+    },
+    {
+      "start": 1149.4149,
+      "text": "tady"
+    },
+    {
+      "start": 1151.4701,
+      "text": "takový Pitdek. Takže už mi došli kredity, ale myslím si, že to je můžeš ještě"
+    },
+    {
+      "start": 1156.91,
+      "text": "podívat na takovéhle přeview, kdy ti z toho pustí."
+    },
+    {
+      "start": 1163.9501,
+      "text": "No, tady je mi to podle mě. Tak tady. Jo jo. Pro každý 10 záběr"
+    },
+    {
+      "start": 1170.645,
+      "text": "má náhledovou sekvenci, že jo. A tady k léto staticky a ty to můžeš samozřejmě"
+    },
+    {
+      "start": 1175.925,
+      "text": "I rozpohybovat. Tak ale nárořně tam pálíš ty kredity, jako strašně tam pálíš ty kredity."
+    },
+    {
+      "start": 1182.76,
+      "text": "Takže podle mě je tady došli kredit a"
+    },
+    {
+      "start": 1188.88,
+      "text": "nemá to úplně 10 nejlepší video model v sobě. Jsou tady lepší. Na druhou stranu"
+    },
+    {
+      "start": 1195.12,
+      "text": "ještě u toho LTE studia. Jedna funkce, kterou já to mám strašně rád, že v"
+    },
+    {
+      "start": 1199.405,
+      "text": "momentě kdy ty nejsi spokojenej s tím výstupem toho difusního modelu nebo toho video modelu,"
+    },
+    {
+      "start": 1204.8451,
+      "text": "tak než abyste se pořád trápil a zkoušel po tisící přegenerovat přesně 10 samý úhel"
+    },
+    {
+      "start": 1209.2451,
+      "text": "otočení hlavy, uspáttí se do kamery nebo cokoli. To můžeš natočit sám pomocí lepky a"
+    },
+    {
+      "start": 1214.66,
+      "text": "pak si to nechat prohnat tím difúzní modelem a ono ti to zakompon do té"
+    },
+    {
+      "start": 1217.9401,
+      "text": "stylizace, kterou tam až předdefinovanou. Takže si to případně můžeš I nahrát, jo, když se"
+    },
+    {
+      "start": 1222.18,
+      "text": "vlastně Hele, prostě nepochopil mě to, takhle to má vypadat. Hele to je dobře, že"
+    },
+    {
+      "start": 1227.665,
+      "text": "to zmiňuješ, protože to je 10 nejčastější use case, jak s tím pracovat, že použiješ"
+    },
+    {
+      "start": 1233.185,
+      "text": "nějakou fotku reálnou a tu nějak přetransformuje do nějakého pohybu, anebo svoje video a to"
+    },
+    {
+      "start": 1239.185,
+      "text": "přetransfor"
+    },
+    {
+      "start": 1241.25,
+      "text": "do nějakého pohybu. Já možná ukážu nástroj, který se jmenuje Kra. My už jsme ho"
+    },
+    {
+      "start": 1245.9701,
+      "text": "tady zmiňovali. V těch obrázkách nebo v té grafice. A tady máš možnost generovat video."
+    },
+    {
+      "start": 1254.3251,
+      "text": "A já jsem tady zkoušel generovat v různých modelech. Tady mám SedenSta výhoda toho té"
+    },
+    {
+      "start": 1261.605,
+      "text": "kraji je, že ty se jim můžeš vybrat, že je to vlastně jako agregátor těch"
+    },
+    {
+      "start": 1265.765,
+      "text": "modelů, že nemusíš být přihlášených v 10 různých aplikacích, ale máš jednu, takže tady máš"
+    },
+    {
+      "start": 1271.43,
+      "text": "ty čínský van 5. Klinky, tak je čínský, Houlio je čínský, Seeddens je čínský. Pak"
+    },
+    {
+      "start": 1279.91,
+      "text": "je tady Či činění v těch modek docela do toho šlapu. Jenom podle toho výš."
+    },
+    {
+      "start": 1284.375,
+      "text": "No šlapu a nejsou být špatné. Problém může být s ně autorským prá práva. A"
+    },
+    {
+      "start": 1289.415,
+      "text": "vypadá to, že chat jsem někdo článek, že vlastně Grebnuli celý Netflix. Nevím, který už"
+    },
+    {
+      "start": 1296.215,
+      "text": "v těch modelů to byl a myslím, že to bylo nějakého toho Huli jo a"
+    },
+    {
+      "start": 1301.97,
+      "text": "že tam vlastně dat trénovali na těch Netflixu bez toho, aby se Koulttali. No jasně,"
+    },
+    {
+      "start": 1307.97,
+      "text": "tak můžeš se soudit s někým v Číně. Pak je tady VO3C. To je Google."
+    },
+    {
+      "start": 1312.9149,
+      "text": "To je Google. 10 je asi podle mě pořád nejlepší. A pak je tady Pica,"
+    },
+    {
+      "start": 1318.595,
+      "text": "runway. 10 byl jeden z těch prvních a teď trošku jim dochází dech. Ack link."
+    },
+    {
+      "start": 1324.53,
+      "text": "No a pak jsou ještě další, ukážeme si. No ale můžeme se podívat, jak vypadá,"
+    },
+    {
+      "start": 1329.41,
+      "text": "když chceš potká se psama. To je takový oblíbená věc na sociálních sítích. Tady 10"
+    },
+    {
+      "start": 1336.4501,
+      "text": "Síden, co je 10 čínskej, 10 to moc nedal. Ale pojďme se podívat, co s"
+    },
+    {
+      "start": 1341.0549,
+      "text": "tím, co s tím udělá, jak to vypadá ve VU. Hele víte, proč lidé schovávají"
+    },
+    {
+      "start": 1346.255,
+      "text": "naše hračky pod gauč? Protože je to jediný způsob, jak nás přiměje k úklidu domácnosti."
+    },
+    {
+      "start": 1352.28,
+      "text": "Hele, víte, proč lidé schovávají naše hračky pod? Hele, proč to děláš Alexi? Když je"
+    },
+    {
+      "start": 1357.7201,
+      "text": "točíme podcast, podle mě říkala, že nahradíme hlas. Tak jak je to vědomsi, což je"
+    },
+    {
+      "start": 1364.68,
+      "text": "dobrý. Ano, další podcast bude jenom se psama. Dnes se do toho učíme definitivnětivně. Tady"
+    },
+    {
+      "start": 1371.4249,
+      "text": "jsem zkoušel, tohle je link, tak se můžeme podívat, ale link už neumí zvuk. Vlastně"
+    },
+    {
+      "start": 1377.9049,
+      "text": "to je otázka posledních pár měsíců, že ty modely umějí I zvuk generovat. S tím"
+    },
+    {
+      "start": 1383.06,
+      "text": "přišlo hhel a 10"
+    },
+    {
+      "start": 1386.9,
+      "text": "sídens a ty ostatní to neumí. No a tady jsem zkoušel přesně udělat to, o"
+    },
+    {
+      "start": 1392.66,
+      "text": "čem jste se bavili, že jsem vezmu nějaký start frame. Tohleto je seš z našeho"
+    },
+    {
+      "start": 1398.635,
+      "text": "minulého podcastu a dal jsem tam en frame nějaký příšery, takže jsem tě transformoval v"
+    },
+    {
+      "start": 1405.755,
+      "text": "takového bahního muže."
+    },
+    {
+      "start": 1410.4401,
+      "text": "A to jsem zkoušel v tom Sedenance. A tady veveo, to jsem ještě neviděl."
+    },
+    {
+      "start": 1428.385,
+      "text": "Nejde 10 enff frame, takže tady na hře, určitě tady někdy bude vidět. Tady je"
+    },
+    {
+      "start": 1435.265,
+      "text": "start frame a enff frame. A u toho vlna to nejde, takže u toho Sídenců"
+    },
+    {
+      "start": 1440.74,
+      "text": "to jde, tak počkej, tady si vybereš takhle 10 Síden z Pro a tady nahraješ"
+    },
+    {
+      "start": 1446.66,
+      "text": "10 snímek a teď nevím, kde jsem ti tady stahoval někde takhle. Pak se tam"
+    },
+    {
+      "start": 1452.6917,
+      "text": "dám 10 en frame a 10 se mě někde na ploše."
+    },
+    {
+      "start": 1458.025,
+      "text": "Čekat tady. Jo, to je statiky prostě. No. No, konec, prompt a jedeš. No a"
+    },
+    {
+      "start": 1465.53,
+      "text": "prostě řekneš transformform a on to propojí. Takže to je takový úplně nejjednodušší"
+    },
+    {
+      "start": 1473.13,
+      "text": "věc, jak s tím pracovat."
+    },
+    {
+      "start": 1476.7301,
+      "text": "A s tím podle mě právě přišel nějaký 10 link před časem, ale umí to"
+    },
+    {
+      "start": 1483.8049,
+      "text": "I můj oblíbený nástroj, který se jmenuje Mydgejourney. My jsme se taky ukazovali minule v"
+    },
+    {
+      "start": 1492.125,
+      "text": "té grafice, takže tady jsem Midjourney zkoušel to samé a zase není tam zvuk a"
+    },
+    {
+      "start": 1499.22,
+      "text": "trošku líp pracoval s tím baheňákem a nezlát tu transformaci vůbec. Není cílem to udělal"
+    },
+    {
+      "start": 1504.8999,
+      "text": "blik. Tak nevím, ale třeba u U. Tady u toho mi to, tady u toho"
+    },
+    {
+      "start": 1515.115,
+      "text": "to dál, tak jsem mu dal zase jeden startovací obrázek"
+    },
+    {
+      "start": 1521.035,
+      "text": "a en frame a tam to takhle vypadá 10 en frame. Nevím, teď se tady"
+    },
+    {
+      "start": 1527.53,
+      "text": "nějak klikám."
+    },
+    {
+      "start": 1530.3301,
+      "text": "Takže tady to funguje u tohohle trošku líp, ale zase je to u těch generací."
+    },
+    {
+      "start": 1535.01,
+      "text": "Asi bych to stokrát vygeneroval, tak z toho něco bude použitelné."
+    },
+    {
+      "start": 1542.445,
+      "text": "Takže to je dobrý na"
+    },
+    {
+      "start": 1545.805,
+      "text": "tom nástroje kraje, že tam máš víc těch modelů. Samozřejmě 10 link"
+    },
+    {
+      "start": 1553.5,
+      "text": "Click, 10 má vlastní apku. A chci"
+    },
+    {
+      "start": 1563.5,
+      "text": "ukázat jednu cestu, kudy oni se vydali. Oni vlastně jdou cestou"
+    },
+    {
+      "start": 1571.235,
+      "text": "takových efektů, že připomíná, my to trošku takové ty aplikace,"
+    },
+    {
+      "start": 1576.035,
+      "text": "které tě omladili nebo ti něco udělali. Že oni tady mají vlastně na výběr jakýkoliv"
+    },
+    {
+      "start": 1582.11,
+      "text": "efekt. Že Zoom Air, basebal, Padwlogger a ty vlastně máš to jako šablonu. Ty můžeš"
+    },
+    {
+      "start": 1590.11,
+      "text": "použít tu šablonu a těch šablon je tady milion. Takže můžeš vlastně si generovat, nemusíš"
+    },
+    {
+      "start": 1597.135,
+      "text": "moc vymeješ, co s tím máš dělá. Když jsi generovat nějaký zábavný content. A to"
+    },
+    {
+      "start": 1602.335,
+      "text": "dobrý vlastně pro takové ty lidi jako jsem já, kteří nejsou schopni to popsat do"
+    },
+    {
+      "start": 1605.615,
+      "text": "toho promptu, třeba anglicky, tak použiju šablonu. Použije šablonu tady jenom bouchne tvojí fotku, ne"
+    },
+    {
+      "start": 1616.52,
+      "text": "tuhle ne. A generuješ, že nemusíš vlastně o tom moc přemýšlet. Jako úplně"
+    },
+    {
+      "start": 1625.855,
+      "text": "easy. To samé je tenhle nástroj, který se jmenuje HEG Fiel. 10 je docela populární"
+    },
+    {
+      "start": 1631.855,
+      "text": "zase v sobě má víc různých modelů a můžeš tady generovat podle těch šablon. Tady"
+    },
+    {
+      "start": 1639.75,
+      "text": "jsou ty šabloným je jich, jak jako milion. Možná jste něco z toho viděli prostě"
+    },
+    {
+      "start": 1645.59,
+      "text": "na sociálních sítích. Ono to vždycky chytne nějaký trend. Jasně no a pak všichni jdou"
+    },
+    {
+      "start": 1650.2351,
+      "text": "to samé. Všichni jdou to samé no."
+    },
+    {
+      "start": 1654.155,
+      "text": "Což mě jenom vrat zpátky tomu, co jsi říkal na začátku. Je to z nějakého"
+    },
+    {
+      "start": 1659.3551,
+      "text": "jednotného zdroje, který se pak adapt dle uživatele. Jo, tohle dál. Máš"
+    },
+    {
+      "start": 1665.68,
+      "text": "tady prostě tři obrázky a on ti propojí."
+    },
+    {
+      "start": 1673.28,
+      "text": "Něco takového vygeneruje. Takže si to můžeš pak pustit."
+    },
+    {
+      "start": 1678.175,
+      "text": "Až to fér. Jo, tady jsem to propojil s nějakým ohněm. Jo, když se ho"
+    },
+    {
+      "start": 1682.495,
+      "text": "zapálil. Tady jsem ho zapálil. Ale"
+    },
+    {
+      "start": 1689.79,
+      "text": "když podle mě, když dobře zkombinuješ to LTX studio, kde si vytvoříš 10 scénář, uděláš"
+    },
+    {
+      "start": 1696.27,
+      "text": "si ty obrázky, tak tak v těchhle těch nástrojích to můžeš přidat ty správné efekty"
+    },
+    {
+      "start": 1701.39,
+      "text": "a můžeš ti z toho fakt víc nějaký film, jako jsem ukazoval na začátku, že"
+    },
+    {
+      "start": 1705.765,
+      "text": "to má dobrou stylizaci,"
+    },
+    {
+      "start": 1711.365,
+      "text": "dobrý emoce v tom jsou a může z toho vylézt něco už ty nástroje jsou"
+    },
+    {
+      "start": 1715.765,
+      "text": "fakt pokročilé. Ještě tady potom piká, jede taky touhle cestou"
+    },
+    {
+      "start": 1722.85,
+      "text": "různých šablon. Tohle to bylo hodně populární, klidně mačka nějaké předměty. No, takže a pak"
+    },
+    {
+      "start": 1731.97,
+      "text": "ještě lumalaps a 10 rad vej, ale 10 teda podle mě takový nejslabší v tuhle"
+    },
+    {
+      "start": 1738.035,
+      "text": "chvíli. O tom jsem pak dlouho neslyšel. Já si jezdím různý Novinky, že jo, mám"
+    },
+    {
+      "start": 1741.875,
+      "text": "nějaké svotky a že by tam byl zrovna ráno, no jí přišlo s něčím revoluční."
+    },
+    {
+      "start": 1745.955,
+      "text": "Ne to tam ujelím zaspali trochu. Ujel jim trošku vlak. Tak já si podívám, tady"
+    },
+    {
+      "start": 1752.4801,
+      "text": "mám dál v prezentaci. Jasně a tak pojďme se podívat, jak vypadá nějaké fakt dobré"
+    },
+    {
+      "start": 1759.04,
+      "text": "věci ze světa. Já tady mám třeba pár nejlepších reklam, co jsem viděl. A mám"
+    },
+    {
+      "start": 1765.705,
+      "text": "tady reklamu na Heins."
+    },
+    {
+      "start": 1807.59,
+      "text": "To je 10 fó je v tom, že prostě ať generuješ jakýkoliv keču, vždycky ta"
+    },
+    {
+      "start": 1811.75,
+      "text": "flaš. Vypadá. Hains. Takže za mě skvělý. Ale nebojí se toho ani puma. Puma používala"
+    },
+    {
+      "start": 1820.635,
+      "text": "AI ve svých reklamách a nebál se toho Tohle si dáme určitě. To je Nike"
+    },
+    {
+      "start": 1828.3949,
+      "text": "a trevi Scot, což je umím zajímavýovou řadu tenisek Nike."
+    },
+    {
+      "start": 1835.24,
+      "text": "A celou vlastně to reklamu udělali AI."
+    },
+    {
+      "start": 1874.26,
+      "text": "Jako Karlíka, továrna, čokolána, čokolády, skvělý. Jo, jo. 20 ztvárdění vlastně je to ukážu."
+    },
+    {
+      "start": 1882.235,
+      "text": "To áe pro to video je jenom prostě nástroj, jak neomezeně tvořit."
+    },
+    {
+      "start": 1888.315,
+      "text": "Samozřejmě, když to chceš dělat takhle skvělé, tak na tom taky strávíš mraky času a"
+    },
+    {
+      "start": 1892.9149,
+      "text": "musíš tomu dát tu tu energii, ale podle mě to jako umožní fakt neomezené tvoření,"
+    },
+    {
+      "start": 1899.38,
+      "text": "že to je prostě budoucnost, co tě napadne. Jak jsem říkal, já jsem to možná"
+    },
+    {
+      "start": 1904.26,
+      "text": "úplně nevysvětl dobře na tom LTX, ale já jsem měl fakt nějaký sen, který jsem"
+    },
+    {
+      "start": 1907.9401,
+      "text": "si Shottně. Který jsem se snažil zhmotnit. Nejsoupe tentokrát nepodařilo a třeba do příští epizody"
+    },
+    {
+      "start": 1914.1151,
+      "text": "o videu už to tam dostane. Když já jsem to schválně chtěl vyzkoušet, jestli to"
+    },
+    {
+      "start": 1918.3551,
+      "text": "dám. Nedalo se to úplně, ale myslím si, že to opravdu jako proto mluvím I"
+    },
+    {
+      "start": 1923.4,
+      "text": "o těch halucinacích. Že prostě ho hmoňujeme ty naše myšlenky přes to video. Takže to"
+    },
+    {
+      "start": 1929.72,
+      "text": "je 10, kudy to směřuje, kudy zajíc běží. Pak tady mám ještě"
+    },
+    {
+      "start": 1937.285,
+      "text": "podle mě hodně zajímavé video, které"
+    },
+    {
+      "start": 1941.125,
+      "text": "udělal pop pohár"
+    },
+    {
+      "start": 1945.605,
+      "text": "kuřata."
+    },
+    {
+      "start": 1947.84,
+      "text": "Máme tady v Praze nějaký No ale máme I tyhle víc čerstvý."
+    },
+    {
+      "start": 1955.12,
+      "text": "A popaj"
+    },
+    {
+      "start": 1958.0,
+      "text": "udělal distre a právě kvůli tomu, že to udělat celé v á, tak to mohli"
+    },
+    {
+      "start": 1962.785,
+      "text": "udělat strašně rychle. Nemusely mít nějaký natáčecí tým, protože mekáč vydal nějaký vrap a poppá"
+    },
+    {
+      "start": 1971.345,
+      "text": "ho vydal asi 3 dny na to plus tomu bouchl tenhle dist Track. Takže tím"
+    },
+    {
+      "start": 1975.81,
+      "text": "to odpálil na sockách. A mně to přijde úplně perfektní."
+    },
+    {
+      "start": 2036.35,
+      "text": "Ježíš to skvělý. Muzika AI předpokládá. Je to suno no, ano, ano. Listru zamen AI."
+    },
+    {
+      "start": 2044.755,
+      "text": "Takže se toho vůbec neboje. A hlavně, že jo, prostě ta rychlost. Mám ta reak"
+    },
+    {
+      "start": 2050.595,
+      "text": "doba, že je krátká. Pokud to nechyneš teď, nezareaguješ, tak za týden teda jako nezajímá,"
+    },
+    {
+      "start": 2055.955,
+      "text": "že jo, vlastně už něco nového. A ty už seš jsou to dodat tohle jako."
+    },
+    {
+      "start": 2059.22,
+      "text": "To je tak To je víš, co se říkalo, že socky 10 svět strašně zrychlé,"
+    },
+    {
+      "start": 2063.14,
+      "text": "tak tohleto je to úplně nastrojdech ještě, jakože dělat takový content jako do tří dnů"
+    },
+    {
+      "start": 2068.58,
+      "text": "po tom, co někdo vydal a vydal nějaký produkt a ty ho takhle dysješ a"
+    },
+    {
+      "start": 2073.205,
+      "text": "rovnou máš tam 10 svůj produkt. Tak ty vole. No, ale jediná věc, kterou to"
+    },
+    {
+      "start": 2079.125,
+      "text": "podle mě teď zatím ještě trošku nějak bojuje, tak je něco, čemu se říká konzistence."
+    },
+    {
+      "start": 2087.68,
+      "text": "Ale už jsi viděl u toho Davida Grodla, že je to fakt hodně podobné."
+    },
+    {
+      "start": 2095.935,
+      "text": "My jsme si třeba hráli u nás s tím trénováním těch modelů, že na tom"
+    },
+    {
+      "start": 2101.5352,
+      "text": "a už jsme se I bavili o tom, že máš ty saz nástroje, co všechno"
+    },
+    {
+      "start": 2106.335,
+      "text": "tohlencům jsme se I ukázali. Je víceméně Sas, software Sservis, to znamená data se generují,"
+    },
+    {
+      "start": 2114.02,
+      "text": "posíláš někam do Ameriky, tam se to generuje vrací to zpátky nějaký video, ale ty"
+    },
+    {
+      "start": 2121.06,
+      "text": "to můžeš mít I on premiz. To znamená na svém stroji a to je právě"
+    },
+    {
+      "start": 2124.9949,
+      "text": "10 Stable Diffusion a kluci v práci mi udělali třeba, to už je třeba rok"
+    },
+    {
+      "start": 2130.275,
+      "text": "starý tohle. To už před rokem mi udělali tohle. Taková ptákovi nám."
+    },
+    {
+      "start": 2150.415,
+      "text": "Takže"
+    },
+    {
+      "start": 2155.935,
+      "text": "já si myslím, že pořád jako lepší"
+    },
+    {
+      "start": 2159.215,
+      "text": "z mnoha úhlů mít ta data u sebe, ale fakt jako každý nakonec budeme mít"
+    },
+    {
+      "start": 2164.095,
+      "text": "takhle nějakého svého virtuálního svoje já, který budeš používat pro komunikaci, pro natáčení videí. Myslím,"
+    },
+    {
+      "start": 2173.8298,
+      "text": "že to je nezbytnost. Otázka, jestli taková filozofická víc, jestli chceš, aby to měla u"
+    },
+    {
+      "start": 2181.075,
+      "text": "sebe Open AI, anebo to chceš mít někde na svým stroje a vidíš, že bůhví"
+    },
+    {
+      "start": 2186.435,
+      "text": "co s tím ještě nedělají. Ještě vlastně teď mě to tak nějak ho dotekla. Já"
+    },
+    {
+      "start": 2191.155,
+      "text": "jsem tu sdu zaregistroval vlastně jenom od tebe dneska, že to relativně čerstvá věc. Ale"
+    },
+    {
+      "start": 2197.81,
+      "text": "jako to, že mě tam někdo může označit a udělat ze mě cokoliv, dělat se"
+    },
+    {
+      "start": 2201.17,
+      "text": "to o kamkoliv a se tam budou nějaký Contenové filtry, že jo, ale I tak"
+    },
+    {
+      "start": 2205.17,
+      "text": "to je prostě hustý, prostě hustý a vlastně to nám to nahrává I na příští"
+    },
+    {
+      "start": 2210.945,
+      "text": "díl, že jo. Pojedeme dezs info a nějaký free news I všechny tyhle věciovanou to"
+    },
+    {
+      "start": 2216.705,
+      "text": "manipulace, takže tam se do toho určitě ponoříme. Já možná můžu ještě dát ukázku takové"
+    },
+    {
+      "start": 2223.2651,
+      "text": "láká na příští díl. Něco, co se mi tady povedlo vytvořit"
+    },
+    {
+      "start": 2233.16,
+      "text": "pro mého kamaráda"
+    },
+    {
+      "start": 2238.2,
+      "text": "Robby Nakpapila, který má teď film v Kinech, který se jmenuje velký vlastnické výlet. Už"
+    },
+    {
+      "start": 2244.165,
+      "text": "je na Netflixu jsem zaregiri. Už je na Netflixu, takže určitě doporučuju. Zdravím Robina. A"
+    },
+    {
+      "start": 2250.005,
+      "text": "udělal se tady pro něj takovéhle"
+    },
+    {
+      "start": 2253.365,
+      "text": "zábavné videjko, tak to je I pozvánka na další díl na Deepfakake. Očani České republiky."
+    },
+    {
+      "start": 2260.59,
+      "text": "Film byl ke Ústřední výlet, jedině bezpečná pravákace. Jedině to umění, ale jsou to protistabili"
+    },
+    {
+      "start": 2266.99,
+      "text": "a pravdě. Víte, že vaše místa je statický v ruském prostoru a masku ani dali,"
+    },
+    {
+      "start": 2272.695,
+      "text": "aby se tato skutečnost z papírové, přitovávarují návštěva jiná bude považována za podporu nepravtelský sil."
+    },
+    {
+      "start": 2280.055,
+      "text": "Věž to ruskem zdrojem nijak klamem obrazem. Stabilitá a bezpečnostní je z důležitější, svabadají iluzi."
+    },
+    {
+      "start": 2287.39,
+      "text": "To je asi. Takže podleler mám zakázal jít do kina na LinkedInu. Já si to"
+    },
+    {
+      "start": 2295.0898,
+      "text": "pusťte na Netflixu. Dobro, no tak jo. Já vlastně nevyctcat přijít. No, nebo si to"
+    },
+    {
+      "start": 2303.305,
+      "text": "říct? Tak hele Tak se loučíme, loučíme se na to. Skvělé je skvělý díl, tak"
+    },
+    {
+      "start": 2308.985,
+      "text": "si díky moc. Bylo to super. Moc se mi líbily ty ukázky. A příště teda"
+    },
+    {
+      "start": 2313.62,
+      "text": "Deep fake a všechny věci kolem IAA z tohohle pohledu. To bude zajímavé určitě s"
+    },
+    {
+      "start": 2318.98,
+      "text": "náma, podívejte. Ahoj. Ahoj."
+    }
+  ],
+  "analysis": {
+    "summary": "V podcastu Na 3 AI se Alex a moderátor věnují videoprodukci v éře umělé inteligence. Hlavním tématem je nová platforma Sora 2 od OpenAI, která umožňuje generovat a remixovat AI videa a funguje jako sociální síť. Dále se diskutuje o využití AI ve filmové tvorbě, o filmovém festivalu AI filmů a o různých nástrojích pro tvorbu videí, včetně LTE studia, Krai a Runway. Alex zdůrazňuje, že AI mění tradiční videoprodukci a CG tvorbu, a představuje příklady reklam vytvořených pomocí AI. Závěrem se dotýkají i tématu deepfakes a manipulace, kterému se budou věnovat v příštím díle.",
+    "highlights": [
+      {
+        "title": "Sora 2: Halucinace realitou sociálních sítí?",
+        "perex": "Nová platforma Sora 2 od OpenAI kombinuje generování AI videí se sociální sítí, což otevírá prostor pro sdílení a remixování obsahu. Otázkou zůstává, zda se tímto stírá hranice mezi realitou a halucinací."
+      },
+      {
+        "title": "Konec tradiční CG tvorby?",
+        "perex": "Alex tvrdí, že AI nástroje umožňují rychlejší a jednodušší tvorbu 3D obsahu, čímž se tradiční CG stává zastaralou. Marketing se tak posouvá do nové éry."
+      },
+      {
+        "title": "AI filmový festival: Budoucnost kinematografie?",
+        "perex": "Podcast upozorňuje na mezinárodní filmový festival AI filmů, který prezentuje nejlepší snímky vytvořené pomocí umělé inteligence. Kvalita těchto filmů se rapidně zvyšuje a blíží se hollywoodským produkcím."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Úvod a představení tématu",
+        "start_time": 0
+      },
+      {
+        "title": "Sora 2 od OpenAI",
+        "start_time": 35
+      },
+      {
+        "title": "AI filmový festival",
+        "start_time": 459
+      },
+      {
+        "title": "Začátky tvorby AI videí",
+        "start_time": 583
+      },
+      {
+        "title": "Nástroje pro tvorbu AI videí",
+        "start_time": 1043
+      },
+      {
+        "title": "Reklamy vytvořené pomocí AI",
+        "start_time": 1752
+      },
+      {
+        "title": "Konzistence v AI videích a virtuální já",
+        "start_time": 2079
+      },
+      {
+        "title": "Pozvánka na další díl o Deepfakes",
+        "start_time": 2210
+      },
+      {
+        "title": "Závěr",
+        "start_time": 2303
+      }
+    ],
+    "keywords": [
+      "AI",
+      "umělá inteligence",
+      "video",
+      "videoprodukce",
+      "Sora 2",
+      "OpenAI",
+      "film",
+      "filmový festival",
+      "CG",
+      "3D",
+      "LTE studio",
+      "Krai",
+      "Runway",
+      "deepfakes",
+      "reklama",
+      "marketing",
+      "sociální sítě",
+      "Stable Diffusion"
+    ],
+    "category_primary": "media",
+    "category_secondary": [
+      "zabava",
+      "byznys"
+    ]
+  }
+}
