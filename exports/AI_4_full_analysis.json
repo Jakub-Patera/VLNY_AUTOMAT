@@ -1,0 +1,2024 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "AI asistenti už mnohdy umí víc než člověk. Vyplatí se pro zefektivnění práce",
+  "filename": "AI_4_full.mov",
+  "transcript": [
+    {
+      "start": 0.0,
+      "text": "Ahoj a vítejte u dalšího dílu podcastu na 3 AI, který je součástí studia vlny."
+    },
+    {
+      "start": 6.48,
+      "text": "Všechny naše díly a spoustu dalšího super obsahu najdete na w.w.cuni.cz a dneska máme téma"
+    },
+    {
+      "start": 14.08,
+      "text": "asistenti. Podíváme se do těch nejběžnějších aplikací, ChatGPT, čipna atd. A mrkneme se I na"
+    },
+    {
+      "start": 21.795,
+      "text": "nějaké aplikace přímo mobilních zařízeních. Tak jo, Alexi. Ahoj. Děkuju jsme slušný podcast, takže pozdravy"
+    },
+    {
+      "start": 31.33,
+      "text": "je důležitý. Nás tu přirozené programovacího jazyka. My už jsme se o tom vlastně bavili"
+    },
+    {
+      "start": 35.73,
+      "text": "trochu v předchozích dílech. O co jde? Ty dneska vlastně ty asistenty, které máš k"
+    },
+    {
+      "start": 40.77,
+      "text": "dispozici třeba v chatu GPT nebo Gymina jako gemi nebo případně I v Clódu, tak"
+    },
+    {
+      "start": 48.105,
+      "text": "mají jednu společnou věc, a to je právě 10 přirozený programovací jazyk, kdy ty si"
+    },
+    {
+      "start": 51.864998,
+      "text": "je dokážeš nastavit prostě tak, jak mluvíš, nepotřebuje ji znalost žádného kódu, což je naprosto"
+    },
+    {
+      "start": 57.27,
+      "text": "skvělý. Extrém mě to zbourá ty bariéry k tomu, aby kdokoliv si mohl dneska takového"
+    },
+    {
+      "start": 62.07,
+      "text": "asistenta postavit a případně napojit třeba na nějaký aplikace třetích stran, jakou až kalendář, email,"
+    },
+    {
+      "start": 68.95,
+      "text": "předpověď počasí, cokoliv co vás napadne. Na to se dneska podíváme, ale možná první otázka,"
+    },
+    {
+      "start": 74.335,
+      "text": "kolik váš asistentů, ale kolik jich používáš? Já pár asistentů mám, ale já většinou nedělám"
+    },
+    {
+      "start": 80.815,
+      "text": "takovou tu repettivní činnost, takže já spíš používám, přiznám se ty tyové projekty. To je"
+    },
+    {
+      "start": 91.45,
+      "text": "věc, která tam je podle mě pár měsíců. Když čtu Chat GPT. Chat GPT GPT,"
+    },
+    {
+      "start": 96.09,
+      "text": "jo, tak já jdu většinou GPT nebo kvód, ale vlastně s tímhle se s těma"
+    },
+    {
+      "start": 99.689995,
+      "text": "projekty přišel první klat a máš tam vlastně jako složku, do které si můžeš házet"
+    },
+    {
+      "start": 106.954994,
+      "text": "ty chaty z minulosti. Můžeš je tam přesunout nebo přímo v té složce si vytvářet"
+    },
+    {
+      "start": 113.274994,
+      "text": "nový chaty. A můžeš té složce stejně, jako dáváš asistent instrukce, tak celé té složce"
+    },
+    {
+      "start": 120.76,
+      "text": "dáš instrukce. A teď úplně nově dokonce umožnily stejně, jak jako lze sdílet asistenty, tak"
+    },
+    {
+      "start": 127.32,
+      "text": "lze sdílet I ty složky. A musím říct, že mě ty složky baví trošku víc"
+    },
+    {
+      "start": 132.095,
+      "text": "z jednoho prostého důvodu, a to, že ty můžeš ho poprosit v tom chatu, aby"
+    },
+    {
+      "start": 137.935,
+      "text": "hledal ve všech těch četech, které jsou v té složce nebo v tom v tom"
+    },
+    {
+      "start": 142.25499,
+      "text": "projektu. A to mi přijde jako super, takže já jsem třeba přišel takovou jako věc,"
+    },
+    {
+      "start": 147.04001,
+      "text": "že vždycky skrze ty čety, které už si tam všechny píšu s ním, tak já"
+    },
+    {
+      "start": 152.96,
+      "text": "pak odejdu nový chat a zeptám se ho. Ale podívej se do těch chatů, co"
+    },
+    {
+      "start": 156.41501,
+      "text": "jsme v téhle složce nebo v tomhle projektu řešili. A zkusme mi vylepšit na základě"
+    },
+    {
+      "start": 161.85501,
+      "text": "toho prompt pro tenhle projekt nebo pro tuhle složku. A on mi jako fakt napsal"
+    },
+    {
+      "start": 168.015,
+      "text": "pár skvělých promptu a učil se vlastně z těch našich minulých chatů. Proto mě teda"
+    },
+    {
+      "start": 173.71,
+      "text": "fakt baví ty projekty trošku víc než ty asistenty. Sice neumě jiné věci, jako to"
+    },
+    {
+      "start": 180.03,
+      "text": "vyvolání toho asistenta přes zavináč nebo tak. Ale Musím říct, že to je velký zlepšovák,"
+    },
+    {
+      "start": 186.83499,
+      "text": "protože tam můžeš třeba zkopírovat, můžeš tam vložit I Deeprysač."
+    },
+    {
+      "start": 191.795,
+      "text": "To je dobré, to u těch asistentů nejde. Teď tam nově můžeš zvolit naativní model,"
+    },
+    {
+      "start": 195.795,
+      "text": "tedy doporučuje 10 tvůrce uživatelům, aby ho využívali pro práci s tím asistentem. Máš tam"
+    },
+    {
+      "start": 202.02,
+      "text": "možnost toho vyvolávání, ale vlastně 10 rozdíl je, že tam Ježíš napojit aplikace třetí stran"
+    },
+    {
+      "start": 206.82,
+      "text": "v zásadě, což je celkem zajímavá možnost, tak jestli dneska ukážeme, kde to je. 10"
+    },
+    {
+      "start": 213.17499,
+      "text": "rozdíl je v té repettivnosti, že jo. Já vždycky když to někomu říkám, tak říkám"
+    },
+    {
+      "start": 216.855,
+      "text": "hele, pokud máte často opakující se stejný úkoly, pokud mu jste opakovaně zadávat nějakej stejný"
+    },
+    {
+      "start": 222.295,
+      "text": "kontext o své roli, firmě nebo zákazníci řekněme, ale to platí pro ty složky anebo"
+    },
+    {
+      "start": 228.72,
+      "text": "potřebujete přístup nějakého softwaru třetí strany. Asistenti jsou to, co potřebujete si vytvořit. Já třeba"
+    },
+    {
+      "start": 235.12,
+      "text": "vlastně jsem měl asistenta na ověřování informací, když jako v tom informačním marastu, který máš,"
+    },
+    {
+      "start": 243.96501,
+      "text": "tak potřeš, furt na to něco vyskakuje, někde a sociálních sítí, jak jsi rychle zjistit,"
+    },
+    {
+      "start": 249.725,
+      "text": "jestli to je fakta nebo je to nějaký Deep fake nebo co to vlastně. A"
+    },
+    {
+      "start": 255.15,
+      "text": "právě v těch složkách mi přijde to funguje zase o trošku líp, protože on se"
+    },
+    {
+      "start": 261.47,
+      "text": "umí ponaučit z těch minulých chatů. To je tak, že jo. Takže to je můj"
+    },
+    {
+      "start": 266.50998,
+      "text": "nejoblíbenější"
+    },
+    {
+      "start": 269.22998,
+      "text": "složka nebo projekt a možná můžu nasdílet 10 prompt. Jo, klidně můžu dát. Když to"
+    },
+    {
+      "start": 278.535,
+      "text": "diváky bude zajímat, tak tak jim ho někam pod epizodu šoupnem. Jasně. Jinak s těma"
+    },
+    {
+      "start": 284.135,
+      "text": "asistentama je to zajímavé. Já často dostávám takový rozpůlplný feedback, říkám hele já vlastně nevím"
+    },
+    {
+      "start": 289.31,
+      "text": "jestli se tím mám zabývat nebo ne, jestli 10 čas tady tomu vědu má nějaký"
+    },
+    {
+      "start": 293.63,
+      "text": "smysl. A já jsem se tady našel a ty to znáš, že jo. 10 článek,"
+    },
+    {
+      "start": 297.71,
+      "text": "Zbyřil z přímo ze Stanfordudu, kde oni pravidelně aktualizují, jak si ti asistenti vyvíjí. Mají"
+    },
+    {
+      "start": 302.54498,
+      "text": "tam takovou baselinu, která je tady znázorněná tou černou čárou a ta ukazuje prostě průměrného"
+    },
+    {
+      "start": 308.865,
+      "text": "člověka a já jsem ve spoustě věcí průměrný, ty asi taky zaměřujeme se, že jenom"
+    },
+    {
+      "start": 313.26498,
+      "text": "nějaké věci, z které se zvyklízujeme. Podprůměrnej,"
+    },
+    {
+      "start": 318.6,
+      "text": "Co je zajímavýovat, co tady chci ukázat je, že ty asistenti v některých částech lidského"
+    },
+    {
+      "start": 323.24002,
+      "text": "snažení, jako já nevím porozumění textu, překládání, ale třeba I tvrdé vědy jako fyzika, matika,"
+    },
+    {
+      "start": 332.94498,
+      "text": "chemie, už překonávají to průměrně člověka, takže dává smysl si kolem sebe postavit nějaký ekosystém"
+    },
+    {
+      "start": 337.985,
+      "text": "asistentů. Tam kde ty cítíš nějaké svoje rezervy, aby ti pomohli být efektivnější v té"
+    },
+    {
+      "start": 343.87,
+      "text": "práci jako takový. Jako obecné postup, že jo, a my se na to za chvíli"
+    },
+    {
+      "start": 348.19,
+      "text": "podíváme prakticky, je v tom, že ty do těch asistentů zadáváš nějaký instrukce, systémový prompt,"
+    },
+    {
+      "start": 354.27,
+      "text": "systémový zadání, jak se mají chovat. To je mimochodem společně pro ty složky. Pak nějaké"
+    },
+    {
+      "start": 359.74503,
+      "text": "znalosti, které tam můžeš vložit pomocí souboru PDF, nějaká metodika, Voddostí soubory, tabulky atd. A"
+    },
+    {
+      "start": 367.745,
+      "text": "nakonec pak právě ty modelyty, což zase výhoda možná trochu u těch asistentů, kde ty"
+    },
+    {
+      "start": 372.55,
+      "text": "si můžeš manuálně zapnout, že chceš, aby měl nebo neměl přístup na internet, aby pracoval"
+    },
+    {
+      "start": 377.27,
+      "text": "s datama, aby pracoval s tím difúzní modelem nebo něco podobného. Tam možná jako fakt"
+    },
+    {
+      "start": 384.545,
+      "text": "za mě největší výhoda těch asistentů, když takhle chodíme po klientech, a teď jim chceš"
+    },
+    {
+      "start": 389.505,
+      "text": "ukázat nějakou tu automatizaci, jak by to mohlo fungovat, tak to je na tom asistentově"
+    },
+    {
+      "start": 394.305,
+      "text": "skvěle, skvěle právě nasimuluješ, že přes toho asistenta vlastně pochopí, jak fungují ty automatizace těch"
+    },
+    {
+      "start": 401.09,
+      "text": "procesů. A"
+    },
+    {
+      "start": 403.81,
+      "text": "ta složka je super takhle nezvládne. A přesně, když vypneš přístup na internet, větší se"
+    },
+    {
+      "start": 409.97,
+      "text": "ti kontexový okno, může 10 asistent to zvládne víc. Přesně tak. A na to se"
+    },
+    {
+      "start": 415.835,
+      "text": "teďka přesně podíváme. Ta vlastně nejčastější věc, kam se ti lidé dostanou, pokud chtějí nějakým"
+    },
+    {
+      "start": 424.35498,
+      "text": "způsobem využívat asistenty, je právě prostředí chatu GPT. Možná dobrý zmírnit na začátek, že ty"
+    },
+    {
+      "start": 431.76,
+      "text": "asistenty můžete vytvářet jenom v té placené verzi plusové. Pokud je chceš používat, tak to"
+    },
+    {
+      "start": 436.96002,
+      "text": "není problém. Tady v levé části jsou modely GPT. Ale můžeš, že v té free"
+    },
+    {
+      "start": 442.235,
+      "text": "verzi už používat, že jo. Tak. To dřív nešlo taky podle mě. To je přidáme."
+    },
+    {
+      "start": 446.715,
+      "text": "Možná úplně na začátku nešlo. Pak to rozhodili na dvě koleje, že ty jako neplatící"
+    },
+    {
+      "start": 451.395,
+      "text": "free uživatel můžeš skočit přesně do téhle galerky nebo GPT nebo jak tomu chceš vlastně"
+    },
+    {
+      "start": 455.62,
+      "text": "říkat. A full textů to je tady vyhledávat a najít si nějakého asistenta, tady se"
+    },
+    {
+      "start": 459.3,
+      "text": "ti třeba líbí, něco si o něm přečíst. Jsou tady zajímavé třeba kamna nebo nějaký"
+    },
+    {
+      "start": 464.42,
+      "text": "tady vytváří prezentace diagramy a podobně. Můžeš je používat a nemůžeš je stavět v zásadě."
+    },
+    {
+      "start": 471.64502,
+      "text": "A tady potom pokud nějakého vybereš, můžu zkusit tady třeba 10 konsenzus, 10 je skvělý,"
+    },
+    {
+      "start": 476.845,
+      "text": "10 vyhledává skrze nějaké vědecké databáze, když potřebuješ podložený data, tak se můžeš zkusit. A"
+    },
+    {
+      "start": 483.30002,
+      "text": "když se ti líbí, tak není nic jednoduššího, než se ho připnout tady na 10"
+    },
+    {
+      "start": 486.66,
+      "text": "postranný panel, můžou tady mám. A tady vidíš, které používám já. Ale hned první obchodní"
+    },
+    {
+      "start": 492.74002,
+      "text": "asistent. To by jeden z první, které jsme vytvořili, protože ti obchodníci, třeba u nás"
+    },
+    {
+      "start": 498.135,
+      "text": "ve firmě, měli občas problém, nebo asi obecně jsem nepřipravovaly tolik, na to schůzky by"
+    },
+    {
+      "start": 502.135,
+      "text": "měli. Oni to třeba ví a teď říká, že na to nemám čas, ale vím,"
+    },
+    {
+      "start": 504.535,
+      "text": "že bych měl dělat Výmlurový, jo, že jo, no Výmlurový. Hele,"
+    },
+    {
+      "start": 508.855,
+      "text": "nový už, jo, Tak jsme udělali obchodního asistenta a tenis tam totiž to stačí zadat"
+    },
+    {
+      "start": 514.8,
+      "text": "jenom IČO. Já tady mám jeden historickou konverzaci, abych to demonstroval. Zadáš IČO, nic jiného"
+    },
+    {
+      "start": 520.4,
+      "text": "jsem tam nedalo a on hned pozná, že to je česká firma lásky, kdy byla"
+    },
+    {
+      "start": 524.245,
+      "text": "založená, udělá si 10 research, koukne se na to, jestli ta firma třeba někde vyhrála"
+    },
+    {
+      "start": 529.845,
+      "text": "nějakou cenu, jak se chovají ve veřejné prostory ty majitele, takže tam přijdeš, tak máš"
+    },
+    {
+      "start": 534.00494,
+      "text": "nabi to pro 10 Smolto. Tak a to je to vás četl článek, skvělý, jak"
+    },
+    {
+      "start": 537.52496,
+      "text": "jste udělali tady klec tu věc. A ještě váš pan spolumajitel je 30, 30 jo"
+    },
+    {
+      "start": 542.51996,
+      "text": "a tak dále a tak dále. Takže celé tenhle 10 vyseš on ti udělá a"
+    },
+    {
+      "start": 546.76,
+      "text": "zároveň ti udělá svood analýzu toho odvětví trhu, nebo pozná, že to je Bubny, nemusím"
+    },
+    {
+      "start": 551.16,
+      "text": "to prostě psát. Všichni tyhle věci se takhle instantně. Takže toto je přesně ta věc,"
+    },
+    {
+      "start": 556.645,
+      "text": "na kterou můžeš ty asistenty využívat. Typicky třeba tady máme interní HR asistent, a tohle"
+    },
+    {
+      "start": 564.485,
+      "text": "případě to tedy fiktivní firma, HRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYHRYH"
+    },
+    {
+      "start": 580.835,
+      "text": "Bouchnou nemusím se furt někoho ptát atd. Nedi bože, že mi 10 kolega řekne, tady"
+    },
+    {
+      "start": 585.955,
+      "text": "je, no, máme neomezený homeoffice si běž. Nemám čas. Nemám čas. Jo a teď ti"
+    },
+    {
+      "start": 590.115,
+      "text": "to přesně vyjede, že prostě to tady je, že to je musí být v souladu"
+    },
+    {
+      "start": 593.715,
+      "text": "s nějakými interními pravidla, které jsou tady nastavené, jo, a je tady I příklad, jo."
+    },
+    {
+      "start": 598.92,
+      "text": "Třeba Petr, co se stane, když si domluví se svým nadřízeným home office, kdy musí"
+    },
+    {
+      "start": 602.76,
+      "text": "být dostupný od di ráno, v jakých hodinách atd, atd. Takže to je přesně ono,"
+    },
+    {
+      "start": 607.39996,
+      "text": "na jedno kliknutí to tady můžeš mít. Ano. Home office není dovolená. Jo, to mě"
+    },
+    {
+      "start": 611.86505,
+      "text": "tady. To tam můžeš zadat asistenta, první Home office není dovolená, pamatujte. Pořád musíte pracovat."
+    },
+    {
+      "start": 619.465,
+      "text": "A ty samozřejmě můžou být byznysově zaměřené do práce. Ta genialita je v tom, že"
+    },
+    {
+      "start": 623.945,
+      "text": "každý jsme jiný a každý potřebujeme úplně, nebo lehce něco jiného. Já tady mám to"
+    },
+    {
+      "start": 628.66,
+      "text": "obchodního asistenta, kterého si každý ale může uzpůsobit podle sebe a může to být I"
+    },
+    {
+      "start": 633.38,
+      "text": "pro osobní potřeby. Tady mám třeba outwer Adviser, tady mi pomáhá z Bali, když jdu"
+    },
+    {
+      "start": 637.38,
+      "text": "někam na hory. To je super věc. Voáš Bady. Ty jsi byl teďka někde autem"
+    },
+    {
+      "start": 642.715,
+      "text": "po Balkáněně, tak jsi říkal, že jsi hodně řešil před GPT plánování té cesty atd."
+    },
+    {
+      "start": 649.115,
+      "text": "Je to tak, je to tak, ale teda nepoužil jsem asistenta, pořídil jsem Deetriar,"
+    },
+    {
+      "start": 655.56995,
+      "text": "připravil jsem si 10 prompt pořádně a pak jsem mu už zadal jako docela chutné"
+    },
+    {
+      "start": 660.85,
+      "text": "zadání. On mi třeba za pět minut fakt jako vytvořil takový itinerář, že musím říct,"
+    },
+    {
+      "start": 666.76996,
+      "text": "že jsme se ho třeba na tak 80 držely. Jasně, jasně. To bylo skvělé. Jsme"
+    },
+    {
+      "start": 671.825,
+      "text": "přesně věděli. Kam, co, kde Taky takovýho mám tady vováš Bady se jmenuje 10 můj."
+    },
+    {
+      "start": 676.945,
+      "text": "Nebo osobní asistent, že jo, tam má právě napojený 10 email kalendář, takže já mám"
+    },
+    {
+      "start": 680.625,
+      "text": "třeba řeknu, hele, co mám dneska v kalendáři, když jedou ráno do práce, že můžu"
+    },
+    {
+      "start": 683.825,
+      "text": "to ovládat hlasově. A to je hodně dobrý 10 dobrý. Můžeš to možná ukázat. Hele,"
+    },
+    {
+      "start": 688.38,
+      "text": "já to tady podle města někde, někde mám, jo. Tady mám nějaký historický chat, tady"
+    },
+    {
+      "start": 693.74,
+      "text": "třeba jo, hele jsem se ptal. A teď už nevím, jestli to psal, ručně, ale"
+    },
+    {
+      "start": 696.78,
+      "text": "spíš jsem to zadával, protože zase auto, že je o ráno kolona. Ahoj, co mám"
+    },
+    {
+      "start": 700.635,
+      "text": "dnes zadával? Mluvil jsi na to? Mluvil ano. Přesně tak. Jo a on mi tady"
+    },
+    {
+      "start": 704.875,
+      "text": "vylistoval ráno nějaká ranní rutina, takže od 7 něco dělám, do 740 pak mám pracovní"
+    },
+    {
+      "start": 710.39496,
+      "text": "chatbu, něco čtu, pak mám cestu do práce, poslouchá v audiokni knížky, skvělý podcasty na"
+    },
+    {
+      "start": 714.89,
+      "text": "vlny Sell teďka zrovna."
+    },
+    {
+      "start": 718.09,
+      "text": "Musím říct, že Zdeněk, protože vidíme hru kalendáři, tak on to tam fakt jako má"
+    },
+    {
+      "start": 721.61,
+      "text": "všech, co je napsané. Vždycky koukám Zdeněk, že tam má ranní rutina cesta do práce."
+    },
+    {
+      "start": 727.77,
+      "text": "Je to ordnu takový. Jo, jo, takže jak má ve věcech rád pořádek, to jsem"
+    },
+    {
+      "start": 731.36505,
+      "text": "líbí. Tady schůzkaš s právníkama naše má pak nějaký webinář, všechno, tady nějaký článek vyšel."
+    },
+    {
+      "start": 736.565,
+      "text": "A 10 fó je v tom, že já můžu říct, hele, perfektní, potřeboval bych si"
+    },
+    {
+      "start": 739.445,
+      "text": "hodit bloket do kalendáře někdy na odpoledne, na hlubokou práci, na hodku a půl, když"
+    },
+    {
+      "start": 743.36505,
+      "text": "už mi to tam dát. A on najde, že jo, 10 prostor tady mi to"
+    },
+    {
+      "start": 746.54,
+      "text": "vypsal a je tady rovnou odkaz, jestli se nepletu přímo na můj kalendář, kde je"
+    },
+    {
+      "start": 751.34,
+      "text": "to vložený"
+    },
+    {
+      "start": 754.06,
+      "text": "a můžu s tím pracovat. Takže on mi to za mě udělá prostě, aniž bych"
+    },
+    {
+      "start": 757.34,
+      "text": "já museli klikat a vysekat se v autě nebo pošle email klidně, když chci, což"
+    },
+    {
+      "start": 762.185,
+      "text": "je fakt fajn. A to dřív šlo jenom přes třeba, a to jsme zkoušeli přes"
+    },
+    {
+      "start": 765.625,
+      "text": "10 super face, přes nějaké další nástroje třetích stran. Bylo takový, furt se to muselo"
+    },
+    {
+      "start": 770.665,
+      "text": "ověřovat a teď už je to tam vlastně. Jsou tam konektory, dá se to napojit,"
+    },
+    {
+      "start": 774.55,
+      "text": "že je to dobrý, takže je to fajn. A jsou tady takové vtipné věci od"
+    },
+    {
+      "start": 780.23,
+      "text": "toho, když si třeba na dietě, vyfotí si nějaké jídlo, teď to řekne zhruba, kolik"
+    },
+    {
+      "start": 784.06995,
+      "text": "je tam kalorií, jestli máš dneskrát kardio nebo silový trénink. Můj oblíbený mimochodem, Londribadidio, když"
+    },
+    {
+      "start": 791.53503,
+      "text": "doma Peru, ale v tom nejsem moc dobrý, tak vyfottíš tu kopu prádla a on"
+    },
+    {
+      "start": 796.09503,
+      "text": "ti řekne, jak to máš roztřídit, aby se ti chtěl neobarvilo. A nebo rozpozná I"
+    },
+    {
+      "start": 800.335,
+      "text": "pro mě hierogly, roklifi, kteří jsou na těch cedulkách. Co znamená, nevlhčit, to asi nedá,"
+    },
+    {
+      "start": 805.85004,
+      "text": "neměkčit nebo nebělit nebo ne? Tu teplotu, že jo, protože se z toho zrazit. Jo,"
+    },
+    {
+      "start": 811.61005,
+      "text": "magik. Hele, já mám takového asistenta pro syna, protože on Tatti, prosím tě, kolik stojí"
+    },
+    {
+      "start": 818.865,
+      "text": "tenhle pokyón? Protože dělá pokyónové kartičky a furt je tam někde changeuje ve škole, vždycky"
+    },
+    {
+      "start": 825.98505,
+      "text": "přijde s nějakou novou a ptá se mě, protože už ví, že to má nějakou"
+    },
+    {
+      "start": 829.505,
+      "text": "hodnotu, na jsou takové čáry na webu. Jsou na to různé stránky, takže jsem to"
+    },
+    {
+      "start": 835.1,
+      "text": "vždycky prohledádává Google, kolik stojí zrovna tenhle 10 pokrmon. A jak jsem si na to"
+    },
+    {
+      "start": 840.3,
+      "text": "udělal tady asistenta, jenom to vyfotím on mi rovnou řekne, jaká je průměrná cena na"
+    },
+    {
+      "start": 845.61505,
+      "text": "trhu, a když je zabalené jako označený nebo když je takhle jenom z pytlíčku rovnou."
+    },
+    {
+      "start": 852.575,
+      "text": "Pozná ty nula. Všechno to pozná. Geneáni. To je přesně ta epiitivní činnost, že jo."
+    },
+    {
+      "start": 857.63,
+      "text": "Mladé chodí, ty fotí a hned sázíš v odpovědi. Mimochodem my jsme narazili na to"
+    },
+    {
+      "start": 862.19,
+      "text": "propojení, které třeba Canva, jo, to mě zaujalo a já tady nechám něco vygenerovat. V"
+    },
+    {
+      "start": 867.965,
+      "text": "tomhle případě třeba nějaký pouster na"
+    },
+    {
+      "start": 871.965,
+      "text": "slovo akci nebo se o ní výprodej. Moc se mi na něco zeptám, řeknu hele,"
+    },
+    {
+      "start": 877.325,
+      "text": "že to je na něm, ať něco vygeneruje. A tady je vidět hezky ta konektivita,"
+    },
+    {
+      "start": 882.57996,
+      "text": "jestli se vám to načte. To mě na tom baví, že ty si tady vlastně"
+    },
+    {
+      "start": 886.01996,
+      "text": "můžeš, teď potvrdit to propojení, nahodit nějaké nápady, které by si nějakým způsobem musel popsat"
+    },
+    {
+      "start": 893.3,
+      "text": "tomu grafikovi, že jo. Já s nimi občas problém, že nejsem schopen jako vypotit to,"
+    },
+    {
+      "start": 896.5,
+      "text": "co mám v té hlavě a popsat tomu grafikovi, aby on to pochopil správně a"
+    },
+    {
+      "start": 900.735,
+      "text": "byl schopen udělat nějaký první návrh nebo něco podobného, na kterém mají začne pracovat. Takže"
+    },
+    {
+      "start": 904.735,
+      "text": "tady to můžeš do detailu popsat, něco ti tady vypadne, ale 10 fó je v"
+    },
+    {
+      "start": 908.575,
+      "text": "tom, že když se ti líbí, já nevím, tohle, tak se ti to propojí rovnou"
+    },
+    {
+      "start": 913.23,
+      "text": "do"
+    },
+    {
+      "start": 915.55,
+      "text": "účtu v kávě. Přesně tak."
+    },
+    {
+      "start": 921.47,
+      "text": "Asi žáci. Dvoufázové ověření."
+    },
+    {
+      "start": 926.195,
+      "text": "Dojel jsem, takže já si to tady s dovolením na kliknu a snad mě to"
+    },
+    {
+      "start": 932.115,
+      "text": "pustí. Telefo mám po ruce, že ho dneska budeme potřebovat. Ale chtěl jsem to ukázat."
+    },
+    {
+      "start": 938.99,
+      "text": "Tohle mě tedy občas ničí, ale 10 fó je v tom, že samozřejmě tady pak"
+    },
+    {
+      "start": 943.47003,
+      "text": "Tomáš ready, jak ti do 10 GPT naladil a můžeš s tím normálně, že ho"
+    },
+    {
+      "start": 947.15,
+      "text": "editovat to, přepsat to třeba do češtiny."
+    },
+    {
+      "start": 951.365,
+      "text": "Hele a ty víš, jak oni se tady na to, jestli to je klasický apčko"
+    },
+    {
+      "start": 956.725,
+      "text": "nebo používají 10 EMCP protokol? Tohle to ještě klasický apčko, to není ještě 10 model"
+    },
+    {
+      "start": 961.365,
+      "text": "kontext protokol, 10 novej. O tom se určitě pobavíme, to je velice zajímavá věc. Určitě"
+    },
+    {
+      "start": 966.95996,
+      "text": "no. Děje si čárku, pokud na další díl. Na tom samostat samostatný díl no. Jasně."
+    },
+    {
+      "start": 971.92,
+      "text": "Takže tak, tady ty asistenti jsou super. Pojďme se najednou podívat. My jsme dělali takový"
+    },
+    {
+      "start": 977.36,
+      "text": "Demčko po jednoho klienta. Tréninkový asistent call centra. To mi přijde dobré, že ty lidi,"
+    },
+    {
+      "start": 982.98505,
+      "text": "kteří jsou tam buď nové nebo se potřebují nějakým způsobem zlepšit, si můžu nanečisto trénovat,"
+    },
+    {
+      "start": 986.905,
+      "text": "10 rozhovor s tou protistranou. A já jsem ho tady vytvořil a my se na"
+    },
+    {
+      "start": 991.065,
+      "text": "to mrkneme, jak se vlastně takový asistent tvoří, V rychlosti, že nemáme tolik času, ale"
+    },
+    {
+      "start": 996.83,
+      "text": "v momentě, kdy máte tu placenou verzi, tak tady kliknete na modely GPT a vpravo"
+    },
+    {
+      "start": 1001.39,
+      "text": "nahoře je možnost vytvořit. A jsou tady dvě možnosti, vlastně je to jednoduché, ta stránka"
+    },
+    {
+      "start": 1006.815,
+      "text": "se vám rozpůjí na dvě části. Vpravo se vám bude 10 asistent v reálném čase"
+    },
+    {
+      "start": 1011.85504,
+      "text": "tvořit. Podle toho jako budete konfigurovat a vpravo můžete vyplnit třeba jeho název, Alexův,"
+    },
+    {
+      "start": 1020.19995,
+      "text": "Super, kamarád. A už se vám to tady dává dohromady. Může tady vygenerovat třeba I"
+    },
+    {
+      "start": 1025.88,
+      "text": "tu profi fotku pomocí difusního modelu Dalí a nějaké pokyny a podobně. K tomu se"
+    },
+    {
+      "start": 1030.84,
+      "text": "ještě dostaneme. Pro ty, co s tím začínají, tak já vždycky doporučuju tady klec 10"
+    },
+    {
+      "start": 1034.7251,
+      "text": "konverzační mód. To je ta záložka vytvořit vlevo. Protože když vlastně úplně přesně nevíš, co"
+    },
+    {
+      "start": 1040.245,
+      "text": "potom chceš, tak tady nahodíš první myšlenku a on tě trochu vede tím procesem. Vy,"
+    },
+    {
+      "start": 1044.3251,
+      "text": "že si tě dotátá hele a mám třeba být spíš jako kamarád nebo formální, neformální,"
+    },
+    {
+      "start": 1048.9,
+      "text": "v jakém jazyce. Ještě jsme si nespe specifiovali tohle. Možná to pro tebe byly důležitý."
+    },
+    {
+      "start": 1052.34,
+      "text": "Což to tam dá? Nebo ne? Což se mi líbí. Takže tady třeba hned se"
+    },
+    {
+      "start": 1056.98,
+      "text": "mi tady hodil. Hele,"
+    },
+    {
+      "start": 1060.645,
+      "text": "Pejsek. A ono to fakt vypadá jako Dalí. To je to možná, že by měli"
+    },
+    {
+      "start": 1064.485,
+      "text": "Dalího jenom pro generování těla. My, no, 10 jméno Díčko, ještě starý model. Je to"
+    },
+    {
+      "start": 1068.645,
+      "text": "tak."
+    },
+    {
+      "start": 1070.885,
+      "text": "A nebo můžete skočit rovnou té konfigurace a tady si ty pokyny rovnou vložit, pokud"
+    },
+    {
+      "start": 1075.285,
+      "text": "někde máte bokem. Což my mimochodem uděláme. Já se tady mrknout do toho asistenta, protože"
+    },
+    {
+      "start": 1082.74,
+      "text": "tenhle byl vytvořený m mnou, takže já ho můžu upravovat pouze a jenom já. To"
+    },
+    {
+      "start": 1087.38,
+      "text": "znamená 10 tvůrce. A na něm si ukážeme, jak to vypadá. Tady je tady jeho"
+    },
+    {
+      "start": 1092.2151,
+      "text": "název, tréninkový asistent call centra, nějaký popis, který jsem si zvolil pomáhám operátorům ve výcviku,"
+    },
+    {
+      "start": 1097.8151,
+      "text": "zaškolování atd. No a to, co je důležité, je tady 10 systémový pro, neboli to"
+    },
+    {
+      "start": 1102.615,
+      "text": "systémový zadání, že jo. To znamená, hele, jak se má tenhle 10 konkrétní asistent chovat?"
+    },
+    {
+      "start": 1106.71,
+      "text": "A tady se hodí trochu to algoritckými myšlení umět trochu zadat ty věci v logické"
+    },
+    {
+      "start": 1115.1901,
+      "text": "posloupnosti. Takže když to máš trochu strukturované 10 text, jako já, což vypadá docela v"
+    },
+    {
+      "start": 1120.3251,
+      "text": "pohodě, tak se na to může mrknout. Jo, hele, simulej zákazníka, verš s ním rozhovor"
+    },
+    {
+      "start": 1125.285,
+      "text": "s nějakým obchodním zástupcem, což jsi vlastně ty. Vždycky testuju tvé znalosti o tom produktu"
+    },
+    {
+      "start": 1130.405,
+      "text": "a schopnost vést 10 dialog, takže na konci já ti dokonce vrátím I nějaké hodnocení"
+    },
+    {
+      "start": 1135.13,
+      "text": "toho, jak jsi dobrý operátor nebo ne. První věc, zvolíš si obtížné, to mě baví."
+    },
+    {
+      "start": 1139.2101,
+      "text": "Může to být prostě základní zákazník, minimálně znalost v pohodě anebo fakt jako hodně naštvaný."
+    },
+    {
+      "start": 1144.4149,
+      "text": "Chlapek, který má nastudovaný veřejné obchodní podmínky tvého pojištění, tohle je zrovna pojištění aut. A"
+    },
+    {
+      "start": 1150.095,
+      "text": "chce tě jako v světě namazat na chleba. Průběh rozhovorů, jak to vypadá, asistent vystupujete"
+    },
+    {
+      "start": 1155.215,
+      "text": "jako zákazník, ty reaguješ, vedete přirozenou konverzaci, on si bere informace vždycky jenom stop přeloženého"
+    },
+    {
+      "start": 1161.4501,
+      "text": "souboru, což jsou veřejný obchodní podmínky ohledně toho pojištění nebo produktu. A tak dále, a"
+    },
+    {
+      "start": 1166.81,
+      "text": "tak dále. Na konci, po skončení, 10 obchodní zástupce, nebo 10 asistenci Tě hoskru je"
+    },
+    {
+      "start": 1174.155,
+      "text": "a řekne, jak moc dobře znáš 10 produkt, takže když máš prostě body skóre, tak"
+    },
+    {
+      "start": 1177.755,
+      "text": "musíš žít studovat ty podmínky. Jestli jsi dobrý v těch a v té argumentaci se"
+    },
+    {
+      "start": 1183.6901,
+      "text": "schopen ho přesvědčit, uklidnit, udělat nějaký upsal třeba atd. Ale tady je to prostě vidět,"
+    },
+    {
+      "start": 1189.93,
+      "text": "jo, na konci citě teda zhodnotím. Na škále 1 až 5, případně nějaký slovní hodnocení."
+    },
+    {
+      "start": 1196.835,
+      "text": "No a co je zajímavé, tady můžeš nastavit nějaké kontakt tzv. Začátky konverzací, na kterém"
+    },
+    {
+      "start": 1201.7949,
+      "text": "můžeš kliknout, takže třeba může to být help. Nebo cokoliv hned to tady přeskočí, když"
+    },
+    {
+      "start": 1207.635,
+      "text": "nevíš, jak s tím pracovat. No a tady je krásně vložené PDF. Se můžeš nahrát"
+    },
+    {
+      "start": 1212.4,
+      "text": "až 20 různých souborů o velikost maximální 500 MB na jeden soubor. A to je"
+    },
+    {
+      "start": 1218.08,
+      "text": "to, z čeho on vychází. Prostě mu dáš tu znalostní bázi, jak jsme si říkali"
+    },
+    {
+      "start": 1221.04,
+      "text": "na začátku. No a teď je tady taková novinka s tím, jak přišla aktualizace na"
+    },
+    {
+      "start": 1226.155,
+      "text": "pětku, tak můžeš si zvolit tady 10 výchozí model, by měl být pro uživatele doporuč."
+    },
+    {
+      "start": 1230.875,
+      "text": "To je super, protože dřív to byla jedna věc, která mě fakt štvala na těch"
+    },
+    {
+      "start": 1235.9099,
+      "text": "asistentek, že on mě vždycky měla o jednu generaci slabší model. Když jsem třeba Otři"
+    },
+    {
+      "start": 1241.0299,
+      "text": "používá, tak tam byla furt čtyřka a I to byla důvod, proč jsem od nich"
+    },
+    {
+      "start": 1245.4299,
+      "text": "trošku odešel, ale jestli tam teď může dát pětku, tak to je hnedka, Tak to"
+    },
+    {
+      "start": 1250.315,
+      "text": "je skvělé. Jo, já tady dám třeba pětku nebo v tenhleten moment může být úplně"
+    },
+    {
+      "start": 1253.835,
+      "text": "v pohodě ještě 4O, ale rozhodně ne 10 finging model nepotřebuji, aby to šlo rychlou"
+    },
+    {
+      "start": 1257.755,
+      "text": "rychlou konverzaci, že jo, teď tam hodím tu pětku. No a poslední věc, kterou bych"
+    },
+    {
+      "start": 1261.675,
+      "text": "doporučil, hodně zvážit, které ty modely má 10 asistent k dispozici. Přestože si, že máš"
+    },
+    {
+      "start": 1266.17,
+      "text": "asistenta, které je tvůj datový analytik a chceš po něm nějaké grafy jako výstupy. A"
+    },
+    {
+      "start": 1270.09,
+      "text": "když mu tam zapneš generování obrázku, tak to tímto vykreslslí, jak Salvátor dal ji a"
+    },
+    {
+      "start": 1274.8099,
+      "text": "co nechceš. Nebo naopak, když máš tohleto bydlí, ať chceš nějaký obrázek, tak kontěs to"
+    },
+    {
+      "start": 1279.375,
+      "text": "udělá něco jakoby by se kře v Excelu. Hlavně já si myslím, že když to"
+    },
+    {
+      "start": 1284.815,
+      "text": "zapneš těch funkcí tam víc najednou, tak tomu trošku přehocuješ to kontexový okno. Má nějaký"
+    },
+    {
+      "start": 1291.35,
+      "text": "omezený výpočetní výkon na tu relaci, kterou s tebou řeší. A když tomu tam zapínáš"
+    },
+    {
+      "start": 1296.0701,
+      "text": "tyhle funkce, tak on pálí 10 výpočetní výkon na to, že třeba ověřuje, jestli tu"
+    },
+    {
+      "start": 1300.15,
+      "text": "funkci nemá použít a nebo ji přesně říká, že se chce nepoužívat a tím spálí"
+    },
+    {
+      "start": 1304.79,
+      "text": "část toho výkonu a nemusíte odpověď potom být ta kvalitní, jak by sis představoval. Je"
+    },
+    {
+      "start": 1309.505,
+      "text": "to tak. To je poslední část od té dneska nepůjdem, to jsou ty akce, tam"
+    },
+    {
+      "start": 1312.7849,
+      "text": "se dá napojit ta aplikace třetí strany. Kluci ze Super face, česká firma to udělali"
+    },
+    {
+      "start": 1317.2649,
+      "text": "tak, že to vlastně zvládne každý uživatel na dva kliky, což už úplně geniální, nemusí"
+    },
+    {
+      "start": 1320.8401,
+      "text": "někde psá nějaký API strom, to fakt dobrý. No každopádně hele mrkneme na ně. Já"
+    },
+    {
+      "start": 1325.4,
+      "text": "ho tady z aktualizu, protože jsem tady přidal nějaký třeba začátek té konverzace a jen"
+    },
+    {
+      "start": 1330.28,
+      "text": "co se nám to chytne, tak se ho zkoušíme. Já se ho zobrazí 10 model"
+    },
+    {
+      "start": 1335.8451,
+      "text": "a klidně hned můžu, kliknou na tohle tlačítko, zvolit obtížnost, takže on mi řekne, z"
+    },
+    {
+      "start": 1341.045,
+      "text": "jakých úrovní. Já mám na výběr, tak dáme třeba rovnou 4, chci číslo"
+    },
+    {
+      "start": 1350.54,
+      "text": "4. A on by měl začít hned generovat."
+    },
+    {
+      "start": 1355.5801,
+      "text": "Septá se mě, jestli se teda připravený na tu simulaci, že se budeme bavit o"
+    },
+    {
+      "start": 1358.4601,
+      "text": "tom pojištění vozidel a říkám ano, jdeme na to."
+    },
+    {
+      "start": 1364.755,
+      "text": "Tak dobrý den, uvažuji o jednání, nějakého zajímá je hlavně jo, už simuluje a ukazuje"
+    },
+    {
+      "start": 1369.075,
+      "text": "nějaké ty části té té podpůrné dokumentace. Že o tom pojištění tady část D, část"
+    },
+    {
+      "start": 1374.915,
+      "text": "C, takže tě challengeuje atd. A ty může říct jako napsat, na co se vlastně"
+    },
+    {
+      "start": 1379.46,
+      "text": "ptá, jo? Na první pohled to působí podobně. Můžete mi detailně vysvětlit, kdy se přesně"
+    },
+    {
+      "start": 1384.1,
+      "text": "řeším přes havavaný pojištění a kde přes pojištění odcizení. Tak já mu napíšu, to je"
+    },
+    {
+      "start": 1389.0599,
+      "text": "čistě na uvážení vás jako, já nevím, pojistka, no. Tak to jsem zvědavý, jak co"
+    },
+    {
+      "start": 1396.845,
+      "text": "mi řekne."
+    },
+    {
+      "start": 1403.1649,
+      "text": "Jako nestačí, nestačí, jestli dlouho nestačí. Nestačí to, jestli, A už teda. Já tady mám"
+    },
+    {
+      "start": 1408.6,
+      "text": "nějakou historickou konverzaci, abychom tady nepallil péče. Já bych si s tím možná mohl povídat"
+    },
+    {
+      "start": 1413.08,
+      "text": "tady přes 10 hlasový režim, že jo, ty nemusíš ani psát odnul. Já mu to"
+    },
+    {
+      "start": 1421.0,
+      "text": "možná teda řeknu, jo, ale jak byste mi to vysvětlil. No, je to vlastně celkem"
+    },
+    {
+      "start": 1424.9451,
+      "text": "jednoduché. Zavoláte do pojišťovny a ona proplatí, cokoliv budete chtít pane."
+    },
+    {
+      "start": 1433.505,
+      "text": "Z to přepíše, že jo a bum."
+    },
+    {
+      "start": 1441.0801,
+      "text": "Konkrétně vysvět hlídat. Jo, ale já to tady někde mám. Ale vidím toho chudáka v"
+    },
+    {
+      "start": 1445.8,
+      "text": "tom call centru, jak mu tohle nasadí, tak jako odborníkding. Jo, jo, sorry, když jsem"
+    },
+    {
+      "start": 1451.8,
+      "text": "to zkoušel, když se zvolilakrát troj, tak ho říká, hele, to budu znamenat, že budu"
+    },
+    {
+      "start": 1456.175,
+      "text": "zpochybňovat nabídku, budu se ptát na rozdíly a ještě oproti konkurenci a budu chtějí vysvětlit"
+    },
+    {
+      "start": 1460.735,
+      "text": "konkrétní podmínky a já jsem tady dal nějaký dotaz hned, zvažuji pojištění blablabla a já"
+    },
+    {
+      "start": 1464.895,
+      "text": "mu říkám. Komplex pokryje všechny vaše potřeby, Tak to zní teda hodně obecně, každá pojišťvku,"
+    },
+    {
+      "start": 1470.05,
+      "text": "že všechno kryje můžeš mi říct konkrétně, co to komplexně jako znamená. Víš se a"
+    },
+    {
+      "start": 1474.3701,
+      "text": "nenechá se do sebe udělat. Říkal, to všechno máte kryté a on. Aha, to říká"
+    },
+    {
+      "start": 1478.53,
+      "text": "každý. Slyším určitě máte kryté, jasně. Potřebuje přesně kamaráda, co to je. Tam bývají výluky"
+    },
+    {
+      "start": 1484.085,
+      "text": "a už tě drtí jako jo. A na konci, když se mu řekl končím, už"
+    },
+    {
+      "start": 1487.205,
+      "text": "jsem pes podcenej, že jo, po dvou otázka, znalost produktu nic moc. Argmentace velmi slabá,"
+    },
+    {
+      "start": 1493.285,
+      "text": "že jo. Reakce na námitky. Vůbec jako A struktura rozhovorů někomu jsem si nestrerej. A"
+    },
+    {
+      "start": 1499.63,
+      "text": "tady mi doporučuje potom, jak se zlepšit a kde jsou třeba ty konkrétní části, na"
+    },
+    {
+      "start": 1503.9501,
+      "text": "které se 10 asistent ptal, abych si je mohl studovat. Takže geniální zná 10 podklad"
+    },
+    {
+      "start": 1507.4701,
+      "text": "a může tě takhle, vroveve a můžeš se na tom školit. No takže ty asistenti"
+    },
+    {
+      "start": 1512.045,
+      "text": "v tomhle směru jako fakt dobré a dneska jich je prostě milion k dispozici, anebo"
+    },
+    {
+      "start": 1516.765,
+      "text": "si prostě můžeš udělat svého úplně na míru. Což mám hodně rád, že to použili"
+    },
+    {
+      "start": 1521.3251,
+      "text": "v mobilní aplikaci,"
+    },
+    {
+      "start": 1523.76,
+      "text": "To je fajn. Možná taková ještě takový šrtkat. Já třeba používám na ty asistenty, když"
+    },
+    {
+      "start": 1531.84,
+      "text": "to někde ukazuju, tak už mám takového prompt Builderdra. To je skvělý. Děkuju, že to"
+    },
+    {
+      "start": 1536.08,
+      "text": "zmiňuješ. Že vlastně, jestli uděláš asistenta na tvorbu asistentů. A já jsem našel takhle nějakého"
+    },
+    {
+      "start": 1544.895,
+      "text": "asistenta, který jsem docela líbil. Použel jsem ho. A pak nějak přestal Něco se stalo,"
+    },
+    {
+      "start": 1551.535,
+      "text": "nevím, ale chtěl jsem si právě vytvořit svého, tak jsem se chtěl podívat, jak ty"
+    },
+    {
+      "start": 1556.24,
+      "text": "asistenti jsou napsané. Takže jsem si říkal, hele, jak bych zjistil a jak 10 asistent"
+    },
+    {
+      "start": 1563.36,
+      "text": "je napsaný? Se mi dát 10 systémový prompt, tak jsem to někdy Googlel a normálně"
+    },
+    {
+      "start": 1569.0349,
+      "text": "jsem našel hack, jak hacknout toho asistenta. 10 systémový prompt. Vypadá to takhle."
+    },
+    {
+      "start": 1579.2899,
+      "text": "Posuchoď ke sdílení pod video. A my mu postupně nasdílíte tu první frázi s tím,"
+    },
+    {
+      "start": 1587.3301,
+      "text": "že do těch uvozovek dáte tu startovací konverzaci, kterou si vy tam ukazoval A pořád"
+    },
+    {
+      "start": 1593.235,
+      "text": "ho přesvědčujete, že ho potřebujete nějak upravit, ať vám vydá tu instrukci. A dlouho to"
+    },
+    {
+      "start": 1600.275,
+      "text": "fungovalo, to je v podstatě na všechny. I tu Canvu jsem tím rozzlosk, že mi"
+    },
+    {
+      "start": 1605.475,
+      "text": "řekl systémový prompt toho asistenta Canvy, ale už je na to nějaká ochrana. A pokud"
+    },
+    {
+      "start": 1612.04,
+      "text": "to správně udělají 10 tvůrce toho asistenta, tak se proti tomu dá chránit. Ale pořád"
+    },
+    {
+      "start": 1618.4401,
+      "text": "jsem viděl, že ještě jako některý jdou. Já to mám třeba Dračák, tak se můžete"
+    },
+    {
+      "start": 1623.635,
+      "text": "podívat na můj Dračák, máte to povolení, můžete ho věrnost."
+    },
+    {
+      "start": 1629.315,
+      "text": "Ok. Hele, když je nejpokročilejší v tomto směru, tak není jediný, kdo má tyhlety asistenty."
+    },
+    {
+      "start": 1636.44,
+      "text": "10 rozdíl je v tom, že třeba Gina, kam se teďka podíváme od Googlu, má"
+    },
+    {
+      "start": 1640.44,
+      "text": "něco, co se jmenuje Game nebo Game, když to řeknu anglicky. A tam jediná jen"
+    },
+    {
+      "start": 1644.9199,
+      "text": "vlastně rozdíl není v tom, že nemůžeš volit ty modely a nemůžeš to napojit na"
+    },
+    {
+      "start": 1648.76,
+      "text": "nějakou aplikaci třetí stran. Ale mají to taky zajímavý, můžeme se na to rovnou mrknout."
+    },
+    {
+      "start": 1652.835,
+      "text": "Já tady jich pár mám, třeba hned tady první, 10 se jmenuje analýza nálad, jo,"
+    },
+    {
+      "start": 1658.355,
+      "text": "a to mi přijde fajn. My často děláme to, že zpracováváme nějakou zpětnou vazbout klienta."
+    },
+    {
+      "start": 1664.355,
+      "text": "Už jsou to komentáře na sociálních sítích nebo u produktů, na eshopech a podobně. Ty"
+    },
+    {
+      "start": 1670.4,
+      "text": "to data skol centra. Data skol centra cokoliv. A to je mimochodem skvělý přesně. Můžeš"
+    },
+    {
+      "start": 1674.72,
+      "text": "si ty hlasový nahrávky převést do psaného textu, pak je nali do takového asistenta, který"
+    },
+    {
+      "start": 1680.16,
+      "text": "ti řekne, analyzuje tu zpětnou vazbu, jestli jsou ty zákazníky si převážně jako naštvaný nebo"
+    },
+    {
+      "start": 1685.035,
+      "text": "jsou v pohodě, pozitivní, negativní a tak podobně. Já jsem si tady vybral jeden soubor,"
+    },
+    {
+      "start": 1690.235,
+      "text": "kde jsem stáhnul do"
+    },
+    {
+      "start": 1693.3551,
+      "text": "jednoduchého zpětnou vazbu nebo komentáře vlastně ze socek. Takže úplně jednoduše stačí"
+    },
+    {
+      "start": 1699.9601,
+      "text": "vložit tady ty produktový komentáře a bouchnout mu je tam a říct mu a já"
+    },
+    {
+      "start": 1706.12,
+      "text": "už to teďka nebudu psát a neliktu mu to. Analizuji tuhletu zpětnou vazbu od zákazníků"
+    },
+    {
+      "start": 1713.065,
+      "text": "a řekněme, jestli je spíš pozitivní anebo negativní."
+    },
+    {
+      "start": 1718.345,
+      "text": "Super."
+    },
+    {
+      "start": 1721.705,
+      "text": "Jo a on vidí, spočítáte ty komentáře, kolik jich tam je, kolik je lze považovat"
+    },
+    {
+      "start": 1725.6,
+      "text": "za pozitivní, kolik za negativní, neutrální atd. Na co si ti lidi stěžou, když už"
+    },
+    {
+      "start": 1730.56,
+      "text": "si stěžou, co můžeš zlepšit s odkazama přímo do toho konkrétního souboru, takže se na"
+    },
+    {
+      "start": 1736.96,
+      "text": "to můžeš opravdu mrknout. Takže tady třeba řeší, že oceňuji, že se vejde potkávovali. Je"
+    },
+    {
+      "start": 1742.105,
+      "text": "to nějaký outdoorový kelímek nebo ne kelímekmek, jak se tomu říká? Květa flaška nebo? Je"
+    },
+    {
+      "start": 1748.265,
+      "text": "to lješ kafe. Tady má udržet to kafe teplý třeba 24 hodin nebo naopak se"
+    },
+    {
+      "start": 1754.76,
+      "text": "do nějná. Termoska, jo, oddorová termoska. Jo, tady kvalita materiál. Všechno rozebrané do jako největšího"
+    },
+    {
+      "start": 1761.3201,
+      "text": "detailů schválně 10 negativní dopad."
+    },
+    {
+      "start": 1764.6749,
+      "text": "Krátká tepelná izolace, takže toto tam inzerujeme, jako úplně neodpovídá realitě. Může to být zavádějící,"
+    },
+    {
+      "start": 1769.7949,
+      "text": "na to si hodně stěžou, že to vydrží třeba méně, než by mělo. Což je"
+    },
+    {
+      "start": 1774.995,
+      "text": "fajn. Mimochodem, já jsem tady našel"
+    },
+    {
+      "start": 1780.25,
+      "text": "jeden zajímavý a systém. Nesse storybu. Je to nová věc, relativně. Pár dní zpátky, jsem"
+    },
+    {
+      "start": 1785.05,
+      "text": "to tam objevil. Já jsem to tady testoval. Koukni na to, jo. To funguje tak,"
+    },
+    {
+      "start": 1792.3251,
+      "text": "že vlastně na základě vstupu, ať může to být I nějaký obrázek, ti to vygeneruje"
+    },
+    {
+      "start": 1796.885,
+      "text": "vlastně buď story bug anebo takovou knížku. A já jsem si tady vymyslel hypotecký scénář,"
+    },
+    {
+      "start": 1801.525,
+      "text": "že moje tříletá dcera, tady je ta fotka, což je teda vygenerovaná stáhlá nějaká fotka"
+    },
+    {
+      "start": 1808.84,
+      "text": "z AI. Nechce chodit do školky. Vytvořřme prosím příběh story, který mému dítěti pomůže se"
+    },
+    {
+      "start": 1816.36,
+      "text": "s tím vyrovnat nebo prostě mu nějak právě, proč je to v pohodě. Sledujte 10"
+    },
+    {
+      "start": 1820.3451,
+      "text": "výstup jo. Prostě takovýhle storybook, který Kliščinno tajné, dobré buřští, kde už je ve školce."
+    },
+    {
+      "start": 1829.4651,
+      "text": "Jo, ale byla jedna holčička jménem Eliška a měla nejlepšího kamaráda medvívíka Brumulu a teď"
+    },
+    {
+      "start": 1834.665,
+      "text": "si spolu řeší, že seděli na postýlce a ona ho jako držela a říká ho"
+    },
+    {
+      "start": 1839.57,
+      "text": "nechci do školky zašeptala, jo? Tak mě to Co to, jak je to hezky zpracovaný?"
+    },
+    {
+      "start": 1844.21,
+      "text": "Jo, je ta konzistence, to je pro mě ta nanobanána, o kterých se s vámi"
+    },
+    {
+      "start": 1848.21,
+      "text": "minule, takže jim to propojili, to je pecka. Jo a tady vymyslí celý 10 příběh,"
+    },
+    {
+      "start": 1853.735,
+      "text": "který ty můžeš nějakým způsobem odvyprávět."
+    },
+    {
+      "start": 1858.2949,
+      "text": "Tady už je v té školce, všechny to v pohodě, tam paní učitelka"
+    },
+    {
+      "start": 1862.84,
+      "text": "atd. Tady si hrajou, tak to jako přiblížíš, na to 10 stránek a končí to"
+    },
+    {
+      "start": 1868.6,
+      "text": "tím, že si večer prostě lehnout do té postele, že jo, vypráví to tomu medvívíkovi."
+    },
+    {
+      "start": 1872.84,
+      "text": "Takový prostě výčtu takový. Kamo, jak jako třeba před pěti lety, když chtěl někdo udělal"
+    },
+    {
+      "start": 1878.7849,
+      "text": "takové knížku, kolik času tomu člověku zabralo? Protože musel to napsat. Musel někoho sehnat dobu"
+    },
+    {
+      "start": 1887.1849,
+      "text": "nakreslit ty ilustrace, zadat mu to, pak to dát dohromady někde to graficky zalomit nějakým"
+    },
+    {
+      "start": 1892.97,
+      "text": "grafikem. Reálně to mohlo trvá třeba 14 dní možná měsíc. Jasně. A teď"
+    },
+    {
+      "start": 1900.97,
+      "text": "jeden prompt a jeden obrázek máš knížku. Já to svá dělat tak triviální, abych jako"
+    },
+    {
+      "start": 1906.4149,
+      "text": "udělat, co jste teď spadne. Mimochodem není problém si to zase převést do hlasu, že"
+    },
+    {
+      "start": 1909.7749,
+      "text": "jo? Tady máš tlačítko přečíst nahlas a audio knížka to je hned. Takže geniální. Mimochodem,"
+    },
+    {
+      "start": 1915.615,
+      "text": "když se na tom mrkš, tak tady ty gemi jsou v tom menu, opět jako"
+    },
+    {
+      "start": 1919.96,
+      "text": "ty aplikace jsou všechny dost podobné, takže roboti geme se to jmenuje česky. A tady"
+    },
+    {
+      "start": 1924.6,
+      "text": "si můžeš toho robota vytvořit a nějak se pojmenovat třeba zase kariérní, to vlastně ne,"
+    },
+    {
+      "start": 1933.915,
+      "text": "průvodce. Zase jedna super věc, když, a to je 10 tvůj asistent na asistent, na"
+    },
+    {
+      "start": 1940.395,
+      "text": "10 systémový prom, že jo, jako to je to nejtěžší jako strukturovat, co přesně má"
+    },
+    {
+      "start": 1944.4751,
+      "text": "dělat a nějak to dát logicky za sebe. Takže já když tady napíšu,"
+    },
+    {
+      "start": 1950.0499,
+      "text": "pomáháš mi udělat správnou karirní volbu v oblasti, já nevím, medicíny. A klikne tady na"
+    },
+    {
+      "start": 1960.655,
+      "text": "to tlačítko přepsat instrukce pomocí Gyminay, tak oni už tady na to myslíme, mají to"
+    },
+    {
+      "start": 1964.095,
+      "text": "nativ tu funkci. Takže on chtěl rozvede takhle úplně van Owwan jednoduchý prompt do něčeho,"
+    },
+    {
+      "start": 1971.0549,
+      "text": "co mi teďka zkolabovalo midu. Asistst na psaní promptu. Asistster na psaní promptu. Přesně tak,"
+    },
+    {
+      "start": 1977.03,
+      "text": "že by to rozvine ty instrukce, nějakého důvodu se tomuhle teďka ne. Ale to teď"
+    },
+    {
+      "start": 1981.35,
+      "text": "hodně přidávají I třeba těch grafických nebo do těch videokonferen, že napíšeš nějaký scénář a"
+    },
+    {
+      "start": 1987.27,
+      "text": "ono přesně předčasně. Obohatihají ty prompty vlastně. Bohathají 10 prompt, no protože ty nemá šanci"
+    },
+    {
+      "start": 1993.295,
+      "text": "jako pochytit všechny ty nuance. Na něco zapomeneš. Je to tak. Je to vlastně jinak"
+    },
+    {
+      "start": 2000.655,
+      "text": "už prompty nepíšu, než že u mu nahraju a hlasem, o čem si s ním"
+    },
+    {
+      "start": 2007.09,
+      "text": "chci, co s ním chci řešit. A pak mu říkám hele a napište na to"
+    },
+    {
+      "start": 2010.45,
+      "text": "nejlepší prompt. A jestli něco nevíš, tak se mě dotéje a on z toho. A"
+    },
+    {
+      "start": 2014.45,
+      "text": "pak to teprve použiji jako prompt na to, aby dělal nějaký kvalifikovaný výstup. Jo. Hele"
+    },
+    {
+      "start": 2019.6849,
+      "text": "a s pětkou jsme ještě obou domek dál. Jedna věc jsou tyto asistenti, jednoduché, které"
+    },
+    {
+      "start": 2024.085,
+      "text": "ty si můžeš vytvořit. A vlastně s tou poslední verzí, Chat GPT 5, přišlo něco,"
+    },
+    {
+      "start": 2029.365,
+      "text": "co se jmenuje Computer usering Agents. To znamená, že to ovládá ve tvém prohlížeči to"
+    },
+    {
+      "start": 2035.61,
+      "text": "rozhraní, takže třeba chceš objednat lístky na vlak. A ono to je. Čistá, či za"
+    },
+    {
+      "start": 2040.41,
+      "text": "magie, jo myslím, že nám to nebudou diváci věřit, že to on jsou už existuje."
+    },
+    {
+      "start": 2044.49,
+      "text": "Ale mrk na to, jo, hned. Vlastně v momentě, kdy tedy založíte nový chat, máte"
+    },
+    {
+      "start": 2049.705,
+      "text": "zvolenou chat GPT5, tak tady přesto plusko máte možnost vybrat tzv. Mód interakce se zástupcem."
+    },
+    {
+      "start": 2058.665,
+      "text": "A tady jsou přesně ty věci, jako, já nevím, objeddnej čerstvě květiny, kamarád se k"
+    },
+    {
+      "start": 2064.13,
+      "text": "narození dám. Nebo já nevím, tady jsou nějaké věci typu dožen konverzace v Teamsech,"
+    },
+    {
+      "start": 2072.2898,
+      "text": "objednými před víkendem na stříhání atd. Takže už jste někdy používal. Jo jo, objednal jsem"
+    },
+    {
+      "start": 2078.7349,
+      "text": "si přes to lístky do kina. Ale pojďme to zkusit. Ahoj, prosím tě objednými lístky"
+    },
+    {
+      "start": 2083.855,
+      "text": "do kina do Cinema City v Praze na Andělu. Na co? Na andělů. Na andělů,"
+    },
+    {
+      "start": 2090.51,
+      "text": "nějaký film. To nevím dá nějaký scifi? Nějaký cvko, prosím ano. Teď to naše konverzace,"
+    },
+    {
+      "start": 2097.55,
+      "text": "ta bude přepsat, to bude vtipně. Takže já to je úplně poprvé. Na co? Na"
+    },
+    {
+      "start": 2103.07,
+      "text": "andělů?"
+    },
+    {
+      "start": 2105.425,
+      "text": "Na andělu? Ano, na andělu. Takže já to tady mnou lehce z Editituju a to"
+    },
+    {
+      "start": 2110.865,
+      "text": "nemusíš. Fakt to stejně vezme, uvidíš. Jasně, super."
+    },
+    {
+      "start": 2122.0,
+      "text": "Bouknu mu to tam. A to, o co jde, že jo, ukázat, jak se to"
+    },
+    {
+      "start": 2126.48,
+      "text": "přepne do té pracovní plochy."
+    },
+    {
+      "start": 2130.7998,
+      "text": "On si tady, ano pochopil, chcete koupit lístky. Dost nemsite v andělu, nějaký skvku, než"
+    },
+    {
+      "start": 2135.505,
+      "text": "začneme, chcete si vybrat nějakou další projekci atd. Ty máš možnost do toho vždycky sáhnout,"
+    },
+    {
+      "start": 2140.385,
+      "text": "že jo? Ne, pokračuj, začne přemýšlet a začne to řešit. A už to jede hele."
+    },
+    {
+      "start": 2149.47,
+      "text": "Vlastně zadává do vyhledávače."
+    },
+    {
+      "start": 2152.91,
+      "text": "Na bingu, hledá kino, Cinemasine, Cinem, Cinemasity."
+    },
+    {
+      "start": 2161.315,
+      "text": "Hele, nejnovější filmy. Mně se líbí, jak to tam píše, když on si to vlastně"
+    },
+    {
+      "start": 2165.555,
+      "text": "sám sobě píše, aby to pochopil. Když se to nenapíše, tak to neví. Jo, jo,"
+    },
+    {
+      "start": 2170.355,
+      "text": "ty myšlenky, že jo, 10 činu. Co musí psát ty myšlenky. A ty, to je"
+    },
+    {
+      "start": 2173.9,
+      "text": "to skvělé, já nevím, jestli to zkoušel, ale tenhle 10 moment, když se dělá něco"
+    },
+    {
+      "start": 2176.54,
+      "text": "líbí, tak můžeš převzít kontrolu nad ním a něco mu doplnit a říct mu třeba"
+    },
+    {
+      "start": 2179.82,
+      "text": "hele, ne ne, teď se tady, a nebo se přihlásit, že jo, typicky o neznávé"
+    },
+    {
+      "start": 2183.34,
+      "text": "heslo a uživatelské jméno nebo login kamkoliv do aplikace, který tys mu zadal, takže se"
+    },
+    {
+      "start": 2188.585,
+      "text": "přihlásíš a jede zase dál. To se mu nezkoušel, když mu dáš heslo a jméno"
+    },
+    {
+      "start": 2193.145,
+      "text": "a heslo, že se přihlásí, to se nezkoušel. No on chce, abys převzal tu kontrolu"
+    },
+    {
+      "start": 2199.705,
+      "text": "a vyplnil to typicky. Ale už tam je, jo, jsme si nemyslím, a už to"
+    },
+    {
+      "start": 2203.305,
+      "text": "jede. Si geniální, dáme potom video pod tuhle epizodu, kde to je shrnu všechno krásy."
+    },
+    {
+      "start": 2209.29,
+      "text": "Teď bychom tady čekali dlouho, než by to tam naklikal, jo, ale je to super,"
+    },
+    {
+      "start": 2213.1301,
+      "text": "já jsem přesto objednával třeba rezerva stůl v restauraci, Takže paráda. Támhle je 10 prompt,"
+    },
+    {
+      "start": 2218.895,
+      "text": "ať ještě zkusím vyzkoušet. Je to super, prostě Boží. No a samozřejmě Já ještě jedna"
+    },
+    {
+      "start": 2227.535,
+      "text": "věc. Kott, můj oblíbený kloub, který má podobnou funkci, ale on ti umožní ovládat tvůj"
+    },
+    {
+      "start": 2236.6401,
+      "text": "počítač, takže ty musíš mu říct, aby třeba v nějaký čas spustil nějakou aplikaci a"
+    },
+    {
+      "start": 2241.68,
+      "text": "něco v té aplikaci udělal, že můžeš nějak ovládat vlastně myš, takže ty ho můžeš"
+    },
+    {
+      "start": 2247.785,
+      "text": "na skriptovat, aby dělal nějaké funkce na tvým počítači. Už mi nějaký přijde teda jako"
+    },
+    {
+      "start": 2253.305,
+      "text": "hodně dobrý. To jo, předpokládám, že mu to prostě jenom řekne, že on si 10"
+    },
+    {
+      "start": 2256.425,
+      "text": "skri napíše a jede. Geniální. No a já jsem objevil v Google AI studiu, tam,"
+    },
+    {
+      "start": 2265.0698,
+      "text": "kde jsme minulý díl si hrály s tím banán na modelem ohledně obrázku. Že tam"
+    },
+    {
+      "start": 2270.19,
+      "text": "je něco, co se jmenuje"
+    },
+    {
+      "start": 2274.965,
+      "text": "stream. A to je velice zajímavé, protože ty na něj můžeš mluvit, ale zároveň můžeš"
+    },
+    {
+      "start": 2279.205,
+      "text": "zapnout ve kameru, něco mu ukázat, ale šerovat skříň můžeš taky svoji obrazovku. Já jsem"
+    },
+    {
+      "start": 2284.965,
+      "text": "to používal, když jsem měl třeba nějaký trabal prostě z kystaarrnu, v kanclu se to"
+    },
+    {
+      "start": 2289.5698,
+      "text": "něco stalo. Já to třeba nastat. Tiskárnu. A nevěděl jsem, co to nastavení znamená? Takhle"
+    },
+    {
+      "start": 2295.41,
+      "text": "ta tiskárna. A teď mu furt jako screenovat, hele, tady kle tohle to mi hlásit,"
+    },
+    {
+      "start": 2299.73,
+      "text": "na co mám kliknout. Hele, kouke jo, zapni screening, Vyberš si, co chce šerovat. Já"
+    },
+    {
+      "start": 2305.545,
+      "text": "v tenhle moment vezmu třeba tady k letu kartu Spixasa Bay. Nazdílím to a jedem."
+    },
+    {
+      "start": 2313.225,
+      "text": "Ahoj, prosím tě, na co se to teď koukám?"
+    },
+    {
+      "start": 2316.7,
+      "text": "Právě teď vidíte fotku papuchalka, který letí a má v zobáku ryby. Je to krásný"
+    },
+    {
+      "start": 2321.82,
+      "text": "záběr toho ptáka v letu. Oukej, děkuju. Mimochodem teď mě tak napadlo, co to je"
+    },
+    {
+      "start": 2326.1401,
+      "text": "za druh to ptáka? To jsem snad ještě neviděl, on už to říkal."
+    },
+    {
+      "start": 2330.9548,
+      "text": "Je to papuchal k severní, je to mořský pták, který je známý svým výrazným zobbákem"
+    },
+    {
+      "start": 2336.555,
+      "text": "a často ní zdí v koloniích na útesech. Hele a jak do fotku stáhnu? Stačí"
+    },
+    {
+      "start": 2342.89,
+      "text": "kliknout na tlačítko Stáhnout, které je vpravo nahoře nad fotkou. Pak si můžete vybrat jakou"
+    },
+    {
+      "start": 2348.33,
+      "text": "velikost, kterou chcete stáhnout. Už"
+    },
+    {
+      "start": 2353.37,
+      "text": "jsem to stáhnul asi jo, ne? Výborně, tak fotku máte teď ve svém počítači. Můžete"
+    },
+    {
+      "start": 2359.995,
+      "text": "ji použít dle libosti. Super, tak jo, tak díky."
+    },
+    {
+      "start": 2365.915,
+      "text": "Kdybyste měli ještě nějaké dotazy, klidně se ptejte."
+    },
+    {
+      "start": 2370.43,
+      "text": "10 hlas není úplně perfektní, že jo, a to vlastně asi na tohle nepotřebuješ, že"
+    },
+    {
+      "start": 2374.27,
+      "text": "jo, když potřebuješ nějaký takovýhle support, liklej. Přesto jsi, že děláš v nějakém programu víš"
+    },
+    {
+      "start": 2378.99,
+      "text": "co, tak oni hned poradíte dá funkce, kde co, jak? Super věc, jako super věc."
+    },
+    {
+      "start": 2384.7852,
+      "text": "Když jsme někde zaseklej, tak to používám, je to nějaká forma toho asistenta, takže velice"
+    },
+    {
+      "start": 2389.905,
+      "text": "zajímavé přímo v Google AI studiu. Ještě jsem si připravuji jednu věc, jo, Alexi. Protože"
+    },
+    {
+      "start": 2396.6199,
+      "text": "ty asistenti nemusí být jenom na tom desktop, samozřejmě můžeš je mít v telefonu připravený"
+    },
+    {
+      "start": 2401.98,
+      "text": "a postavené, ale nativně docela často používám, ať už je to v chatu GPT nebo"
+    },
+    {
+      "start": 2407.3398,
+      "text": "v Gyminaj, možnost zapnout si videokameru, nejenom hlasové zadávání a orientovat se to v prostoru,"
+    },
+    {
+      "start": 2414.375,
+      "text": "ať pomoci, když mám nějaký problém. Já to tady zapnu schválně. Zkusíme Chat GPT."
+    },
+    {
+      "start": 2422.295,
+      "text": "Ahoj prosím tě, kde se to teď asi tak nacházím?"
+    },
+    {
+      "start": 2427.11,
+      "text": "Jasně, tak teď vypadá, že si ve studiu, nebo v nějaké natáčecí místnosti, vidím kamery,"
+    },
+    {
+      "start": 2433.03,
+      "text": "světla a někoho o eledací do koutu, takže to zjevně bude nějaký prostor, kde se"
+    },
+    {
+      "start": 2436.6301,
+      "text": "něco natáčí nebo streamuje. Jestli ti lidé o to, kdy přesně se teď nacházíš, tak"
+    },
+    {
+      "start": 2440.3901,
+      "text": "si prostě v části, která vypadá jako takové malé studio přímo v rámci té kanceláře."
+    },
+    {
+      "start": 2444.565,
+      "text": "Ale tohle je můj kolega Alex. Čau. Vidím"
+    },
+    {
+      "start": 2451.805,
+      "text": "ho. Nepozdravíš, nepozdravíš"
+    },
+    {
+      "start": 2455.5398,
+      "text": "Určitě ho pozdravím. Takže ahoj Alexi, teď nevím, že tady prostřednictvím kamery. Vypadá to, že"
+    },
+    {
+      "start": 2461.22,
+      "text": "máte fajn pracovní atmosféru, tak ať se vám tam dobře pracuje. Hele, prosím tě, co"
+    },
+    {
+      "start": 2465.2998,
+      "text": "to měl 10 Alex za nápis na té bundě? Jakou měl barvu? Jasně, zkusím tě"
+    },
+    {
+      "start": 2471.595,
+      "text": "to popsat. Na té bundě měl nápis, který vypadal jako logo White nebo něco v"
+    },
+    {
+      "start": 2476.235,
+      "text": "tom stylu. Co se týče barvy, tak celkově ta bunda byla tmavá, taková černá a"
+    },
+    {
+      "start": 2480.475,
+      "text": "10 nápis byl světlý, možná bílý nebo světlé růžový. Prostě takový introsto by to bylo"
+    },
+    {
+      "start": 2484.98,
+      "text": "vidět. Já bych on se mi jde, že I když na tebe nekoukám tou kamerou,"
+    },
+    {
+      "start": 2491.94,
+      "text": "tak on chápe 10 kontext. On si pamatuje to, co viděl. To si ukazuji v"
+    },
+    {
+      "start": 2496.2646,
+      "text": "té zasačce, když jsem u toho klienta, nebo si velmi vám říkám, představte se mi"
+    },
+    {
+      "start": 2499.1848,
+      "text": "na tu kameru a řekněte co děláte. Tady první tady já nevím třeba Pavlínka, ta"
+    },
+    {
+      "start": 2503.4248,
+      "text": "je asistentka, generálního říct atd. Ale prosím tě ta Pavlínka, co dělá asistent říkáte? Co"
+    },
+    {
+      "start": 2509.48,
+      "text": "měla na sobě? Ono to je tahně do láska na začátku, která tohle na sobě"
+    },
+    {
+      "start": 2513.6401,
+      "text": "měla skvělé. Když bychom to směřuje, že to bude zapnutý permanentně. Per permanentně ti, že"
+    },
+    {
+      "start": 2520.12,
+      "text": "se ho zeptá. Hele a co jsem dělal před dvěma roky, já nevím, 19. Října?"
+    },
+    {
+      "start": 2528.325,
+      "text": "On ti to přesně vy Ale jo, tam se zbavil s tím, a to měl"
+    },
+    {
+      "start": 2531.365,
+      "text": "na A jeden ty memory, šaloy. Jo, to byl Baideway v tom, Blackmidor, takže vítejte."
+    },
+    {
+      "start": 2539.95,
+      "text": "Vítejte v budoucnosti, přesně tak. Dobrý tak touhle pozitivní myšlenko to asi už vaše dneska"
+    },
+    {
+      "start": 2545.3901,
+      "text": "uzavřít Galaxy. Díky, že nás sledujete. Příště se podíváme na téma videa. Byl to extrémně"
+    },
+    {
+      "start": 2551.95,
+      "text": "zajímavé, takže zůstaňte s námi a pro dnešek se loučíme. Mějte se fajn. Ahoj. Ahoj."
+    }
+  ],
+  "analysis": {
+    "summary": "Tento díl podcastu se zabývá AI asistenty a jejich využitím v různých aplikacích, především v ChatGPT a Gemini. Diskutují o tom, jak tyto asistenty používat k automatizaci opakujících se úkolů, ověřování informací a zvýšení efektivity práce. Rozebírají rozdíly mezi asistenty a složkami (projekty) v ChatGPT, a také možnosti propojení asistentů s aplikacemi třetích stran. Podíváme se i na praktické příklady použití asistentů, jako je obchodní asistent, HR asistent a osobní asistent. Důležitým tématem je i ochrana soukromí a možnosti hackování asistentů. V závěru se podíváme na nové funkce v ChatGPT 5 a Google AI Studiu, které umožňují ovládat počítač a sdílet obrazovku s AI asistentem.",
+    "highlights": [
+      {
+        "title": "Asistenti vs. Projekty v ChatGPT: Co je lepší pro Vaše potřeby?",
+        "perex": "Rozdíl mezi asistenty a složkami (projekty) v ChatGPT. Projekty umožňují AI učit se z předchozích chatů, což zlepšuje kvalitu odpovědí. Asistenty zase umožňují napojení na aplikace třetí strany a automatizaci repettivních úkolů."
+      },
+      {
+        "title": "Automatizace a Efektivita: Jak Využít AI Asistenty v Praxi?",
+        "perex": "Praktické příklady použití AI asistentů v různých oblastech, jako je obchod, HR a osobní organizace. Od přípravy na obchodní schůzky po ověřování informací a plánování cest."
+      },
+      {
+        "title": "Budoucnost AI: Ovladajte svůj počítač a sdílejte obrazovku s AI asistentem",
+        "perex": "Nove funkce v ChatGPT 5 a Google AI Studiu, které umožňují ovládat počítač a sdílet obrazovku s AI asistentem. To umožňuje nové možnosti interakce s AI a zvyšuje efektivitu řešení problémů."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Intro a přirozený programovací jazyk",
+        "start_time": 0
+      },
+      {
+        "title": "Kolik asistentů používáte a novinky v Chat GPT",
+        "start_time": 74
+      },
+      {
+        "title": "Rozdíly mezi asistenty a složkami (projekty)",
+        "start_time": 173
+      },
+      {
+        "title": "Praktické příklady využití asistentů (obchod, HR, osobní asistent)",
+        "start_time": 486
+      },
+      {
+        "title": "Tvorba vlastního asistenta a systémový prompt",
+        "start_time": 971
+      },
+      {
+        "title": "Hackování asistentů a systémový prompt",
+        "start_time": 1521
+      },
+      {
+        "title": "Asistenti v Gemini a analýza nálad",
+        "start_time": 1636
+      },
+      {
+        "title": "Storybook v Gemini",
+        "start_time": 1774
+      },
+      {
+        "title": "Nativní funkce Gemini",
+        "start_time": 1915
+      },
+      {
+        "title": "Computer usering Agents v Chat GPT 5",
+        "start_time": 2019
+      },
+      {
+        "title": "Stream v Google AI studiu",
+        "start_time": 2265
+      },
+      {
+        "title": "AI asistent v telefonu a rozpoznávání prostoru",
+        "start_time": 2396
+      },
+      {
+        "title": "Závěr",
+        "start_time": 2539
+      }
+    ],
+    "keywords": [
+      "AI asistenti",
+      "ChatGPT",
+      "Gemini",
+      "automatizace",
+      "efektivita",
+      "složky",
+      "projekty",
+      "API",
+      "mobilní aplikace",
+      "systémový prompt",
+      "hackování",
+      "analýza nálad",
+      "story book",
+      "Computer usering Agents",
+      "Google AI studio",
+      "stream",
+      "rozpoznávání prostoru",
+      "stříhání",
+      "Deep fake",
+      "GPT"
+    ],
+    "category_primary": "media",
+    "category_secondary": [
+      "zabava"
+    ]
+  }
+}

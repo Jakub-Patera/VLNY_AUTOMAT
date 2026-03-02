@@ -4,7 +4,7 @@ import json
 from datetime import datetime
 from typing import List, Dict, Any, Optional
 
-DB_PATH = os.getenv("DB_PATH", "/app/data/automation.db")
+DB_PATH = os.getenv("DB_PATH", "data/automation.db")
 EXPORT_DIR = "exports"
 
 # Ensure data directory exists
@@ -33,8 +33,13 @@ def init_db():
             created_at TIMESTAMP
         )
     ''')
+<<<<<<< HEAD
 
     # Table for storing full analysis data
+=======
+    
+    # NEW: Table for storing full analysis data (with categories)
+>>>>>>> origin/main
     cursor.execute('''
         CREATE TABLE IF NOT EXISTS episodes (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -48,11 +53,25 @@ def init_db():
             category_secondary_2 TEXT
         )
     ''')
+<<<<<<< HEAD
 
     # Safe migration: add category columns if episodes table already existed without them
     _migrate_episode_categories(cursor)
 
     # Virtual table for FTS5 search
+=======
+    
+    # Safe migration for existing tables (won't crash if they already exist)
+    try:
+        cursor.execute("ALTER TABLE episodes ADD COLUMN category_primary TEXT")
+        cursor.execute("ALTER TABLE episodes ADD COLUMN category_secondary_1 TEXT")
+        cursor.execute("ALTER TABLE episodes ADD COLUMN category_secondary_2 TEXT")
+    except sqlite3.OperationalError:
+        pass # Columns already exist
+        
+    # NEW: Virtual table for FTS5 search
+    # Recreate table to ensure correct schema (standard FTS5, no external content)
+>>>>>>> origin/main
     cursor.execute("DROP TABLE IF EXISTS episodes_fts")
     cursor.execute('''
         CREATE VIRTUAL TABLE episodes_fts USING fts5(
@@ -219,10 +238,20 @@ def insert_episode(data: Dict[str, Any]):
         transcript_text = " ".join([t.get("text", "") for t in data["transcript"]])
 
     keywords_text = " ".join(analysis.get("keywords", []))
+<<<<<<< HEAD
 
+=======
+    
+    category_primary = analysis.get("category_primary")
+    category_secondary = analysis.get("category_secondary", [])
+    cat_sec_1 = category_secondary[0] if len(category_secondary) > 0 else None
+    cat_sec_2 = category_secondary[1] if len(category_secondary) > 1 else None
+    
+>>>>>>> origin/main
     try:
         # Upsert — preserve existing categories if the new data has none
         cursor.execute('''
+<<<<<<< HEAD
             INSERT INTO episodes
                 (filename, podcast, episode, created_at, json_data,
                  category_primary, category_secondary_1, category_secondary_2)
@@ -238,6 +267,20 @@ def insert_episode(data: Dict[str, Any]):
         ''', (filename, podcast, episode_title, datetime.now(), json_str,
               cat_primary, cat_sec_1, cat_sec_2))
 
+=======
+            INSERT INTO episodes (filename, podcast, episode, created_at, json_data, category_primary, category_secondary_1, category_secondary_2)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(filename) DO UPDATE SET
+                podcast=excluded.podcast,
+                episode=excluded.episode,
+                json_data=excluded.json_data,
+                created_at=excluded.created_at,
+                category_primary=excluded.category_primary,
+                category_secondary_1=excluded.category_secondary_1,
+                category_secondary_2=excluded.category_secondary_2
+        ''', (filename, podcast, episode_title, datetime.now(), json_str, category_primary, cat_sec_1, cat_sec_2))
+        
+>>>>>>> origin/main
         episode_id = cursor.lastrowid
         if not episode_id:
             cursor.execute("SELECT id FROM episodes WHERE filename = ?", (filename,))
@@ -258,11 +301,36 @@ def insert_episode(data: Dict[str, Any]):
     finally:
         conn.close()
 
+def update_episode_categories(filename: str, category_primary: str, category_secondary: List[str], full_json_data: dict):
+    """Aktualizuje pouze kategorie a příslušný JSON dump u existující epizody v DB."""
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    
+    cat_sec_1 = category_secondary[0] if len(category_secondary) > 0 else None
+    cat_sec_2 = category_secondary[1] if len(category_secondary) > 1 else None
+    json_str = json.dumps(full_json_data, ensure_ascii=False)
+    
+    try:
+        cursor.execute('''
+            UPDATE episodes 
+            SET category_primary = ?, 
+                category_secondary_1 = ?, 
+                category_secondary_2 = ?,
+                json_data = ?
+            WHERE filename = ?
+        ''', (category_primary, cat_sec_1, cat_sec_2, json_str, filename))
+        conn.commit()
+    except Exception as e:
+        print(f"Error updating categories in DB: {e}")
+    finally:
+        conn.close()
+
 def search_episodes(query: str) -> List[Dict[str, Any]]:
     conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
     try:
         cursor.execute('''
+<<<<<<< HEAD
             SELECT
                 e.filename,
                 e.podcast,
@@ -271,6 +339,16 @@ def search_episodes(query: str) -> List[Dict[str, Any]]:
                 e.category_primary,
                 e.category_secondary_1,
                 e.category_secondary_2
+=======
+            SELECT 
+                e.filename, 
+                e.podcast, 
+                e.episode,
+                e.category_primary,
+                e.category_secondary_1,
+                e.category_secondary_2,
+                snippet(episodes_fts, 3, '<b>', '</b>', '...', 64) as preview
+>>>>>>> origin/main
             FROM episodes_fts f
             JOIN episodes e ON f.rowid = e.id
             WHERE episodes_fts MATCH ?
@@ -285,14 +363,42 @@ def search_episodes(query: str) -> List[Dict[str, Any]]:
                 "filename": row[0],
                 "podcast": row[1],
                 "episode": row[2],
+<<<<<<< HEAD
                 "preview": row[3],
                 "category_primary": row[4],
                 "category_secondary": secondary,
+=======
+                "category_primary": row[3],
+                "category_secondary_1": row[4],
+                "category_secondary_2": row[5],
+                "preview": row[6]
+>>>>>>> origin/main
             })
 
         return results
     except Exception as e:
         print(f"Search error: {e}")
+        return []
+    finally:
+        conn.close()
+
+def get_all_episodes() -> List[Dict[str, Any]]:
+    """Vrátí všechny epizody v databázi ke zpětné synchronizaci. Vrací plná JSON data."""
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    
+    try:
+        cursor.execute('SELECT json_data FROM episodes')
+        results = []
+        for row in cursor.fetchall():
+            try:
+                data = json.loads(row[0])
+                results.append(data)
+            except:
+                pass
+        return results
+    except Exception as e:
+        print(f"Error fetching all episodes: {e}")
         return []
     finally:
         conn.close()

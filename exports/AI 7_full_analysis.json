@@ -1,0 +1,2200 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "AI ve veřejné správě: V Estonsku dobrý sluha, v Číně špatný pán",
+  "filename": "AI 7_full.mp4",
+  "transcript": [
+    {
+      "start": 1.04,
+      "text": "Ahoj a vítejte u dalšího dílu našeho podcastu na 3 AI, který je součástí studia"
+    },
+    {
+      "start": 5.68,
+      "text": "vlny. Všechny naše díly a spoustu dalšího super obsahu najdete na stránkách w.vl.cz. Ahoj Alexi."
+    },
+    {
+      "start": 12.88,
+      "text": "Ahoj. Ahoj Zdeňku. Super. Dneska je naše téma umělá inteligence ve veřejné správě."
+    },
+    {
+      "start": 21.705,
+      "text": "A mám takový pocit, jak jsem koukal do přípravy, že tohle bude hodně tvé paréta"
+    },
+    {
+      "start": 26.345,
+      "text": "Alexi, protože ty se věnuješ, že o tomuhle tématu celkem aktivně Se vlastně na té"
+    },
+    {
+      "start": 32.72,
+      "text": "platformě AI ve veřejné správě v rámci České asociace umělý inteligence. Poslední dva roky jsem"
+    },
+    {
+      "start": 38.399998,
+      "text": "tě viděl na pódiu hluboký nad Vltavou, kde je největší konference na téma umělý inteligence"
+    },
+    {
+      "start": 44.239998,
+      "text": "a jaký implementovat do veřejné správy. A dneska to už nebude žádný nudný úřednický díl."
+    },
+    {
+      "start": 50.055,
+      "text": "Podíváme se I do zahraničí. Zaregistroval jsem v přípravě I nějaké věci, které se týkají"
+    },
+    {
+      "start": 54.695004,
+      "text": "I vězní brány. Vezměte projektu Star Gaate, a protože jsem velký fanoušek vězní brány. Předpokládám,"
+    },
+    {
+      "start": 60.48,
+      "text": "že to nebude úplně dneska v Goaudech, ale že se mrkneme do Ameriky. Je to"
+    },
+    {
+      "start": 64.96,
+      "text": "tak, že jo? Je to tak. Nevíme teda jisti, jestli třeba Donut Trump není gót."
+    },
+    {
+      "start": 71.44,
+      "text": "To je třeba Fred říct. Post faktickou dobu a všechny věci kolem videa a sorry"
+    },
+    {
+      "start": 76.825005,
+      "text": "si odkazujeme na minulý díl, už máme za sebou. Ale vlastně když jsme u toho,"
+    },
+    {
+      "start": 82.185005,
+      "text": "že v prvním díle jsme řešili, že umělá inteligence fakt prostupuje vlastně všema částmi našeho"
+    },
+    {
+      "start": 87.785,
+      "text": "života. Hodně jsme řešili ta data atd. A určitě bylo fér se věnovat I té"
+    },
+    {
+      "start": 92.42,
+      "text": "veřejné správy, protože to je věc, ve které spousta lidí pracuje, má k tomu blízko"
+    },
+    {
+      "start": 96.979996,
+      "text": "a ty se s tím vlastně jakoby občan taky potkáváš. A máš pocit, že tam"
+    },
+    {
+      "start": 100.82,
+      "text": "by si taky na ni mohl narazit úplně bez problému. No určitě, protože spoustu té"
+    },
+    {
+      "start": 105.645,
+      "text": "práce, kterou 10 stát dělám, tak pracuje jenom s nějakými datama, ty úředníci. Zpracovávají nějaký"
+    },
+    {
+      "start": 112.204994,
+      "text": "data, nějaký laberují, nějakými razítkama. Někam je dál posílají. Tam všude jako je obrovský prostor"
+    },
+    {
+      "start": 119.23,
+      "text": "pro automatizaci. Samozřejmě tímhle se zabývali už různé autoři Sans fifion nebo to je z"
+    },
+    {
+      "start": 130.03,
+      "text": "nich románu, 1984"
+    },
+    {
+      "start": 133.605,
+      "text": "nebo Brejf Newboard od AranaExleyho. Jak 10 svět vlastně bude v budoucnu vypadat?"
+    },
+    {
+      "start": 141.845,
+      "text": "A já myslím, že ta technologie v tom bude hrát jako zásadní roli. Ukážeme si"
+    },
+    {
+      "start": 149.58,
+      "text": "tady přístupy různých států, jak se na to dívají. A jakým směrem se vydali. A"
+    },
+    {
+      "start": 155.9,
+      "text": "já bych možná začal tím horším. Začnu tím špatným příkladem a postupně bychom sklouli k"
+    },
+    {
+      "start": 167.835,
+      "text": "těm dobrým příkladům, kam by to mělo směřovat nebo kde to dává smysl, kde 10"
+    },
+    {
+      "start": 174.155,
+      "text": "člověk pořád jako na prvním místě. Takže já bych začal třeba Amerikou, kde ty už"
+    },
+    {
+      "start": 182.42001,
+      "text": "jsi zmínil 10 Star Gate, kde v Americe oni to mají na prvním místě. Dneska"
+    },
+    {
+      "start": 188.34001,
+      "text": "AI ve Spojených státech je number"
+    },
+    {
+      "start": 193.685,
+      "text": "cíl. Jak toho byznysu, tak té státní zprávy. Určitě diváci zaregistrovali"
+    },
+    {
+      "start": 201.045,
+      "text": "takovou organizaci, která se mi douž. A u jejího vzniku byl L Musk. Nějak časy"
+    },
+    {
+      "start": 209.19,
+      "text": "časy a po internetu běhali takové ty videa, jak prostě vlínout mezi ty úředníky a"
+    },
+    {
+      "start": 215.51001,
+      "text": "něco z toho teda byly fake, ale jako děly se tam do záhadné věci. A"
+    },
+    {
+      "start": 222.14499,
+      "text": "hlavním cílem právě jdou už bylo zmapovat procesy, zmapovat, co vlastně ty úřady mají za"
+    },
+    {
+      "start": 229.185,
+      "text": "data a vymyslet rychle nějaký, nějaké automatizace. Zjednodušeně to. A ty výsledky nejsou, nejsou moc"
+    },
+    {
+      "start": 237.2,
+      "text": "průkazné. Moc jsem to, vypadá to, že jsem to moc nepovedlo a měl se ušetřit"
+    },
+    {
+      "start": 242.95999,
+      "text": "miliony dolarů. Měl se propustit spoustu úředníků a nakonec se to dopadlo tak, že se"
+    },
+    {
+      "start": 249.355,
+      "text": "propustil spoustu důležitých úředníků. Některé ty úřady jdou úplně paralyzovalo. A já teď nevím přesně,"
+    },
+    {
+      "start": 258.555,
+      "text": "který to byl Úřad něco na nějaký výzkum eboly. 10 přestal fungovat vlastně, Elon Musk"
+    },
+    {
+      "start": 266.39,
+      "text": "ho úplně zničil."
+    },
+    {
+      "start": 268.95,
+      "text": "Takže takovéhle věci se tam děly. A tak to není úplně 10 správný příklad. Tak"
+    },
+    {
+      "start": 273.67,
+      "text": "by se to mělo dělat, Takhle jako že rychle nějakýma hot fixama a teda honem"
+    },
+    {
+      "start": 278.995,
+      "text": "honem něco udělat. Tak tu Ameriku bychom si zrovna v AI ve státní správě neměli"
+    },
+    {
+      "start": 287.115,
+      "text": "brát za příklad. Ale jestli se jim něco povedlo, tak je to 10 americký akční"
+    },
+    {
+      "start": 294.32,
+      "text": "plán. Dáme tady odkaz a je to veřejně dostupné. A 10 může být pro nás"
+    },
+    {
+      "start": 299.92,
+      "text": "Evropany, kteří jsme zvyklí žít jako ve velmi sných regulacích a regulovat prostě I velikost"
+    },
+    {
+      "start": 305.225,
+      "text": "banánů, tak může být trošku zarážející, protože ve Spojených státech oni úplně zrušili veškerou regulaci"
+    },
+    {
+      "start": 313.385,
+      "text": "na AI. My tady máme něco v rámci Evropské, něco se jmenuje AI, Velmi to"
+    },
+    {
+      "start": 319.06998,
+      "text": "jako dává smysl, protože je potřeba uživatele chránit. Hlavně skrze tu datovou vrstvu. Třeba se"
+    },
+    {
+      "start": 327.22998,
+      "text": "to týká věcí jako Face refction. Asi úplně nechceš, aby jako v každé večerce ty"
+    },
+    {
+      "start": 333.78998,
+      "text": "data z kamery mohly někam jako dál putovat a tvoje biometrické údaje. Takže aby to"
+    },
+    {
+      "start": 339.365,
+      "text": "mělo"
+    },
+    {
+      "start": 341.685,
+      "text": "nějaký pravidla. Takže třeba toho face refon se to týká. Týká se to z Koringu"
+    },
+    {
+      "start": 348.93002,
+      "text": "uživatelů jo. Nechceš, aby banka nad tebou běžela nějaká datová vrstva s umělou inteligencí, která"
+    },
+    {
+      "start": 356.37,
+      "text": "řekne. Hele, tady se nám zdá, že Zdeněk má někde nějakou bouličku, tak mu už"
+    },
+    {
+      "start": 362.465,
+      "text": "asi nepočíme ani korunu. Až je mu zdr držíme pojistku. Přesně zdr držíme pojistku. Takže"
+    },
+    {
+      "start": 369.185,
+      "text": "tyhle věci jsou podle mě tady v Evropě ošetřený poměrně dobře. Ono asi nepřiškodí chodit"
+    },
+    {
+      "start": 374.78998,
+      "text": "daleko, že když si vezmeš, že do toho High disku spadá I z chorvatování uživatelů,"
+    },
+    {
+      "start": 379.90997,
+      "text": "uživatelů, spíše žadatelů o práci. HR rysta si můžeš říct, já si udělám asistenta na"
+    },
+    {
+      "start": 383.75,
+      "text": "to, že mi proskororuje těch 50 životopisů, kteří mi chodí na tu pozici. Ať vybere"
+    },
+    {
+      "start": 387.54834,
+      "text": "těch 10 nejrelevanvatnější a těch potom děláme té finální výběr, tak ono se ukázalo, že"
+    },
+    {
+      "start": 392.775,
+      "text": "začínali nějakým způsobem penzovat uchazečky, kterým bylo třeba těsně po 30 let a byly po"
+    },
+    {
+      "start": 399.17502,
+      "text": "vysoké škole, Takže se očekávalo, že třeba do dvou tří let půjdou na mateřskou, že"
+    },
+    {
+      "start": 403.18,
+      "text": "jo. Ono to úplně nemá tenhle sentiment k tomu. To je ta společnost na těch"
+    },
+    {
+      "start": 409.58,
+      "text": "datech, co je de, takže ve chvíli, kdy prostě máš jako nějakou trošku jinou barvu"
+    },
+    {
+      "start": 414.945,
+      "text": "kůže, tak samozřejmě takový systém těch začne penzovat, protože předpokládá. Mimochodem zaregistroval si 10 případ,"
+    },
+    {
+      "start": 423.185,
+      "text": "jak do těch CVček začali vkládat text, tedy ale bílou barvou, aby nebyl vidět běžným"
+    },
+    {
+      "start": 429.4,
+      "text": "zrakem, že jo, očima, ale 10 stroj to přečetl. Takže oni tam vypisovatoval nějaké kompetence,"
+    },
+    {
+      "start": 433.47998,
+      "text": "který reálně nemají. Zase 10 člověk je to vždycky nějak hacker. To se prostě Já"
+    },
+    {
+      "start": 437.47998,
+      "text": "jsem myslel,"
+    },
+    {
+      "start": 440.03998,
+      "text": "že tohle dobrý příklad z lidské vynaléozsti."
+    },
+    {
+      "start": 445.76498,
+      "text": "A je určitě potřeba prostě ty uživatele nějak chránit jejich práva. No já nejsem jako"
+    },
+    {
+      "start": 452.405,
+      "text": "za ty regulace bytostně, ale tady mi to nějaký smysl dává, protože většina uživatel úplně"
+    },
+    {
+      "start": 458.405,
+      "text": "kašle, co se z těch datama děje. Tak opravdu jako je 10 stát, už musí"
+    },
+    {
+      "start": 463.02002,
+      "text": "vadit za ručičku říct, hele, tady GDPR, tady AI a Actinek. Možná opravdu jako tvůj"
+    },
+    {
+      "start": 468.54,
+      "text": "život budou řídit platformy jako TikTok nebo Facebook. To asi nikdo z nás nechceme. No"
+    },
+    {
+      "start": 474.125,
+      "text": "jasně. Ještě když jsme to tenkrát řekl, že jo, hlavně to od aut na Facebooku."
+    },
+    {
+      "start": 478.445,
+      "text": "Ano, ano. Května, že se na to zpětně sem to dohledávali, to bylo. Takže každý,"
+    },
+    {
+      "start": 482.925,
+      "text": "kdo si neudělal od aut na Facebooku, tak jeho data byly používané pro trénování umělý"
+    },
+    {
+      "start": 487.32498,
+      "text": "inteligence. My jsme fotky vašich dětí, všechno. Abychom byli korektní, tak jenom potenciálně. Než jsme"
+    },
+    {
+      "start": 493.3,
+      "text": "si palce."
+    },
+    {
+      "start": 496.34,
+      "text": "Takže to je 10 přístup Ameriky, protože samozřejmě tihle ty lidi jako Elon Musk, kterej"
+    },
+    {
+      "start": 502.285,
+      "text": "vlastní tu sociální síť X, má SpaceX, má ty Tesla auta nebo"
+    },
+    {
+      "start": 511.405,
+      "text": "Mar Zukenberg a další, oni mají velmi velký vliv na fungování toho státu nebo téhleté"
+    },
+    {
+      "start": 519.99,
+      "text": "garnitry. Protože nasypali obrovské peníze na volební kampaň. A hodně se zasadili o to, aby"
+    },
+    {
+      "start": 528.23,
+      "text": "10 stát úplně jako vygumoval ty regulace na umělou inteligenci, protože jejich hlavním cílem je"
+    },
+    {
+      "start": 535.165,
+      "text": "v tom, v tomhle závodě porazit Čínu. Čína do toho hodně šlape. A tady si"
+    },
+    {
+      "start": 541.40497,
+      "text": "můžeme říct nějaký čísla a Američani v tuhle chvíli do toho Star Gaate skrze 10"
+    },
+    {
+      "start": 547.45,
+      "text": "stát na ty soukromý subjekty chtějí narvat 500 miliard dolarů. A vlastně největší problémem celýho"
+    },
+    {
+      "start": 554.17004,
+      "text": "toho projektu je, že jim jako nebudou mít dost elektřiny, takže oni musejí postavit I"
+    },
+    {
+      "start": 559.905,
+      "text": "nový jeden elektrárny. 10 infrastruktura s tím spojená by vůbec utáhli. Ano, 10 Starggy, já"
+    },
+    {
+      "start": 565.10504,
+      "text": "jsem si řekli, co to je, tak to jsou vlastně obrovské datový centra, které by"
+    },
+    {
+      "start": 570.065,
+      "text": "měli vlastně utáhnout tu umělou inteligenci budoucnosti. Protože dneska to, co používáme,"
+    },
+    {
+      "start": 578.45,
+      "text": "jsou nějaká negativní umělá inteligence. To jsou ty chatboti jako Chat GPT nebo cutt. Ale"
+    },
+    {
+      "start": 588.105,
+      "text": "přijde, všichni o tom mluví, přijde I nějaká obecná umělá inteligence, která by měla být"
+    },
+    {
+      "start": 593.305,
+      "text": "schopná zvládat mnohem složitější úkoly, komplexnější a bude potřeba větší výkon. A k tomu, abys"
+    },
+    {
+      "start": 601.55005,
+      "text": "utahch 10 výkon, tak potřebuješ I tu elektřinu. Pořád se k tomu vracíme. Takže všechny"
+    },
+    {
+      "start": 609.15,
+      "text": "ty firmy dneska investují do jaderných elektráren, I do těch obnovitelných zdrojů, Ale ukazuje se,"
+    },
+    {
+      "start": 615.015,
+      "text": "že to nestačí a dokonce nestačí ani,"
+    },
+    {
+      "start": 619.255,
+      "text": "nestačí ani ty minerály, jako z těch kterých se to staví jo. Ty vzácnýkovi. Ty"
+    },
+    {
+      "start": 624.695,
+      "text": "vzácnýkovi. Takže A to se jim můžeme jako podívá, možná to tady zmiňovali, že Donald"
+    },
+    {
+      "start": 631.47,
+      "text": "Trump mluví o tom, že potřebuji Grónsko. Tak to není kvůli tomu, že by rád"
+    },
+    {
+      "start": 636.11,
+      "text": "jako lyžoval nebo něco takového. Běžka žil s těma haskypsama, ale protože tam pod povrchem"
+    },
+    {
+      "start": 642.425,
+      "text": "je jako spousta těchto vzácných kovů. A dneska ta situace vypadá tak, že většina těch"
+    },
+    {
+      "start": 647.705,
+      "text": "vzácných kovů drží Čína. Takže tady jako běží v pozadí taková ekonomická válka o AI"
+    },
+    {
+      "start": 656.92004,
+      "text": "a technologická. Takže ty Američani toho jsou vědomí 500 miliard jenom do Stargeate a tam"
+    },
+    {
+      "start": 665.47504,
+      "text": "jsou potom další investice, Číňani, tam plánují nějakých, kolik tady mám. Jeden bilion Juan, což"
+    },
+    {
+      "start": 673.955,
+      "text": "je 138 miliard dolarů, takže pořád jsme pořád ve stejných řádech, jak podobných řádek. Ale"
+    },
+    {
+      "start": 682.12,
+      "text": "Evropa prostě my tady jako spíme. My si jako myslíme, nevím, co si vlastně myslí"
+    },
+    {
+      "start": 687.64,
+      "text": "tady ty politice, ale tím možná je 10 trh regulovaný. Tak tady nejsou ty technologické"
+    },
+    {
+      "start": 695.295,
+      "text": "firmy. Proto není takový tlak a abychom do těch technologií šli víc. Takže ty investice"
+    },
+    {
+      "start": 701.935,
+      "text": "jsou jako řádově horší. A já jsem se koukal, že Evropa tady plánovala nějakých 20"
+    },
+    {
+      "start": 710.74,
+      "text": "miliard dolarů nebo 20 miliard euro, ale v roce"
+    },
+    {
+      "start": 717.7,
+      "text": "2024 na AI šlo jenom 2556 milionů euro. Takže my jsme úplně jako v jiných"
+    },
+    {
+      "start": 724.375,
+      "text": "řádech. V kapka v moři oproti tomu, co se děje prostě v Americe nebo v"
+    },
+    {
+      "start": 729.97504,
+      "text": "Číně, tak my tady pořád spíme a ono to může být opravdu I tím, že"
+    },
+    {
+      "start": 735.255,
+      "text": "ty lidi tady nejsou viz Tomáš MiCo, že jo, který taky vlastně skončil v nějakým"
+    },
+    {
+      "start": 743.07,
+      "text": "startupů a teď se to samozřejmě posune do Ameriky, protože tam jsou ty investice, ty"
+    },
+    {
+      "start": 749.39,
+      "text": "10 kapitál. Takže tady je velmi těžký v těch technologiích podnikat. Ale to nebrání tomu"
+    },
+    {
+      "start": 759.01495,
+      "text": "státu, jako procházet nějakou technologickou invencí a zapojením těch AI nástrojů. Já se ještě vrátím"
+    },
+    {
+      "start": 768.26,
+      "text": "k té Americe. V Americe už dneska mají něco, co se jmenuje USAAI."
+    },
+    {
+      "start": 774.46,
+      "text": "Jo, USAI. Golf a to je normálně jako chatovací agend nebo chatovací bod, kterého můžou"
+    },
+    {
+      "start": 783.385,
+      "text": "používat úředníci. Takže vlastně každý americké úředník má k dispozici svého Chat GPT, který je"
+    },
+    {
+      "start": 789.145,
+      "text": "na konci. Centrální je to vlastně centrální. Všichni ví, že tam můžou, že tam je"
+    },
+    {
+      "start": 792.34503,
+      "text": "to safe. Dostali možná k tomu nějaké Lobčky, jak se tam chovat, ale že tady"
+    },
+    {
+      "start": 796.93,
+      "text": "jedna stránka, jedno centrální místo. Tak o geniální no. No a když se podíváš přímo"
+    },
+    {
+      "start": 801.41003,
+      "text": "na 10 web, tak hned na úvodní stránce jsou loga antropik, Open AI, mettám a"
+    },
+    {
+      "start": 808.93,
+      "text": "Google. Takže v Americe opravdu jako propojení toho státu a těch technologických firem začíná být"
+    },
+    {
+      "start": 815.485,
+      "text": "jako velmi, velmi silný. Natěsno. Natěsno, jo, což je na míle vzdělaní tomu, jak se"
+    },
+    {
+      "start": 822.125,
+      "text": "tady na to koukáme my v Evropě. A tím druhým příkladem pak negativním je Čína"
+    },
+    {
+      "start": 830.83,
+      "text": "jo. Která, jak už jsem zmínil, do AI je hodně šlape. Oni tam je taková"
+    },
+    {
+      "start": 838.4125,
+      "text": "ta story s hrou go a jestli o tom někdy seššel jsou taková hra s"
+    },
+    {
+      "start": 843.275,
+      "text": "kameny. Ono je mnohem komplexnější, ono je prostě řádově složitější než šachy, ale kterými hrajeme"
+    },
+    {
+      "start": 850.155,
+      "text": "tady v Evropě. A ty hráči toho go prostě trénují prostě roky, než se stanou"
+    },
+    {
+      "start": 857.31,
+      "text": "ty těmi velmi Strama. A Google před asi 10 lety udělal"
+    },
+    {
+      "start": 865.895,
+      "text": "nástroj, který jsem měl Alfago. Byl takhle jako umělá inteligence jedna z těch prvních, která"
+    },
+    {
+      "start": 870.85504,
+      "text": "se naučila hrát hrugo napřed podle těch her těch všechových velmi mistrů. A potom ji"
+    },
+    {
+      "start": 879.06,
+      "text": "nechali, aby se natrénovala sama na té hře. To byl to Alfa Go2. A ta"
+    },
+    {
+      "start": 884.66,
+      "text": "Alfa Go porazil toho nejlepšího čínského velmi Stra v Go. On u toho začal plakat,"
+    },
+    {
+      "start": 890.985,
+      "text": "protože si velmi dobře uvědomil, co se vlastně děje, že ho porazil stroj a že"
+    },
+    {
+      "start": 896.105,
+      "text": "už vlastně jsme zatím už není bod návratu. O 10 vždy stroje budou vyhrává. A"
+    },
+    {
+      "start": 902.585,
+      "text": "v Číně to měl docela jako zásadní vliv I na tu společnost, protože ta hraje"
+    },
+    {
+      "start": 906.79,
+      "text": "tam oblíbená jako mezijaliama. Takže všichni si uvědomili, že hele, AI je ta další věc."
+    },
+    {
+      "start": 913.82996,
+      "text": "Takže Čína I proto je možná dneska jako dvojka. Určitě diváci, znají ty nástroj Deepsik,"
+    },
+    {
+      "start": 922.165,
+      "text": "ale jsou I další. A jak jsme se minule bavili o těch difusních modelech, tak"
+    },
+    {
+      "start": 927.89996,
+      "text": "tam do toho šlapu jako velmi cling nebo další. To je zde čínské nástroje jsou"
+    },
+    {
+      "start": 934.06,
+      "text": "velmi kvalitní. Ale v té státní správě samozřejmě, anebo v tom státu, ta Čína jako"
+    },
+    {
+      "start": 942.185,
+      "text": "totalitní země, kde pevně drží prostě otěže komunistická strana a Xsyping. Tak a už to"
+    },
+    {
+      "start": 953.3,
+      "text": "s taky říkali o tom, žexiping nesnáš, když mu někdo říkáme medvídekpů, takže to je"
+    },
+    {
+      "start": 958.33997,
+      "text": "vlastně zabavovaný slovo v Číně I v těch nástrojích. To je Blackliststovaný čínských. Takže oni"
+    },
+    {
+      "start": 966.53503,
+      "text": "přenášejí tuhle svoji mentalitu, 10 mindset toho, že lidem nemůžeš věřit a že nemusíš jako"
+    },
+    {
+      "start": 972.215,
+      "text": "držet pevně pod kontrolou. I do těch AI nástrojů v tý státní správě."
+    },
+    {
+      "start": 978.32,
+      "text": "Takže je to takový, kdo má rád seriál Black Mior. Tak to hodně připomíná to,"
+    },
+    {
+      "start": 984.0,
+      "text": "co se tam děje. Black Mior jo. A oni začali programem, který už v roce"
+    },
+    {
+      "start": 990.08,
+      "text": "2005, který se jmenuje Skynet. Okay to hezký menu. No, hezký menu. Kdo je fanda"
+    },
+    {
+      "start": 996.275,
+      "text": "termináltora, tak víc. Jsme inspirovaly."
+    },
+    {
+      "start": 1001.075,
+      "text": "A Skynet je vlastně celostátní program kamerových systémů, kdy oni začali propojovat všechny kamery napříč"
+    },
+    {
+      "start": 1010.32,
+      "text": "Čínou. Ať jsou to města, dálnice, venkov. Oni napřed začali těla městama. Tam když půjdeš"
+    },
+    {
+      "start": 1016.08,
+      "text": "po Pekingu nebo Šanghaj, tak tam se takový obří sloupy a vypadá to prostě na"
+    },
+    {
+      "start": 1020.40497,
+      "text": "to, jak strom, ale plný kamer. A oni v tom mají Face reonon a vlastně"
+    },
+    {
+      "start": 1028.885,
+      "text": "ty od té doby, co přijedeš do Číny, zaznamená, že je na letišti. Až po"
+    },
+    {
+      "start": 1033.86,
+      "text": "to, když si když koupit někde do večer jídlo někam cestuješ vlakem, tak oni tě"
+    },
+    {
+      "start": 1038.26,
+      "text": "jsou schopné. Dotrekovat. Dotrekovat tenhle 10 systém. A teď se to jmenuje, ta další verze"
+    },
+    {
+      "start": 1045.06,
+      "text": "se jmenuje sharb AIDS a přesně tohle to dělá, že propojuje ty data o těch"
+    },
+    {
+      "start": 1051.6951,
+      "text": "lidech, z jakého počítač se připojují. To znamená, všechny data o čínských občanech, které jsou"
+    },
+    {
+      "start": 1060.095,
+      "text": "v Číně, se agreguju na jednom místě. A ta státní správa, ta státní moc, to"
+    },
+    {
+      "start": 1066.79,
+      "text": "je skrze třeba nějakou depresivní složku, že jo, má prostor se na to podívat. Takže"
+    },
+    {
+      "start": 1072.39,
+      "text": "ve chvíli, kdy ty v Číně uděláš nějaký prostě problém, nějaký přestupek, Třeba začne sdílet"
+    },
+    {
+      "start": 1080.675,
+      "text": "obrázky medvídkapů jaksi Pinga. Tak si tě takhle vylustruje a nějakých úřad, teď tady teda"
+    },
+    {
+      "start": 1086.8351,
+      "text": "konkrétně kterej."
+    },
+    {
+      "start": 1089.395,
+      "text": "Ale přesně zjistí, kde ses pohyboval, co jsi dělal. S tím souvisí další věc, kterou"
+    },
+    {
+      "start": 1094.14,
+      "text": "oni dělají a to je Scoreingový systém. Social Scoreing. Social Scoreing. Oni teda z těch"
+    },
+    {
+      "start": 1100.06,
+      "text": "informacích co mám, tak Čína je velmi progresivní v tom, jak vůbec pracuje s technologie,"
+    },
+    {
+      "start": 1106.765,
+      "text": "že oni dělají takový ty Proof of koncept. Že oni si Čína, jak je obrovská,"
+    },
+    {
+      "start": 1111.5651,
+      "text": "se skládá z různých jako kantonu a oblastí a ne ve všech platí stejný pravidla."
+    },
+    {
+      "start": 1118.525,
+      "text": "Ale v některých těch kantonunech"
+    },
+    {
+      "start": 1122.0,
+      "text": "právě začali pracovat s tím social scoreingem. A když se to ověří a funguje to"
+    },
+    {
+      "start": 1127.12,
+      "text": "dobře, tak oni to pak implementuji. Mají 10 pruh of konce implementuji to a na"
+    },
+    {
+      "start": 1132.16,
+      "text": "celou tu zemi. To spol třeba příklad tady toho Skynetu."
+    },
+    {
+      "start": 1137.335,
+      "text": "A vypadá to, že 10 Scoreing je celkem jako úspěšná věc, protože když ty já"
+    },
+    {
+      "start": 1142.5349,
+      "text": "nevím blbě vyhaš odpad nebo něco děláš, neplníš nějakou nástěnku, tak oni ti třeba zakážou,"
+    },
+    {
+      "start": 1148.855,
+      "text": "cestovat vlakem nebo letadlem. My je dostaneš jako banán. Nejdřív mimočinou, pak I v rámci"
+    },
+    {
+      "start": 1153.73,
+      "text": "Číny třeba ne? No tak mimočinou to musí být komunista, by ses dostal. Jde to"
+    },
+    {
+      "start": 1158.37,
+      "text": "žiješ, to je ve chvíli. To není tak, že všichni ječí ani, ta společnost je"
+    },
+    {
+      "start": 1163.49,
+      "text": "dost kastovaná. Tam buď chceš komunista, a to není tak, že si řekne budeš komunista."
+    },
+    {
+      "start": 1169.125,
+      "text": "To musíš mít v té straně nějaký příbuzných nebo nějaký kámoše, aby se tam vůbec"
+    },
+    {
+      "start": 1173.125,
+      "text": "dostal. To je statusová věc, být komuouš Číně. Takže aby diváci mě pocit, že každý"
+    },
+    {
+      "start": 1180.165,
+      "text": "může, tak to ne. A navíc, když ty se stěhuje mezi těmi okreama nebo ti"
+    },
+    {
+      "start": 1186.86,
+      "text": "kantonama, tak oni ti třeba nedovolí a chodit tvým dětem do školy tam. Je takhle."
+    },
+    {
+      "start": 1193.4199,
+      "text": "Takže mají pak problém, že tam jsou různé"
+    },
+    {
+      "start": 1197.865,
+      "text": "jako školy, nelegální škola a takové věci, že tam jako jede ta ekonomika šedá, protože"
+    },
+    {
+      "start": 1205.385,
+      "text": "ty dělníci, co jsou z těch chudých regionů, tak jim tam oficiálně nedovoly jako žít"
+    },
+    {
+      "start": 1210.86,
+      "text": "s tajnou kvalitu života jako těm místním, že to jsou občané, ne druhé a třetí"
+    },
+    {
+      "start": 1215.8201,
+      "text": "kategorie. Takže tohle všechno se tam řeší, měří a samozřejmě v neposlední řadě jako mají"
+    },
+    {
+      "start": 1226.0549,
+      "text": "soudy. A už v Číně zase v některých těch kantonech. Ta automatizace u toho soudu"
+    },
+    {
+      "start": 1233.655,
+      "text": "je taková, že tam přijdeš a 10 soudce se podívá a na základě těch dat"
+    },
+    {
+      "start": 1238.76,
+      "text": "dostane nějaký předpřipravený, nechci říct rozsudek, jo. A prostě se tě někam zařadí do nějakého"
+    },
+    {
+      "start": 1243.64,
+      "text": "týru jakoby, no kategorie. No jo, a dostane ty data a k tomu nějaký kontext"
+    },
+    {
+      "start": 1249.575,
+      "text": "od umělé inteligence. Jasně. A to už reálně jako funguje. To znamená 10 soudce, když"
+    },
+    {
+      "start": 1255.015,
+      "text": "nemá dobrý den a nechce studovat, co si jako provést jo. Ale 10 si zjistí"
+    },
+    {
+      "start": 1259.735,
+      "text": "jako Xping, že jsi dělal medvídka půl, tak tady si přečte hele, tak obvykle za"
+    },
+    {
+      "start": 1265.11,
+      "text": "tohle dostáváš jako, já nevím, 10 let vězení nebo někde vyhnanství v poušti Gobi. No"
+    },
+    {
+      "start": 1273.43,
+      "text": "tak řekne jo tady tak a dostaneš to znova jo. Tak to je 10 Blackmedor"
+    },
+    {
+      "start": 1280.045,
+      "text": "v Číně, zase tam reálně děje. A co je teda jako za mě úplně nejdrsnější"
+    },
+    {
+      "start": 1286.4451,
+      "text": "je, že oni to implementuju I ve školách A zase, ale abychom byli férový, není"
+    },
+    {
+      "start": 1293.77,
+      "text": "to plošný, není to na celou Čínu. Zase jedou po těch kantonech, Průof of konce."
+    },
+    {
+      "start": 1298.33,
+      "text": "A v některých oblastech ty děti dostávají takové čelenky a měří jejich pozornost. OK. Takže"
+    },
+    {
+      "start": 1306.4451,
+      "text": "měří, jestli se ty děti dostatečně soustředí na to učení a jestli vnímají, co jim"
+    },
+    {
+      "start": 1311.5651,
+      "text": "10 učitel říká nebo jestli dělají to, co má. Takže oni mají nějaký tablet, čelenku"
+    },
+    {
+      "start": 1316.63,
+      "text": "a ta má učitel takhle nějakou obrazovku a vidí soustředění těch studentů. Třeba zadní lavice,"
+    },
+    {
+      "start": 1322.87,
+      "text": "tak a nedaří. To je bliká, ale jsou sice. Můžeme si to ukázat tady pustím"
+    },
+    {
+      "start": 1330.4701,
+      "text": "ukázku."
+    },
+    {
+      "start": 1359.5651,
+      "text": "China Hewicplacs, kde se blíal the thteltelteltelteltelteltel."
+    },
+    {
+      "start": 1364.765,
+      "text": "I has newaute I Caches ekonomi, watchl mi k časopise with faceFses a JGent andsers"
+    },
+    {
+      "start": 1372.2051,
+      "text": "ve feal region"
+    },
+    {
+      "start": 1377.26,
+      "text": "Takže vlastně od dětství tě 10 systém kontroluje. Ty vlastně nemůžeš jako uhnout. Ty vlastně"
+    },
+    {
+      "start": 1383.5399,
+      "text": "nemůžeš jako uhnout. Samozřejmě to už tady úplně nezměnilo, ale tam přichází penalizace, než to"
+    },
+    {
+      "start": 1390.745,
+      "text": "z toho směru, který ti nastaví už té škole nebo na té ulici, cokoliv uděláš"
+    },
+    {
+      "start": 1395.945,
+      "text": "vlastně špatně, tak je to velmi represivní a to přijde teda šílené. To jo, Asi"
+    },
+    {
+      "start": 1403.2899,
+      "text": "se shodneme na tom, že umělá inteligence v té podobě, jaký máme dneska nebo jak"
+    },
+    {
+      "start": 1406.6499,
+      "text": "se plánuje, je prostě jednoznačně nástroj geopolického boje. Čína vyváží na globální I jejich nějakou"
+    },
+    {
+      "start": 1414.09,
+      "text": "formu infrastruktury. Třeba Huawei přijdu do nějakého rozvojového země v Africe nebo třeba v Jižní"
+    },
+    {
+      "start": 1419.185,
+      "text": "Americe říkají, ale my vám tady postavíme za velice dobrý peníze, prostě infrastrukturu k vedení"
+    },
+    {
+      "start": 1424.7051,
+      "text": "internetu, opakovače, nevím nějakou jinou síť, ale jinou podmínku, kterou máme využívejte naše nástroje, náš"
+    },
+    {
+      "start": 1431.8251,
+      "text": "software, prvnímu umělou inteligenci, sbírají data, že jo atd. Takže to je asi jasné. Jsem,"
+    },
+    {
+      "start": 1437.37,
+      "text": "že jsme zašli takhle pozitivně. Tak bych byl v té Africe. Já mám ještě takový"
+    },
+    {
+      "start": 1442.25,
+      "text": "zpěv, co se Číňenom."
+    },
+    {
+      "start": 1445.2849,
+      "text": "Číněni, myslím, že to bylo AdisABABA. To je hlavní město ethepie. Tak v Africe existuje"
+    },
+    {
+      "start": 1453.125,
+      "text": "něco jako je afriská unie jo, něco takový jako, nechci říká EU, ale spíš jako"
+    },
+    {
+      "start": 1460.9501,
+      "text": "obchodní organizace politickoobchodní jo, nějak spojuje ty státy a Číně nabídli, že jim postaví sídlo"
+    },
+    {
+      "start": 1470.23,
+      "text": "zadarmo. Postavě obrovský barák ADs a obě. Čtyři roky to fungovalo a pak nějaký ajťák"
+    },
+    {
+      "start": 1478.2649,
+      "text": "a oni to postaví I s tou infrastruktury s těma seddrem se vším. Nějaký ajťák"
+    },
+    {
+      "start": 1481.625,
+      "text": "se kouknout do toho a říká, tak něco pihá, kam se to připojuje. Když se"
+    },
+    {
+      "start": 1485.705,
+      "text": "koukal, co připojuje, že se připojuje 10 systém, ty servery sami někam do Číny. Když"
+    },
+    {
+      "start": 1490.37,
+      "text": "se začaly zkoumá, tak zjistili, že čtyři roky, že 10 barák je prošpikovaný nahrávatcími zařízeními,"
+    },
+    {
+      "start": 1497.09,
+      "text": "že všechny ty data každý večer zálohují ty servery někam do Číny. Takže byl z"
+    },
+    {
+      "start": 1504.105,
+      "text": "toho trošku roztržška."
+    },
+    {
+      "start": 1506.985,
+      "text": "Některé ty africké státy už začne mít Číňanů trošku jako plný zuby, protože oni takový"
+    },
+    {
+      "start": 1510.985,
+      "text": "věci dělají a"
+    },
+    {
+      "start": 1513.865,
+      "text": "celé to teda museli vyombit a udělat to znova za své teda peníze. Už to"
+    },
+    {
+      "start": 1520.15,
+      "text": "od Čínunu po druhé nechtěli, no tak to se jako reálně stalo, za jejich popisuje."
+    },
+    {
+      "start": 1524.3099,
+      "text": "To je hrozný, no tak, ještě taky. Ale máš tam I nějaké pozitivní příklady. Jasně."
+    },
+    {
+      "start": 1529.845,
+      "text": "Pojďme, pojďme něco pozitinějšího. Pojďme, pojďme se podívat. Jak k tomu přistoupili Finnové."
+    },
+    {
+      "start": 1537.445,
+      "text": "Finnové jsou jako poměrně dost progresivní v tom, v té digitalizaci státu a oni tu"
+    },
+    {
+      "start": 1544.22,
+      "text": "vlnu toho AI chytli možná moc brzo. Oni začali v roce 2018 a celé to"
+    },
+    {
+      "start": 1551.5,
+      "text": "postavili úplně opačně. Ne kolem státu, ale kolem občana. A chtěli udělat takového asistenta, jakože"
+    },
+    {
+      "start": 1557.98,
+      "text": "stát je asistent, který ti pomáhá řešit různý životní situace. A oni se prostě podívali,"
+    },
+    {
+      "start": 1564.735,
+      "text": "co 10 občan v průběhu svého života řeší? Jaké situace a kde mu 10 stát"
+    },
+    {
+      "start": 1570.015,
+      "text": "může buď klást překážky nebo být nápomocen. A jak by mu mohli pomoct umělou inteligencí."
+    },
+    {
+      "start": 1577.57,
+      "text": "Takže 10 projekt, když dám nějaký jako usecas, jak by to mělo fungovat, tak bylo,"
+    },
+    {
+      "start": 1583.33,
+      "text": "že se ti třeba narodí. A dítě tak, aby si ty nemusel něco obíhat nějaké"
+    },
+    {
+      "start": 1589.17,
+      "text": "úřady, tak ve chvíli, kdy to tam prostě dáš tu informaci, hele, bude se mi"
+    },
+    {
+      "start": 1593.095,
+      "text": "rodě dítě, mám tady něco, tak on ti přesně řeknou, co všechno je potřeba udělat"
+    },
+    {
+      "start": 1598.055,
+      "text": "a začnou to poté zařizovat, protože 10 systém o tobě má ty. Ty data a"
+    },
+    {
+      "start": 1601.975,
+      "text": "třeba ti rovnou řekne, hele máš nárok na nějakou tu mateřskou. Takže tady jenom potvr,"
+    },
+    {
+      "start": 1608.4199,
+      "text": "že se s tím OK, že to chceš na takhle dlouhé období a začne se"
+    },
+    {
+      "start": 1611.22,
+      "text": "ti to vypládce chuť na účet. Víš, aby se musel chuť někde po nějakých úřadech"
+    },
+    {
+      "start": 1614.98,
+      "text": "a nějaký razítka sbírat. Jak je to třeba jinde? Ano. No bohužel jsem to nepovedlo,"
+    },
+    {
+      "start": 1623.9651,
+      "text": "protože nebyli schopni ohnout tu legislativu. Oni prostě neměli tu legislativu připravenou a nebyly ani"
+    },
+    {
+      "start": 1632.06,
+      "text": "datově připravení. Protože 10, ty data jsme My to vnímám už se o tom bavili."
+    },
+    {
+      "start": 1637.8201,
+      "text": "Celá umělá inteligence je o datech. Takže oni neměly ty data"
+    },
+    {
+      "start": 1645.385,
+      "text": "správně roztříděný na správných místech. Což si za chvilku ukážeme, že jsou státy, kteří se"
+    },
+    {
+      "start": 1652.025,
+      "text": "v tom postavili výrazně líp a začali právě u těch dat, v rámci té digitalizace"
+    },
+    {
+      "start": 1657.65,
+      "text": "a když měli ta data v pořádku, tak se jim podařilo na těch datech postavit"
+    },
+    {
+      "start": 1661.65,
+      "text": "jako super, super AI řešení. Takže ve Finsku se to úplně nepovedlo a v tuhle"
+    },
+    {
+      "start": 1667.65,
+      "text": "chvíli vlastně 10 pilot stopli a nic, nic nemají, jo. Ale já bych se ještě"
+    },
+    {
+      "start": 1674.965,
+      "text": "chtěl vrátit Egyptu, které jsme byli spolu. Tam jsme byli spolu v Káhiře a já"
+    },
+    {
+      "start": 1681.845,
+      "text": "se z toho byl hrozně nadšený, že vlastně čekali jsme tak málo, že nám to"
+    },
+    {
+      "start": 1688.16,
+      "text": "tenkrát to bylo Ministerstvo zahraničí. Nás tam pozvalo do tu konferenci. Ano, s třikrát si"
+    },
+    {
+      "start": 1694.4,
+      "text": "CzechTrade den. CzechTrade na Ministerstvo zahraničí a vlastně jsem byl hrozně bylo překvapený, jak tyhle"
+    },
+    {
+      "start": 1700.9249,
+      "text": "organizace dobře fungují u nás, jak nám s tím celým pomohli, tím projít vlastně po"
+    },
+    {
+      "start": 1705.485,
+      "text": "jedný schůzce. Všechno bylo vyřešen normálně po mailu jako lidi, takže to bylo skvělé. Museli"
+    },
+    {
+      "start": 1711.005,
+      "text": "jsme žádný razítka sbírat. A vlastně nás tam v tom Egyptě vzali do toho AI"
+    },
+    {
+      "start": 1717.76,
+      "text": "hubu a na tu Kahiharskou univerzitu. Tam nám představili svoji AI strategii. Což jsem vůbec"
+    },
+    {
+      "start": 1726.88,
+      "text": "nečekal, že země jako Egypt v Africe bude mít AI jako jeden z hlavních cílů"
+    },
+    {
+      "start": 1733.615,
+      "text": "a nějakou vizi budoucnosti."
+    },
+    {
+      "start": 1739.2949,
+      "text": "Strašně se mi líbilo, jak se k tomu postavili, protože oni vědí, že Egypt má"
+    },
+    {
+      "start": 1744.9,
+      "text": "obrovské množství studentů, že oni vlastně dneska dodávají, protože mají spoustu univerzit a dodávají ty"
+    },
+    {
+      "start": 1751.7,
+      "text": "mozky pro různé ty země. Když nám říkali, že těch Foron 5, což je těch"
+    },
+    {
+      "start": 1757.38,
+      "text": "500 největších společností, Tak kolik CTO, to jsou jako IT ředitele vlastně jsou Egypťané, že"
+    },
+    {
+      "start": 1764.845,
+      "text": "si to zmapovali. A že když se podívají do Saudské Arábie nebo Spojených arabských emirátů,"
+    },
+    {
+      "start": 1770.925,
+      "text": "tak zase šéfové toho ITtěch firem jsou často Egypťané. Takže oni ty lidi tam vychovají,"
+    },
+    {
+      "start": 1778.03,
+      "text": "ale utečou za tou prací do zahraničí. Tak oni se rozhodli, že to otočí a"
+    },
+    {
+      "start": 1784.51,
+      "text": "že udělají ty podmínky pro ty firmy, protože vidí, že ty firmy udrží ty lidi,"
+    },
+    {
+      "start": 1789.495,
+      "text": "lidi tam. A to mi přišlo geniální, že o tom takhle uvažují. Vlastně nás tam"
+    },
+    {
+      "start": 1795.655,
+      "text": "možná trošku jako snažili nakoupit, aby se tam nějaké firmy přivedli. Možná nějaké naši klienty."
+    },
+    {
+      "start": 1801.73,
+      "text": "Ve lidi říkal, že Mercedes tam vyvíjí celý ty infotainmenty do. Vodafon tam něco. V"
+    },
+    {
+      "start": 1807.01,
+      "text": "Vodafone tam má a celý support. Takže mají to velmi dobře vymyššený a I vlastně"
+    },
+    {
+      "start": 1813.33,
+      "text": "země třetího světa, kde jako vidíš týká hře tu chu dobu, ale těch, a jich"
+    },
+    {
+      "start": 1819.145,
+      "text": "tam sto18 milionů nebo kolik říkali, že jo, ale těch 10 milionů těch horních, jako"
+    },
+    {
+      "start": 1823.865,
+      "text": "jim to fakt páovat ty holky, co tam byly. To jim koukal z očí, jak"
+    },
+    {
+      "start": 1828.665,
+      "text": "byly chytrý."
+    },
+    {
+      "start": 1830.96,
+      "text": "A hezky propojují tu univerzální stránku, soukromý firmy a 10 stát a prostě celé to"
+    },
+    {
+      "start": 1838.3999,
+      "text": "zjednodušit, aby to fungovalo, aby tam nebyla ta byrokracie a hlavně aby se to hýbalo."
+    },
+    {
+      "start": 1844.3999,
+      "text": "Takže velmi dobrý přístup a mají tam I nějaký konkrétní usecassy, kdy oni to používají"
+    },
+    {
+      "start": 1851.065,
+      "text": "právě"
+    },
+    {
+      "start": 1854.1849,
+      "text": "třeba v tom soudnictví. A hlavně co se mi teda hodně líbilo, že je Egypťané,"
+    },
+    {
+      "start": 1860.22,
+      "text": "jak máme ty jazykové modely, tak všechny jsou natrénované hlavně na angličtině. Jazyka ano. Nebo"
+    },
+    {
+      "start": 1865.98,
+      "text": "jazyku, který je psaný latinkou."
+    },
+    {
+      "start": 1869.1,
+      "text": "Takže ono to umí češtinu, protože je psaná latinkou. Ale problém nastává ve chvíli, kdy"
+    },
+    {
+      "start": 1875.9651,
+      "text": "to máš třeba napsaný arabštinou, že ty nemáš tolik trénovacích dat, takže jejich národním cílem"
+    },
+    {
+      "start": 1882.6051,
+      "text": "je udělat model jazykový, který bude nativně v arabštině. Ano, mají přípoé geniální. Ty můžeš"
+    },
+    {
+      "start": 1891.57,
+      "text": "vlastně jako urvat celý 10 trh toho Blízkého východu."
+    },
+    {
+      "start": 1896.29,
+      "text": "A fakt jako super přístup. Mně je to super vymyšlený a že v každém té"
+    },
+    {
+      "start": 1904.2151,
+      "text": "univerzity dělají 10 AI had, potom nějaký startup had. Snaží se rozprostřít na celou tu"
+    },
+    {
+      "start": 1910.935,
+      "text": "zemi. Takže Egypťanům fakt držíme palce. Jasně tak."
+    },
+    {
+      "start": 1917.8099,
+      "text": "A pak co tady mám?"
+    },
+    {
+      "start": 1921.33,
+      "text": "Pak tady mám nějaké Počkej No"
+    },
+    {
+      "start": 1927.17,
+      "text": "a když se vrátíme zpátky do Evropy, tak zajímavá mi přijde třeba Velká Británie, kde"
+    },
+    {
+      "start": 1934.385,
+      "text": "to používají ve zdravotnictví. Oni mají něco jako Ministerstvo zdravotnictví, tak to se jmenuje NHS."
+    },
+    {
+      "start": 1944.225,
+      "text": "To je nějaká národní agentura pro 10 je jejich provedená vlastně těch teoretický služeb nějaká"
+    },
+    {
+      "start": 1951.4,
+      "text": "síť, do které ty se typicky registruješ a máš k dispozici jejich služby, faktory, poskyovatelů."
+    },
+    {
+      "start": 1957.88,
+      "text": "Oni to používají na detekci rakoviny, víš jako prevence, že máš ty snímky. Tam zobrazovacích"
+    },
+    {
+      "start": 1965.1649,
+      "text": "metod. Tak z XR nebo jak jsme Buďto může být klasický renty, ale většinou ne."
+    },
+    {
+      "start": 1971.725,
+      "text": "To jsou buď různé céteččka. To vlastně ty výš líp."
+    },
+    {
+      "start": 1976.81,
+      "text": "Mamograf a podobně. Ale obecně jako zobrazovací metody. Tak takže oni tuhle ty data má,"
+    },
+    {
+      "start": 1983.13,
+      "text": "natrénovali si nějaký model a jsou schopní vlastně odhalovat rychleji třeba rakovinu. To je skvělý."
+    },
+    {
+      "start": 1989.855,
+      "text": "Persu. U nás něco podobného taky běží. Podle mě je to v pilotu a to"
+    },
+    {
+      "start": 1994.175,
+      "text": "je 10 Carerbot. Takže to jsou kluci od nás z České republiky a teď nevím."
+    },
+    {
+      "start": 2001.055,
+      "text": "Myslím, že se to jedná hlavně o rakovinu pleť. To bychom si mohli někdy kluky."
+    },
+    {
+      "start": 2006.37,
+      "text": "Pozvat. Jsem pozvat, protože dělají fakt super, přes supro. Takže"
+    },
+    {
+      "start": 2012.61,
+      "text": "ta prevence pak teda ve Velké Británii to třeba používají v dopravě. Kdy už to"
+    },
+    {
+      "start": 2019.465,
+      "text": "je tak jako sporný,"
+    },
+    {
+      "start": 2023.065,
+      "text": "kdy ty kamery zase podobně jako v Číně ti sledují, takže poznají, jestli třeba nekoukáš"
+    },
+    {
+      "start": 2029.385,
+      "text": "do telefonu nebo jestli máš 10 pás. No a pak ve městě, když máš tu"
+    },
+    {
+      "start": 2036.5599,
+      "text": "dopravu, tak by měli ty semafory poznat s tou kamerou v kombinaci, jestli jede autobus,"
+    },
+    {
+      "start": 2043.0399,
+      "text": "cyklista"
+    },
+    {
+      "start": 2045.175,
+      "text": "nebo osobní auto a kolik v něm jede I lidí. A podle toho jako jim"
+    },
+    {
+      "start": 2049.415,
+      "text": "dávat prioritu. To znamená pouštět, že ty semafor by měly primárně pouštět autobusy a cyklisty"
+    },
+    {
+      "start": 2056.215,
+      "text": "anebo auta, kde sedí víc než jeden člověk. Zajímma. Takže to už jsou zase nějaké"
+    },
+    {
+      "start": 2061.83,
+      "text": "piloti, které tam reálně dneska běží. A pak asi největší projekt AI ve Velké Británii"
+    },
+    {
+      "start": 2071.03,
+      "text": "je AI v justicici, kdy oni používají majitel fi framework, kde se snaží zaprvé zefektivnit"
+    },
+    {
+      "start": 2080.395,
+      "text": "procesy. Snaží se udělat nějakou podporu v tom rozhodování, protože to anglosaský právo funguje na"
+    },
+    {
+      "start": 2088.8098,
+      "text": "bázi těch precedenů. A těch je poměrně dost, víš jako takže ty musíš furt jako"
+    },
+    {
+      "start": 2094.25,
+      "text": "studovat. Takže ty můžeš mít vlastně nějakého asistenta, který ti řekne, hele, takovému příkladu tyto"
+    },
+    {
+      "start": 2102.5452,
+      "text": "precedenty a tyhlety"
+    },
+    {
+      "start": 2106.945,
+      "text": "spory. A můžeš si to jako studovat, můžete to pomoct jako hledat a dát ti"
+    },
+    {
+      "start": 2112.385,
+      "text": "nějakou jako podporu při tom rozhodování. Není to jako v té Číně, že by to"
+    },
+    {
+      "start": 2116.5598,
+      "text": "úplně napsal té rozsudek, ale"
+    },
+    {
+      "start": 2120.5598,
+      "text": "vlastně dát ti to nějaký data. No a samozřejmě nějaké zlepšení dostupnosti pro samotné ty"
+    },
+    {
+      "start": 2127.52,
+      "text": "účastníky toho procesu. Protože já nevím jestli jste se někdy s někým soudil. Já jsem"
+    },
+    {
+      "start": 2132.585,
+      "text": "to už psalo dvakrát a je to strašný peklo, protože ty se v tom vůbec"
+    },
+    {
+      "start": 2139.705,
+      "text": "nemá šanci vyznat. Pokud to neřešíš s tím právníkem. Ty vlastně musíš mít toho právníka."
+    },
+    {
+      "start": 2145.45,
+      "text": "A ty mu platí za to, že on ti jako vysvětlí, co si tam vyřeší."
+    },
+    {
+      "start": 2148.25,
+      "text": "No jasně, protože když ti přijdete rozsudek nebo nějaká,"
+    },
+    {
+      "start": 2154.41,
+      "text": "chceš někoho žalovat."
+    },
+    {
+      "start": 2156.89,
+      "text": "A ty to musíš jako napsat tou právníštinou, takže když si to čteš, tak já"
+    },
+    {
+      "start": 2162.7449,
+      "text": "vůbec nevím, co tam je napsané. Tu 10krát to při čteš a říkáš si jo,"
+    },
+    {
+      "start": 2166.9849,
+      "text": "jo. A vy jsi to měl napsat sám, takže ty potřebuješ k tomu toho právníka"
+    },
+    {
+      "start": 2171.945,
+      "text": "a reálně bez něj to nemá šanci jako žádný proces vést. Minimálně tady v Čechách."
+    },
+    {
+      "start": 2178.34,
+      "text": "Takže tady zase jsou nějaké asistenty pro ty účastníky těch procesů, které třeba jako vysvětlej"
+    },
+    {
+      "start": 2185.3,
+      "text": "lidsky, co tam vůbec napsané. Takže"
+    },
+    {
+      "start": 2189.875,
+      "text": "justice ve Velké Británii, ve Francii potom mají chat bota pro úředníky něco, jak jsme"
+    },
+    {
+      "start": 2197.235,
+      "text": "si ukazovali v té Americe, tak to testovali. Toho,"
+    },
+    {
+      "start": 2204.98,
+      "text": "Testovali to na nějakých konkrétních úřadech. Jmenuje to Albert. A 10 úředník se s ním"
+    },
+    {
+      "start": 2211.3801,
+      "text": "může povídat o tom, jak 10 proces funguje, co má udělat. Takové to doptat se."
+    },
+    {
+      "start": 2217.54,
+      "text": "A taková jako asistent nějaký nuličbas, protože zase má těch úředních úkonů miliona. Ano, ta"
+    },
+    {
+      "start": 2224.095,
+      "text": "legislativa se ti mění v čase, přesně přijde nějaká aktualizace, což já bychom se vlastně"
+    },
+    {
+      "start": 2230.175,
+      "text": "postupně dostali až takovým vlastně asistentům pro jednotlivého konkrétního úředníka někde na tom úřadě, což"
+    },
+    {
+      "start": 2236.85,
+      "text": "si myslím, že u nás divno později musí nutně přijít, že my jsme teďka dělali"
+    },
+    {
+      "start": 2241.09,
+      "text": "10 projekt třeba pro město Říčany, kdy to bylo přesně o tom udělat asistenta třeba"
+    },
+    {
+      "start": 2245.33,
+      "text": "pro dopravní oddělení, kde je nějaká nudič. Smíchaná nás aktuální legislativou. Ty úředníci se můžou"
+    },
+    {
+      "start": 2251.3848,
+      "text": "dopad. Extrémně to zkracuje tu práci čas na to, aby vyřešili 10 problém a vlastně"
+    },
+    {
+      "start": 2257.1448,
+      "text": "teďka se to dokonce dostalo do Město roku. No přívětivý úřad sice jmenuje ta soutěž"
+    },
+    {
+      "start": 2264.0,
+      "text": "roku 2025 a tam teda Říčany zvítězili. I díky mimo jiné částečně tomuhle řešení, které"
+    },
+    {
+      "start": 2271.28,
+      "text": "se jako takový jednotlivý samostat dostalo do příkladu dobrý praxe a ministerstva vnitra. Takže teď"
+    },
+    {
+      "start": 2277.2651,
+      "text": "se to může ostatní úřady přečíst a vlastně ta message je, vlastně není to tak"
+    },
+    {
+      "start": 2281.585,
+      "text": "těžké. Není to extrémně nákladné, dá se to vyřešit celkem jednoduše. Už dneska to technologie"
+    },
+    {
+      "start": 2285.905,
+      "text": "na to připravená, to řešení prověřený, funguje. Tak proč jim to nestřínit? Takže úřady jako"
+    },
+    {
+      "start": 2292.99,
+      "text": "se potom pídí a vlastně tam jsou, já když se s těma lidma bavím, když"
+    },
+    {
+      "start": 2296.83,
+      "text": "jsme tam s těma projektami, tak jsem si říkat, to je výšce, bla, bla, bla,"
+    },
+    {
+      "start": 2301.23,
+      "text": "bla, ale oni jsou potom taky hladoví a chtějí si snažit tu práci být efektivní"
+    },
+    {
+      "start": 2305.845,
+      "text": "A hodně nás to překvapilo, jakým způsobem tam funguje, jak se snaží v rámci těch"
+    },
+    {
+      "start": 2310.965,
+      "text": "možností, které tam mají objektivní omezení, které prostě je seš státní správě, se najít tu"
+    },
+    {
+      "start": 2316.4849,
+      "text": "cestu k tomu, aby to fungovalo líp a přiblížili se těm občanům. Takže za mě"
+    },
+    {
+      "start": 2320.965,
+      "text": "je spíš pozitivní zpráva než My se hrozně líbilo,"
+    },
+    {
+      "start": 2325.51,
+      "text": "jak jsme říkal, myslím ty nebo Milan, že ta paní na tom úřadě víš jako"
+    },
+    {
+      "start": 2331.27,
+      "text": "lidi hejtju ty úředníky, ale prostě nikdo neví, kolik práce má, co všechno musí dělat,"
+    },
+    {
+      "start": 2336.175,
+      "text": "co to musí všechno splňovat. A jak ta paní z toho úřadu prostě si ji"
+    },
+    {
+      "start": 2340.655,
+      "text": "ukázali, jak si tvořit ty AI asistenty před GPT, tak přišla druhý den, že do"
+    },
+    {
+      "start": 2346.175,
+      "text": "večera prostě tam bouchala nějakého asistenta, když to dělá radost. A to vás taková onabat"
+    },
+    {
+      "start": 2350.735,
+      "text": "těsně předchodem. To je asi, no a nějaká paní teda už si říká, vždycky jsme"
+    },
+    {
+      "start": 2355.7,
+      "text": "dělat vždycky to už s tím už na mě nechoďte tak kluci a chytla to"
+    },
+    {
+      "start": 2359.3,
+      "text": "skvěle, to bylo úžasné. Hele, dostávám se ještě k tomu, já to mám na konci,"
+    },
+    {
+      "start": 2363.3,
+      "text": "protože tohle celý jsem udělal"
+    },
+    {
+      "start": 2366.505,
+      "text": "z jedný těch přednášek na tom, na té hluboké. Ano. Kde to je AI,"
+    },
+    {
+      "start": 2372.825,
+      "text": "veřejné zprávě. Taková na hluboké taková velká konference. A já tam právě mám, co jsou"
+    },
+    {
+      "start": 2378.265,
+      "text": "ty vlastnosti pro to, aby ta transformace byla úspěšná. Takže jestli nás někdo sleduje z"
+    },
+    {
+      "start": 2383.01,
+      "text": "nějakého úřadu, tak doufám, že mu to pomůže. Ale pojďme se ještě podívat do světa,"
+    },
+    {
+      "start": 2389.1702,
+      "text": "kde máme teda ještě jižní Korevu a jižní Korea"
+    },
+    {
+      "start": 2395.9548,
+      "text": "doplatil na covid. Ještě trošku hůř než email. Nezdá se. Byly země, kde to bylo"
+    },
+    {
+      "start": 2402.515,
+      "text": "I horší, jo, protože oni zavedli velmi přísný pravidla a pak to měl negativní vliv"
+    },
+    {
+      "start": 2408.75,
+      "text": "na tu ekonomiku a tak se z toho jako má tořili. Takže"
+    },
+    {
+      "start": 2414.43,
+      "text": "Jižní Korea má takovou iniciativu nebo nějakou strategii digittinu deal a vlastně chtějí, jak digitalizovat"
+    },
+    {
+      "start": 2425.165,
+      "text": "10 stát, tak využít AI úplně na maximum."
+    },
+    {
+      "start": 2434.61,
+      "text": "Digitalizace vzdělávání a infrastruktury."
+    },
+    {
+      "start": 2439.33,
+      "text": "Potom bez dotykové služby. Pro ně je to jako takový ty bezkontaktní, jo, aby si"
+    },
+    {
+      "start": 2445.01,
+      "text": "vlastně nemusel někde používat peníze nebo platit. Jestli to je velmi jejich tohleto dotknout skrze"
+    },
+    {
+      "start": 2450.215,
+      "text": "10 covid. A pak digitalizovat celou tu veřejnou správu. Šli na to trošku pro nás"
+    },
+    {
+      "start": 2459.335,
+      "text": "takovým způsobem té centralizace, který já nejsem úplně velký fanda těch centralizovaných systémů, ale říkají"
+    },
+    {
+      "start": 2467.51,
+      "text": "tomu data demdem jako datová přehrada, takže v Jižní Koreji všechny data státu dávají někam"
+    },
+    {
+      "start": 2477.465,
+      "text": "na jedno místo, což zase jako ty data mají docela rády, jako když nebylo ty"
+    },
+    {
+      "start": 2483.865,
+      "text": "AI nástroje, když mají ty data dobře dostupný. Takže"
+    },
+    {
+      "start": 2490.69,
+      "text": "je taková velká transformace jihokorejského státu a té ekonomiky, kdy prostě to centralizují a všechny"
+    },
+    {
+      "start": 2498.69,
+      "text": "data na jednom místě. Jak od těch úřadů, tak od těch lidí. No ale kdo"
+    },
+    {
+      "start": 2507.865,
+      "text": "se mi jakoby líbí, jedna z těch nejlepších usecas jsou, co jsem zatím viděl, tak"
+    },
+    {
+      "start": 2513.145,
+      "text": "je I Singapore. A Singapore, I když je z našeho pohledu jako demokratický středoevroppane, poměrně"
+    },
+    {
+      "start": 2522.02,
+      "text": "jako přísný totalitní režim, tak 10 stát velmi transparentně komunikuje k těm lidem, co se"
+    },
+    {
+      "start": 2529.62,
+      "text": "děje se jejich daty a jaký je jejich plán pro budoucnost té země s umělou"
+    },
+    {
+      "start": 2536.895,
+      "text": "inteligencí. Takže mají nějakou národní strategii,"
+    },
+    {
+      "start": 2541.935,
+      "text": "kdy zase velmi decentralizují. Hodně se soustředí na různé verifikace, protože se obávají různých těch"
+    },
+    {
+      "start": 2549.73,
+      "text": "podvodů. Vlastně mají takový celý nějaké digitální občanství a je to velmi, velmi dobře jako"
+    },
+    {
+      "start": 2556.6099,
+      "text": "zabezpečené celý. Ale co je úplně ta top věc na tom, že oni udělali četboty"
+    },
+    {
+      "start": 2565.5151,
+      "text": "pro své studenty. A vlastně od minulého roku každý student v Singapuru má vlastního chatbota,"
+    },
+    {
+      "start": 2573.0352,
+      "text": "který se přizpůsobuje rychlosti jeho učení. Takže když ti něco nejde, tak 10 chatbot rychle"
+    },
+    {
+      "start": 2580.5498,
+      "text": "pochopí, že v tomhle má šáky slabiny a nučí to nebo snaží se to s"
+    },
+    {
+      "start": 2585.99,
+      "text": "tebou jako probírat. Takže podporuje, zlepšuje těch v těch slabých stránkách a podporuje těch v"
+    },
+    {
+      "start": 2592.2148,
+      "text": "těch silných stránkách. Jako je to. To je skvělé. Je to fakt vychytaný a že"
+    },
+    {
+      "start": 2595.9749,
+      "text": "vlastně všechny ty data těch žáků se digitalizují. 10"
+    },
+    {
+      "start": 2600.6948,
+      "text": "žák má vlastně svého vlastního učitele, který přizpůsobuje tempo tomu žákovi. Tak to mám pocit,"
+    },
+    {
+      "start": 2608.37,
+      "text": "že se teď něco takového podobného chystá I u nás. Minimálně jako takový mindset tady"
+    },
+    {
+      "start": 2614.1301,
+      "text": "někde je. Něco jsem o takovém projektu slyšel. Nevím, jak se to podaří nakonec zrealizovat,"
+    },
+    {
+      "start": 2620.2551,
+      "text": "ale určitě se na tom pracuje. Ale v Singapuru už to prostě jedou a přijdeme"
+    },
+    {
+      "start": 2627.135,
+      "text": "to fakt skvělé, že když tímhle způsobem prostě zavedeš tu umělou inteligenci u dětí a"
+    },
+    {
+      "start": 2634.46,
+      "text": "uděláš jim z toho parťáka, který je prostě někam posouvá."
+    },
+    {
+      "start": 2640.9402,
+      "text": "Tak ty děcka budou jako velmi připravený na tu budoucnost AI světa. To je super."
+    },
+    {
+      "start": 2647.9949,
+      "text": "A jdeme do závěru a podíváme se na Estonsko. Estonsko je prostě premi v digitálním"
+    },
+    {
+      "start": 2655.355,
+      "text": "státě. A to, co se povedlo estoncům, to je prostě neskutečný. A já myslím, že"
+    },
+    {
+      "start": 2660.9,
+      "text": "jenom 10 stát by se uživit tím, že by tohle prodával to svoje řešení, protože"
+    },
+    {
+      "start": 2666.18,
+      "text": "je skvělé. Já možná rovnou ukážu, co oni vymysleli, protože možná je to I tím,"
+    },
+    {
+      "start": 2671.785,
+      "text": "že estonci jsou vedle Rusů. Ta země je poměrně veliká má málo obyvatel, takže je"
+    },
+    {
+      "start": 2678.665,
+      "text": "tam 10 vnější nepřítel. Nikdy nevšni, když se tam prostě rozhodnou Rusové, že se tam"
+    },
+    {
+      "start": 2684.025,
+      "text": "přijedu podívat v tancích. Všechny řešíte AI, my už jsme se chtěli podívat na tancích,"
+    },
+    {
+      "start": 2689.73,
+      "text": "jestli vám to nevadí. Takže oni potřebovali 10 stát digitalizovat a vytvořili takovou platformu. Jmenuje"
+    },
+    {
+      "start": 2698.29,
+      "text": "se to XRIO a v rámci toho XRIDdu, já možná pustím 10 XRIO napřed, mají"
+    },
+    {
+      "start": 2704.385,
+      "text": "decentralizovaný stát. Z státu je úsilí zaměřené na data. Zajištění fungování státu vyžaduje zprávu velmi"
+    },
+    {
+      "start": 2711.665,
+      "text": "velkého množství dat. Estonsko postrádá centralizovanou nebo hlavní databázi Data jsou uložená tam, kde jsou"
+    },
+    {
+      "start": 2719.25,
+      "text": "vytvořena Každá agentura spravuje svá data samostatně a data nejsou duplik. Zároveň státní orgány a"
+    },
+    {
+      "start": 2726.9275,
+      "text": "agentury potřebují data mimo své kompetence, aby mohli fungovat. Jak mohou orgány bezpečně vyměňovat důležitá"
+    },
+    {
+      "start": 2734.2852,
+      "text": "data? Nejprve musí být data snadno přístupná orgánům, které jsou oprávněny, je používat Zadruhé musí"
+    },
+    {
+      "start": 2741.48,
+      "text": "být zachována integrita dat žádná třetí strana by neměla mít možnost provést změny v datech"
+    },
+    {
+      "start": 2747.64,
+      "text": "během jejich přenosu. Zatřetí Data musí zůstat důvěrná během své cesty musí být chráněna před"
+    },
+    {
+      "start": 2754.52,
+      "text": "zraky neoprávněných stran. XRIO je platforma pro výměnu dat, která splňuje všechny tři tyto požadavky."
+    },
+    {
+      "start": 2762.2852,
+      "text": "XRIO. Já tady je třeba taková věc, že když 10 úředník nemá právo se podívat"
+    },
+    {
+      "start": 2771.01,
+      "text": "na tvoje data, pokud nemusí udělat nějaký úkon. Jo. To znamená, kdyby se nějaký úředník"
+    },
+    {
+      "start": 2775.7302,
+      "text": "podíval na tvoje data, něco nějaké informace o tobě, tak tobě o tom přijde notifikace."
+    },
+    {
+      "start": 2782.835,
+      "text": "10 systém tě upozorní, že nějaký úředník na tvoje data, protože oni z principu říkají,"
+    },
+    {
+      "start": 2788.035,
+      "text": "to jsou tvoje data, takže my se k nim musíme chovat jako k tvé věci"
+    },
+    {
+      "start": 2791.795,
+      "text": "a jestli se na ni někdo kouká, tak ty by měl vědět, kdo na ní"
+    },
+    {
+      "start": 2794.595,
+      "text": "kouká. To je skvělý. Takže si, představit, že by ti chodil do datové schránky třeba"
+    },
+    {
+      "start": 2798.06,
+      "text": "u nás. Kdo všechno, z jakých úřadů se koukal kdy a proč na jaký data."
+    },
+    {
+      "start": 2803.1,
+      "text": "A když 10 úředník to udělá neoprávněně, tak ty ho můžeš zažehlaovat. To jsou příklady,"
+    },
+    {
+      "start": 2808.62,
+      "text": "kdy ti úředníci z toho měly I postich, že si neoprávněně koukali na data nějakých"
+    },
+    {
+      "start": 2813.865,
+      "text": "občanů. Já se přijde jako geniální. To je jako To je úplně otočili. On je"
+    },
+    {
+      "start": 2817.5452,
+      "text": "to otočili. Prostě 10 stát je tady pro občany. Občani tvoří 10 stát a ty"
+    },
+    {
+      "start": 2823.75,
+      "text": "data jsou tvoje. To je prostě úplně jako 10 správný přístup. Moc se mi to"
+    },
+    {
+      "start": 2827.43,
+      "text": "líbí a protože mají tohle a mají všechny ty daty o těch užitečných a můžou"
+    },
+    {
+      "start": 2833.75,
+      "text": "těm uživatelům poskytnout nějaký nástavové služby. Ta se jmenuje Birokrat. Pojďme se na to podívat,"
+    },
+    {
+      "start": 2839.465,
+      "text": "co mají v Estonsku. Birokrate, nejsem si jistý, o čem bychom měli mluvit. Ahoj. Co"
+    },
+    {
+      "start": 2847.465,
+      "text": "je na tom vlastně tak zvláštní?"
+    },
+    {
+      "start": 2850.63,
+      "text": "Dobře, budukrate je pouze oficiální virtuální asistent založený na umělé inteligenci v Estonsku. Upřímně řečeno,"
+    },
+    {
+      "start": 2859.51,
+      "text": "nedělá nic příliš pozoruhodného. Vlastně dělá převážně zcela běžné, a někdy nutné věci, jako je"
+    },
+    {
+      "start": 2867.175,
+      "text": "podávání žádosti o povolení, obnovení vaší identifikace, nebo nahlášení ztracenýchdokuů, žádost o rodinné dávky, nebo"
+    },
+    {
+      "start": 2876.6199,
+      "text": "vypůjčení knihy do školy."
+    },
+    {
+      "start": 2885.02,
+      "text": "Zastávání se práv spotřebiděl, řešení drobné autonehody, oznámení o očkování."
+    },
+    {
+      "start": 2897.685,
+      "text": "Identifikace hub a tisíc dalších nudných věcí. Teď, když jste to všechno slyšeli, asi se"
+    },
+    {
+      "start": 2907.27,
+      "text": "ptáte, co? Takže představ si, že máš prostě Chat GPT, kterýmu napíše, ale ztratil jsem"
+    },
+    {
+      "start": 2915.5898,
+      "text": "občanku, můžeš mi poslat novou. Jasně, příští týden nemáš ve schránce. Jo, to je, to"
+    },
+    {
+      "start": 2923.225,
+      "text": "je reálné funguje takhle ve stonsku. Chci nový rybářský lístek, jasně, potřebují nějakou dávku nebo"
+    },
+    {
+      "start": 2929.105,
+      "text": "něco vyřešit. Jasně, vyřeší to všechno s tebou. Na jednom místě v aplikaci. To je"
+    },
+    {
+      "start": 2934.0598,
+      "text": "skvělý. To je z níové scifi, ale tam to funguje. Ale mě ty dílčí věci,"
+    },
+    {
+      "start": 2938.22,
+      "text": "které teď často neřešíš. Ví teďka byla v Praze, možná pořád je problém s tou"
+    },
+    {
+      "start": 2942.46,
+      "text": "žlutenkou. Tak jsme řešili v kancově, kde je očkovanej, kde je očkovanej, a to byly"
+    },
+    {
+      "start": 2946.46,
+      "text": "v odpovědi, vůbec nevím. Někdo vyhrabal kartičku teda z devadesátek. Víš takovou tu harmoníku. Někdo"
+    },
+    {
+      "start": 2953.625,
+      "text": "nebyl jsem, nevím. Teď vůbec neměli šani, že jo. Teď to řekne. Je skvělé. Takže"
+    },
+    {
+      "start": 2960.02,
+      "text": "Estonnci, to je úplně jiný svět, říkám, mohli by to vyvážit. Hodně těch lidí, kteří"
+    },
+    {
+      "start": 2967.3801,
+      "text": "se zabývají digitalizaci té státní správě, je tady u nás. Jako jezdí se nachyřovat do"
+    },
+    {
+      "start": 2972.34,
+      "text": "Estonnská a oni jsou fakt prostě jedničky v tom, jako světově globálně, jakože fakt jsou"
+    },
+    {
+      "start": 2980.665,
+      "text": "nejdál. Hele, já jsem se jenom shrnu, jak jsem říkal, pro ty lidi z těch"
+    },
+    {
+      "start": 2986.345,
+      "text": "úřadů. Co k tomu je potřeba, aby se to povedlo. Ta první věc je nějaká"
+    },
+    {
+      "start": 2992.24,
+      "text": "odvaha a vize."
+    },
+    {
+      "start": 2995.44,
+      "text": "Prostě nebát se přehodnotit to fungování a ty interakce s těmi občanama, jak to vůbec"
+    },
+    {
+      "start": 3003.04,
+      "text": "funguje. Prostě 10 občan je vlastně můj klient, já bych se o něj měl starat."
+    },
+    {
+      "start": 3008.245,
+      "text": "Tak jak je to v byznyse. A to nám tady občas chybí. Ví, že tam"
+    },
+    {
+      "start": 3013.125,
+      "text": "vášte pocit, že jdeš na 10 úřad, že tam otravuješ. Ale není, se čemu divit,"
+    },
+    {
+      "start": 3018.0999,
+      "text": "když ti úředníci jsou zabalené tou byrokracii. Takže ono to jako začarovanej kruh, ale někde"
+    },
+    {
+      "start": 3025.3,
+      "text": "se začít musí. A pak je to samozřejmě o tom mindsetu. Mít prostě,"
+    },
+    {
+      "start": 3031.935,
+      "text": "není to jenom o té technologie, ale o té kultuře jo. Naučit se přijímat tu"
+    },
+    {
+      "start": 3036.735,
+      "text": "změnu. Jasně, když to takhle děláme už 50 let a my jsme teda na to"
+    },
+    {
+      "start": 3041.0552,
+      "text": "experti, tady v Čechách prostě některé věci fungují od Marie Terezie a hlavně to neměňme,"
+    },
+    {
+      "start": 3047.81,
+      "text": "protože už to takhle jednou děláme,"
+    },
+    {
+      "start": 3051.49,
+      "text": "takže to je asi 10 největší problém v Čechách. My se neumíme moc učit z"
+    },
+    {
+      "start": 3055.49,
+      "text": "těch chyb a když se podíváš, jak se tady implementovali nějaké jako velké platformy nebo"
+    },
+    {
+      "start": 3059.259,
+      "text": "systémy ve státní správě, a protože jeho systémy ve státní správě,"
+    },
+    {
+      "start": 3065.595,
+      "text": "třeba 10 Stavební řízení? Stavební řízení. To je, ale I ty Číně to pochopili. Ty"
+    },
+    {
+      "start": 3073.595,
+      "text": "to musí odpilotovat. Prostě vezmeš několik úřadů. Tam to odpilotuješ, odladíš, zjistíš, hele tohle tady"
+    },
+    {
+      "start": 3081.8499,
+      "text": "nefunguje, to předěláme. Až když to je prostě vypylovaný, tak to nasadíš napříč škáuješ to"
+    },
+    {
+      "start": 3087.6099,
+      "text": "dáš, až to prostě napříč ti celou tou infrastrukturou a ne že to prostě tak"
+    },
+    {
+      "start": 3093.3152,
+      "text": "teď tady teda ráno od osmi. Nebo 9 jedem jedem a teď se to spustí"
+    },
+    {
+      "start": 3098.5952,
+      "text": "a teď jak se do toho navrhneš ty datří nebo nebo že se stane to"
+    },
+    {
+      "start": 3102.3552,
+      "text": "fungovat. Všichni mají stejný dotaz."
+    },
+    {
+      "start": 3106.8901,
+      "text": "To je, to je neštěstí tady trošku no. Tím teda souvisí 10 pruh of of"
+    },
+    {
+      "start": 3112.25,
+      "text": "konce. Prostě je to testování těch malých pilotech a důvěra. Když je to transparentní, když"
+    },
+    {
+      "start": 3119.775,
+      "text": "těm lidem vysvětluje, jak to funguje. Vy jste 10 Singapur, kde prostě se I taková"
+    },
+    {
+      "start": 3127.175,
+      "text": "jako tvrdá ditaktura, prostě těm lidem mluví otevřeně o tom, co se z jejich datama"
+    },
+    {
+      "start": 3133.055,
+      "text": "bude dělal, jak je to uloží, jak to funguje. Každý to tam může zjistit,"
+    },
+    {
+      "start": 3139.03,
+      "text": "tak budovat tu důvěru. Když lidi tady moc nemají důvěru v 10 stát. Je to"
+    },
+    {
+      "start": 3143.03,
+      "text": "pro ně takový jako Black box. Pak když vidíš takové ty Čechoslováky, tu sektoů těch"
+    },
+    {
+      "start": 3148.685,
+      "text": "bláznnů, tak si vlastně říkáš,"
+    },
+    {
+      "start": 3153.165,
+      "text": "no, co oni tam můžou vidět. Pro ně je to prostě složité. No a pak"
+    },
+    {
+      "start": 3159.13,
+      "text": "10 leadership. Prostě dostat ty dobré lidi a když jsou ty dobré lidi v těch"
+    },
+    {
+      "start": 3164.57,
+      "text": "úřadech, tak je tam udržet dát jim 10 prostor. Investovat do nich školení, vzdělávání. Vys"
+    },
+    {
+      "start": 3172.33,
+      "text": "to, co jsme my zažili s tím s tím CzechTradedem a Ministerstvem zahraničí. Což za"
+    },
+    {
+      "start": 3177.575,
+      "text": "mě bylo skvělé a jedna z nejlepších zkušeností vůbec jako s českým státem. Že nám"
+    },
+    {
+      "start": 3183.095,
+      "text": "takhle počítače. To bylo skvělé. No a to je všechno. Perfektní. Tak jo, jak si"
+    },
+    {
+      "start": 3189.82,
+      "text": "díky moc. Spousta zajímavých příkladů ze světa. Je kde se učit a kde brát. To"
+    },
+    {
+      "start": 3194.1401,
+      "text": "je důležité. A příště to trochu odlehčíme. Podíváme se na nějaké konspirace, Tedy vznikají kolem"
+    },
+    {
+      "start": 3200.9949,
+      "text": "umělý inteligence. Přijďte tady za námi až kamarád a kolega z podcastu Pacata země je"
+    },
+    {
+      "start": 3205.315,
+      "text": "Honza Palička, takže si o tom trochu popovídáme. To se kolem toho všeho děje a"
+    },
+    {
+      "start": 3210.195,
+      "text": "jak moc to některý lidi straší, takže se určitě koukejte dál. Možná zjistíme, že Honza"
+    },
+    {
+      "start": 3215.8398,
+      "text": "je raptiliána. A sakra. Guauda bych vydechchal, ale raptiliána dobře. Tak jo, tak se nás"
+    },
+    {
+      "start": 3223.5999,
+      "text": "pustají příště a pro teď se loučíme. Mějte se fajn. Ahoj. Ahoj."
+    }
+  ],
+  "analysis": {
+    "summary": "Tento díl podcastu se zabývá využitím umělé inteligence (AI) ve veřejné správě. Autoři diskutují o různých přístupech států po celém světě, od Spojených států, které zrušily regulace AI s cílem porazit Čínu v technologickém závodě, po Čínu s jejím rozsáhlým systémem sledování občanů a sociálního kreditu. Dále se zaměřují na pozitivní příklady, jako je Estonsko, které transparentně komunikuje s občany o využití jejich dat, a Singapur, který poskytuje studentům personalizované chatboty pro vzdělávání. Závěrem autoři zdůrazňují důležitost odvahy, vize, změny myšlení, testování pilotních projektů, budování důvěry a kvalitního leadershipu pro úspěšnou transformaci veřejné správy pomocí AI.",
+    "highlights": [
+      {
+        "title": "Americký přístup: Bez regulací vpřed v boji proti Číně",
+        "perex": "Spojené státy zrušily regulace AI, aby podpořily technologický rozvoj a porazily Čínu. Investují obrovské částky do datových center, ale čelí problémům s nedostatkem elektřiny a vzácných kovů."
+      },
+      {
+        "title": "Čínský Skynet: Totální kontrola občanů",
+        "perex": "Čína buduje celostátní systém kamer a datovou agregaci pro sledování občanů a hodnocení jejich sociálního kreditu. Tento přístup vyvolává obavy o soukromí a svobodu."
+      },
+      {
+        "title": "Estonsko: Data patří občanům, ne státu",
+        "perex": "Estonsko vytvořilo decentralizovaný systém X-Road, kde občané jsou informováni o tom, kdo a proč přistupuje k jejich datům. Poskytuje také virtuálního asistenta pro usnadnění interakce s veřejnou správou."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Úvod",
+        "start_time": 1.04
+      },
+      {
+        "title": "Umělá inteligence ve veřejné správě",
+        "start_time": 12.88
+      },
+      {
+        "title": "USA - Star Gate a absence regulací",
+        "start_time": 174.155
+      },
+      {
+        "title": "Evropská regulace AI",
+        "start_time": 313.385
+      },
+      {
+        "title": "Čína - Skynet a Social Scoring",
+        "start_time": 822.125
+      },
+      {
+        "title": "Afrika",
+        "start_time": 1437.37
+      },
+      {
+        "title": "Finsko - Občan v centru",
+        "start_time": 1529.845
+      },
+      {
+        "title": "Egypt - AI Hub",
+        "start_time": 1667.65
+      },
+      {
+        "title": "Velká Británie - Zdravotnictví a Justice",
+        "start_time": 1927.17
+      },
+      {
+        "title": "Jižní Korea - Data Dam",
+        "start_time": 2389.1702
+      },
+      {
+        "title": "Singapur - Chatboti pro studenty",
+        "start_time": 2507.865
+      },
+      {
+        "title": "Estonsko - X-Road a Birokrat",
+        "start_time": 2647.9949
+      },
+      {
+        "title": "Transformace veřejné správy - Závěr",
+        "start_time": 2980.665
+      },
+      {
+        "title": "Závěr",
+        "start_time": 3189.82
+      }
+    ],
+    "keywords": [
+      "umělá inteligence",
+      "veřejná správa",
+      "AI",
+      "digitalizace",
+      "data",
+      "regulace",
+      "Čína",
+      "USA",
+      "Estonsko",
+      "Singapur",
+      "soukromí",
+      "sledování",
+      "automatizace",
+      "technologie",
+      "kyberbezpečnost"
+    ],
+    "category_primary": "politika",
+    "category_secondary": [
+      "media",
+      "byznys"
+    ]
+  }
+}

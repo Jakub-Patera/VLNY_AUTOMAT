@@ -1,0 +1,2402 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "Nebuďte negramotní! TikTok jako parazit, deepfaky a jak se bránit rizikům AI",
+  "filename": "AI_10.mov",
+  "transcript": [
+    {
+      "start": 0.08,
+      "text": "Ahoj a vítejte u další epizody našeho podcastu na 3 AI, který je součástí studia"
+    },
+    {
+      "start": 5.6,
+      "text": "vlny. Všechny naše epizody a spoustu dalšího super obsahu najdete na webových stránkách w.vl.cz. Dneska"
+    },
+    {
+      "start": 12.4,
+      "text": "je tady se mnou Alex jako vždycky. Ahoj všichni. A samozřejmě dneska tady nejsme sami."
+    },
+    {
+      "start": 17.705,
+      "text": "Je tady s námi I Petra vstupková, zakladatelka právní kanceláře Legas a vlastně spolu za"
+    },
+    {
+      "start": 24.025002,
+      "text": "zakladatelka I české asociace umělé inteligence a nově od úterý. Od úterý. Od úterý I"
+    },
+    {
+      "start": 31.769999,
+      "text": "osobnost nebo AI osobnost roku 2025 v oblasti práva. Ahoj Péťo. Ahoj, to všechno souhlasí."
+    },
+    {
+      "start": 38.809998,
+      "text": "Hele, já tady mám tak jo. Pojď. Králíka z klobouku. Čekej."
+    },
+    {
+      "start": 46.105,
+      "text": "Perfektní, takže tohleto je to, co čím ti obdarovali. To je ta cena. To je"
+    },
+    {
+      "start": 51.545,
+      "text": "ta cena s úterý. Co to všechno umí? Už jsme to přišla? Hele, má to"
+    },
+    {
+      "start": 55.704998,
+      "text": "tady I solární panel, ale zkoušela jsem to nabíjet teda včera moc to jako nešlo"
+    },
+    {
+      "start": 62.25,
+      "text": "a svítí to krásně, když se to podaří nabít a má to magnet vzadu, takže"
+    },
+    {
+      "start": 68.73,
+      "text": "aby nás to tady nerušilo, tak tak já to takhle můžu jako vypnout. A teď"
+    },
+    {
+      "start": 72.285,
+      "text": "určitě to fosforereuje, jo, až si to fosforereuje, a když třeba chceš někam do přírody,"
+    },
+    {
+      "start": 77.245,
+      "text": "tak je to ideální, protože to je powerbanka. Prožvník, to je cena, kterou si každej"
+    },
+    {
+      "start": 81.645,
+      "text": "přeje. No jasně. Tak já teda gracenm. Tak já tady 10 připnu takhle na stůl"
+    },
+    {
+      "start": 88.18,
+      "text": "a je to prostě pro mě to je vlastně velká čest, protože to právo takový"
+    },
+    {
+      "start": 92.979996,
+      "text": "nepopolární, takže já jsem ráda, že dneska nepopolární se o něm můžeme tady popovídat nebo"
+    },
+    {
+      "start": 98.34,
+      "text": "budeme se taky"
+    },
+    {
+      "start": 102.125,
+      "text": "Takže něco jsme si připravili."
+    },
+    {
+      "start": 105.805,
+      "text": "Hned na začátek jo. Mě skloňovnější téma poslední doby AIAct. Kdybys měla nějak nejjednodušjc vysvětlit"
+    },
+    {
+      "start": 112.885,
+      "text": "našim divákům, co vlastně znamená AIA, dá se to prostě nějak shrnout? Co je to"
+    },
+    {
+      "start": 116.61,
+      "text": "úplně skvělý, jo, ještě nikdo mi neřekl, že nejsknovanější téma v dnešní době AIE. V"
+    },
+    {
+      "start": 121.41,
+      "text": "oblasti práva. To je skvělý. A umělý inteligence. I v oblasti práva jsem siša, že"
+    },
+    {
+      "start": 126.29,
+      "text": "jsem byla na nějaký konferenci AI a právu a ta byla na ČVUT a tam"
+    },
+    {
+      "start": 134.885,
+      "text": "jeden z těch jako poměrně slavných advokátu říkal a budeme se tady bavit o různý"
+    },
+    {
+      "start": 138.805,
+      "text": "věcech, ale o té blbosti jménem AI a akce bavit nebudeme dneska, takže ono to"
+    },
+    {
+      "start": 143.16666,
+      "text": "zas tak jako populární ani mezi právníky není, ale AI je v podstatě takový jízdní"
+    },
+    {
+      "start": 147.74,
+      "text": "řád, který reguluje technologii umělé inteligence tak, aby byla"
+    },
+    {
+      "start": 157.875,
+      "text": "důvěryhodná bezpečná a aby"
+    },
+    {
+      "start": 161.31499,
+      "text": "on vlastně I říká v tom úvodu, aby vlastně byly podpořeny inovace v Evropské unii,"
+    },
+    {
+      "start": 167.31499,
+      "text": "což je vlastně takový to nejvíc kontroverzní, co si myslím, že tam je hnedka v"
+    },
+    {
+      "start": 171.19,
+      "text": "tom jo. A reguluje to skutečně něco, nebo je to jenom takový, aby se vlk"
+    },
+    {
+      "start": 175.75,
+      "text": "nažeral a koza zůstala celá? Ne, já si nemyslím, že to je takhle, že je"
+    },
+    {
+      "start": 180.47,
+      "text": "to jakoby úplně vágní a prázdné. Myslím si, že"
+    },
+    {
+      "start": 185.595,
+      "text": "10 zákonodárce, jak to vlastně myslel, tak vybavil potom ty regulátor jako poměrně přesnými pravomoccemi,"
+    },
+    {
+      "start": 193.915,
+      "text": "a to vymáhání a vlastně výše těch sankcí jsou tam poměrně precizně udělané. A protože"
+    },
+    {
+      "start": 199.46,
+      "text": "si myslím, že tam to oko toho lobbi by vlastně úplně jako nedohlídlo, ale to,"
+    },
+    {
+      "start": 204.18001,
+      "text": "co je problém, co vidím hodně problematický, tak jsou vlastně definované ty povinnosti nebo vůbec"
+    },
+    {
+      "start": 209.7,
+      "text": "jakoby to, co se má vymáhat jako to, co tady chceme nebo nechceme v Evropské"
+    },
+    {
+      "start": 214.79501,
+      "text": "unii, jak chceme vlastně, aby ta technologie fungovala nebo nefungovala, a tam teda vidím velké"
+    },
+    {
+      "start": 220.955,
+      "text": "díry, takže přestože ty pravomoc ty úřady vlastně mají nadefinované poměrně dobře, tak si myslím,"
+    },
+    {
+      "start": 226.8,
+      "text": "že budou mít vlastně jako problém, o co se opřít, protože to umí přijde trošku"
+    },
+    {
+      "start": 230.40001,
+      "text": "jakoby diravý. Takže pokud teda víme, jaké úřady to mají nak. Pokud už to víme."
+    },
+    {
+      "start": 237.12001,
+      "text": "Myslím, že v Čechách to teda ještě pořád nevíme, je to otázka. Ještě pořád vlastně"
+    },
+    {
+      "start": 241.04001,
+      "text": "v tom není úplně jasno, některý jako oznámení subjekt bude český meteorologické institutu. Dává na"
+    },
+    {
+      "start": 247.355,
+      "text": "prostřední smysl v kontextu AI, že jo. Protože to nebyl chtít, tak to nebyl chtít."
+    },
+    {
+      "start": 252.395,
+      "text": "A to není metelogickélogický jo, to je meteorologický, to nemáme. Aha, ok, tak to dobře,"
+    },
+    {
+      "start": 258.97,
+      "text": "že jsme si to vyjasnil, protože já jsem slyšel meteorologický, takže Ne ne ne, jako"
+    },
+    {
+      "start": 262.57,
+      "text": "to právě hodně lidí takhle slyší a jo už jsem na co trochu připravená, ale"
+    },
+    {
+      "start": 268.685,
+      "text": "vlastně 10 meteorologický institut trochu I smysl dává, protože to jsou. Ne, ne, tak tady"
+    },
+    {
+      "start": 275.725,
+      "text": "jako jenom, aby se to představili jo, tady budou prostě nějaký třeba"
+    },
+    {
+      "start": 281.13,
+      "text": "zařízení, který budou nadány tou umělou inteligencí a tady ty instituty, to jsou třeba instituty"
+    },
+    {
+      "start": 288.00998,
+      "text": "nebo jako kdy třeba, já nevím, průmysl 4.0 je vlastně velmi zvyklí pracovat s regulací"
+    },
+    {
+      "start": 295.505,
+      "text": "a oni dokážou pracovat vlastně s různými jako certifikácemi mettech jako dokáže vlastně MDA jako"
+    },
+    {
+      "start": 302.785,
+      "text": "je jim dává jako poměrně jasný z toho, co oni musí splnit, jaký jakoby klinický"
+    },
+    {
+      "start": 308.705,
+      "text": "zkoušky musí udělat a je tam nastavený nějaký režim té certifikace. A ta umělá inteligence"
+    },
+    {
+      "start": 314.91,
+      "text": "už je vlastně jenom taková třešnička na dortu, ale vy pokud budete mít třeba nějaké"
+    },
+    {
+      "start": 318.66998,
+      "text": "zařízení, který bude nadaný umělou inteligencí a může to být třeba I nějaký vlastně fakt"
+    },
+    {
+      "start": 323.43,
+      "text": "jako hardware. Může to být opravdu já nevím, představte si fakt roboty, který víte, že"
+    },
+    {
+      "start": 329.165,
+      "text": "teď byly jako různý roboti fakt jako humanoidní, který měli uklízet. 10 v Rusku jak"
+    },
+    {
+      "start": 334.765,
+      "text": "uppad jo, jasně. Oni hodně komický,"
+    },
+    {
+      "start": 340.86,
+      "text": "tak vlastně potřebujete nějaký úřad, který ale řekne, že skutečně, já nevím, metr je metr,"
+    },
+    {
+      "start": 347.58,
+      "text": "to je 10 meteorologický úřad a že třeba ta věc nemůže někoho zabít nebo zranit"
+    },
+    {
+      "start": 354.37997,
+      "text": "a"
+    },
+    {
+      "start": 356.785,
+      "text": "ty odvětví ví, kterých se tohleto bude týkat. Oni už vlastně tady v tomto umí"
+    },
+    {
+      "start": 360.945,
+      "text": "velice dobře chodit. To my, co se třeba pohybujeme, já nevím, v marketingu, v ecommerce"
+    },
+    {
+      "start": 366.225,
+      "text": "v nějakých technologiích a tak my na to zas tolik zvyklí nejsme, a proto nám"
+    },
+    {
+      "start": 371.36,
+      "text": "to přijde tak vlastně vyzrní, ale věřte mi, že pro lidi, kteří se zabývají umělou"
+    },
+    {
+      "start": 378.4,
+      "text": "inteligencí nejenom s ohledem na to, že generují prostě nějaký třeba obsah, tak pro ně"
+    },
+    {
+      "start": 385.66498,
+      "text": "tady toto vlastně zase není až tak úplně nepředstavitelné. Není to pro ně vlastně nic"
+    },
+    {
+      "start": 390.465,
+      "text": "nového takhle. Abysme si to na úvod zarámovali. I já a jak platí pro firmy,"
+    },
+    {
+      "start": 395.985,
+      "text": "tzn. Právnický subjekty, anebo I já jako uživatelčet u GPT si můžu stěžovat na to,"
+    },
+    {
+      "start": 400.23,
+      "text": "že Evropská unie zase mi něco zakazuje, dovoluje, reguluje, jakože má službu není máslo a"
+    },
+    {
+      "start": 405.67,
+      "text": "tuzem má s nesmyslovala tuzem má. Pro koho to teda je? Je to teda pro"
+    },
+    {
+      "start": 408.95,
+      "text": "firmy? Já budu správně? No 10 AI Agtách rozlišuje mezi různými rolemi a v podstatě"
+    },
+    {
+      "start": 417.85498,
+      "text": "to může jakoby dopadrat I na uživatele, pokud 10 uživatel například bude pracovat s Deepfakyem."
+    },
+    {
+      "start": 425.85498,
+      "text": "10 Deepfaky bude třeba šířit, tak je vlastně třeba povinný 10 Deepfaky označovat, protože to"
+    },
+    {
+      "start": 430.84,
+      "text": "je Deep fake. Takže to je jedna z těch. To je někdo dělat Deep fake,"
+    },
+    {
+      "start": 434.44,
+      "text": "tak by to měl označit pozor na to? Od příštího srpna? Od příštího srpna? Od"
+    },
+    {
+      "start": 438.52,
+      "text": "příštího srpna, což zase dává naprostý smysl. A možná dotaz, jo? Ty jsi říká šířit,"
+    },
+    {
+      "start": 444.92,
+      "text": "takže já, když přesdílím nějaký Deepf fake, který považuju za autentický video, tak mám problém"
+    },
+    {
+      "start": 451.955,
+      "text": "z pohledu Jájektu, potenciálně. Tak tady zase budeme asi pracovat s něčím, co vlastně se"
+    },
+    {
+      "start": 460.65002,
+      "text": "jmenuje jako dobrá víra, tak jako ve chvíli, kdy ty budeš prostě si myslet, že"
+    },
+    {
+      "start": 465.45,
+      "text": "toto je realita a začneš a třeba to někde jako přezdílíš, tak samozřejmě 10 problém"
+    },
+    {
+      "start": 470.09003,
+      "text": "asi mít nebudeš, ale jako ono to nedává smysl tohle pravidlo jo, protože lidi, kteří"
+    },
+    {
+      "start": 475.20502,
+      "text": "jako budou chtít vlastně šířit 10 škodlivý Deep fake, to znamená nějakým způsobem modelovat realitu,"
+    },
+    {
+      "start": 481.285,
+      "text": "šířit fake new a podobně, no tak ty samozřejmě nikdy jako neoznačí, že S ní"
+    },
+    {
+      "start": 487.22998,
+      "text": "to trošku jako chtít po padělateli bankovrek, aby je označil, že jsou paděla. Jo, ale"
+    },
+    {
+      "start": 492.91,
+      "text": "10 AI Eq jakoby nekončí tady. On jako říká I tohle, ale jakoby současně říká,"
+    },
+    {
+      "start": 498.66998,
+      "text": "že ty softsféry, který umožní tady tohle to dělat, tak musí udělat to, aby vlastně"
+    },
+    {
+      "start": 504.795,
+      "text": "na pozadí tady těchto tvorů bylo jako strojově čitelné informace o tom, že to je"
+    },
+    {
+      "start": 508.875,
+      "text": "Deep fake, ale zase se můžeme bavit o tom, jak moc to je jako, jak"
+    },
+    {
+      "start": 515.275,
+      "text": "moc je to, jak moc je to vykonatelné nebo jak moc je tohleto vlastně vymahatelné,"
+    },
+    {
+      "start": 521.3,
+      "text": "protože my víme, že vy třeba vytvoříte nějaký obsah a ve chvíli, kdy ho nahráváte"
+    },
+    {
+      "start": 527.06,
+      "text": "na sociální sítě, tak ty sociální sítě sami o sobě vlastně mění"
+    },
+    {
+      "start": 532.32495,
+      "text": "metadata toho videa třeba jo,"
+    },
+    {
+      "start": 542.56494,
+      "text": "a to my ještě nevíme, jak se tohleto bude třeba aplikovat aplikovat, ale já se"
+    },
+    {
+      "start": 545.63,
+      "text": "teda domnívám, že tady ta povinnost vlastně třeba by měla dohodnout I na ty sociální"
+    },
+    {
+      "start": 549.03,
+      "text": "sítě, jako na distributory tady tohoto obsahu, protože to, po čem to jde, a pokud"
+    },
+    {
+      "start": 554.55,
+      "text": "se bavíme o tom jakoby důvěryhodným AI, o tom důvěryhodným AI světě, tak my potřebujeme,"
+    },
+    {
+      "start": 562.475,
+      "text": "aby vlastně všechny ty hráči nejenom ti, co tvoří 10 obsah, ale I ta distribuční"
+    },
+    {
+      "start": 566.875,
+      "text": "síť, aby prostě respektovali ty stejný pravidla. A tohleto pravidlo zrovna třeba může dohled I"
+    },
+    {
+      "start": 572.15497,
+      "text": "na toho uživatele, ale jinak vlastně AI act myslím, že největší starost bude dělat těm"
+    },
+    {
+      "start": 580.19,
+      "text": "právě největším hráčům, těm moderním, těm modelům prostě toho obecně užití. A tím myslíš ty"
+    },
+    {
+      "start": 588.575,
+      "text": "hráče třeba, co se zkouší něco vytvořit tady v Evropě, v těchhle podmínkách nebo ty"
+    },
+    {
+      "start": 595.135,
+      "text": "platformy ze Silicon Valley, který nám to sem valej takhle, a v Americe bylo aktuálně"
+    },
+    {
+      "start": 600.735,
+      "text": "žádná regulace na AI. Mimo na státní úrovni neexistuje některé státy jako Kalifornie si to,"
+    },
+    {
+      "start": 607.22,
+      "text": "že ho regulují, ale na fedederální úrovni v USA regulace byla úplně zrušena. Takže jak"
+    },
+    {
+      "start": 615.22,
+      "text": "tohle v té volné soutěži, kdy ty americké startupy, jako mají nebo ty Ono to"
+    },
+    {
+      "start": 622.15497,
+      "text": "nejsou I startupy, to jsou jako mega jako populace dneska vlastně, tak mají úplně volný"
+    },
+    {
+      "start": 629.19495,
+      "text": "ruce. Můžu si dělat co chtějí tam s těmi uživatelskými datama a teď my je"
+    },
+    {
+      "start": 633.20996,
+      "text": "tady jako z Evropy chceme nějak kontrolovat, jsme toho vůbec jako schopní? Já nevím, upřímně"
+    },
+    {
+      "start": 639.76996,
+      "text": "nevím, ale je to jako něco, čemu říkáme vlastně Bruselský efekt a Washington efekt. A"
+    },
+    {
+      "start": 647.445,
+      "text": "jsou jako věci, které jsou vlastně proti sobě a které se vzájemně ovlivňují. Evropská unie"
+    },
+    {
+      "start": 652.325,
+      "text": "se vlastně snažila přijít s IIXtem, protože řekla divejte, to budou nějaké pravidla, které my"
+    },
+    {
+      "start": 656.72504,
+      "text": "zase se budeme snažit 10 narativ a 10 koncept vyzve do celého světa podobně jako"
+    },
+    {
+      "start": 661.92,
+      "text": "se top vlastně si myslím povedlo s GDPR, protože GDPR bylo něco, co vlastně trošku"
+    },
+    {
+      "start": 666.8,
+      "text": "jako změnilo náš mindset si myslím, ať chceme nebo ne jako lidi si lidi říkají,"
+    },
+    {
+      "start": 671.36,
+      "text": "to nic nezměnilo, tady jsme podepsali nějaký papíry, vůbec nic nezměnilo, to není pravda. Já"
+    },
+    {
+      "start": 675.6,
+      "text": "si jako myslím, že od toho okamžiku jsme si začali uvědomovat, že aha, takže jakoby"
+    },
+    {
+      "start": 680.855,
+      "text": "nějaké informace o mně mají pro někoho cenu, aha, tak asi jako je potřeba se"
+    },
+    {
+      "start": 685.33496,
+      "text": "k tomu nějak chovat, takže já si myslím, že to je 10 bruselský efekt a"
+    },
+    {
+      "start": 689.415,
+      "text": "10 Washington efekt, to je něco, co akceleroval vlastně administrativa Donalda Trumpa. Jo, kdy on"
+    },
+    {
+      "start": 696.45,
+      "text": "vlastně říká, no, tak jestli budete tady diskriminovat naše firmy, tak my na vás uvaliíme"
+    },
+    {
+      "start": 704.45,
+      "text": "a taky to udělal"
+    },
+    {
+      "start": 707.655,
+      "text": "jo, a teď tyhlety dva koncepty stojí proti sobě a I otázka, kam my jako"
+    },
+    {
+      "start": 714.135,
+      "text": "občané Evropské unie budeme chtít směřovat jo, co pro nás bude vlastně cenné, jestli pro"
+    },
+    {
+      "start": 719.60004,
+      "text": "nás bude, protože tady ty firmy, které to na nás valí, jak říkáš, oni jsou"
+    },
+    {
+      "start": 724.72003,
+      "text": "motivované ziskem a pouze ziskem a oni půjdou tak daleko, dokud vlastně jim to bude"
+    },
+    {
+      "start": 730.96,
+      "text": "nějaké nějaké peníze generovat. A byť se snaží některé věci jako natírat prostě na to,"
+    },
+    {
+      "start": 738.545,
+      "text": "že to jako dělají eticky a pro naše dobro a tak jo, tak jo, a"
+    },
+    {
+      "start": 742.785,
+      "text": "vlastně ta regulace já vidím, že třeba Evropské unii je nějaká stopka pro tady tohohle,"
+    },
+    {
+      "start": 747.35004,
+      "text": "že chrání nějakou hodnotu, kterou ještě chráníme mimo vlastně 10 zisk a tu prosperitu, kdežto"
+    },
+    {
+      "start": 753.59,
+      "text": "v té Americe od pradávna od Zlatý horečky je vlastně 10 zisk a 10 jedinec,"
+    },
+    {
+      "start": 759.51,
+      "text": "který se jako jde dopředu, to je 10 narativ, který já tam vidím podstatné. No"
+    },
+    {
+      "start": 764.885,
+      "text": "a nepřijetí, že taháme tady v Evropě jako za 10 kratší konec toho provazu, když"
+    },
+    {
+      "start": 770.805,
+      "text": "se podíváš, že ty hyperskéléři jako Amazon, Microsoft, Google,"
+    },
+    {
+      "start": 777.01,
+      "text": "všechny ty naše data, I tady v Evropě všichni firem, včetně těch úřadů, jsou u"
+    },
+    {
+      "start": 782.05005,
+      "text": "nich. A teď my je tady budeme přesvědčovat, že Hele, je to boj, ale já"
+    },
+    {
+      "start": 787.17004,
+      "text": "vlastně nevím, jestli filozofický správná cesta je říct, jako no, tak my teda známe za"
+    },
+    {
+      "start": 791.41504,
+      "text": "kratší konec, tak to tak známe teda a vlastně jim to teda do takové dáme."
+    },
+    {
+      "start": 795.895,
+      "text": "No, ne tak možná by bylo správné to trošku ještě víc vyhrotit, ne? No takhle"
+    },
+    {
+      "start": 803.19,
+      "text": "já jsem si, že za vlastně děje. Jo, myslíš, že už to tady probíhá taková"
+    },
+    {
+      "start": 807.59,
+      "text": "nějaká tichá válka. Já jsem si, že jo, ale takhle je potřeba jako číst trochu"
+    },
+    {
+      "start": 813.27,
+      "text": "mezi řádky, jo, tak víme, že Uršula Tady Leyenová prostě sdělila, že AI First přístup"
+    },
+    {
+      "start": 820.275,
+      "text": "a měla vlastně plamenný projev, kde teda AI postavila na takový zvláštní pěstovat a nevím"
+    },
+    {
+      "start": 826.195,
+      "text": "jestli jste 10 pro viděli. Já to jsem, to jsem neviděl. A ona, to je"
+    },
+    {
+      "start": 831.075,
+      "text": "hrozně vlastně vtipné, protože ona tam jakoby hodně často komolí I nějaké zkratky a je"
+    },
+    {
+      "start": 836.24,
+      "text": "to takový jako vidí, že jí to někdo vlastně pro mě."
+    },
+    {
+      "start": 841.12,
+      "text": "Jako to by dávalo smysl mě teda. Já jsem jsou měla 10 dojem, ale myslím"
+    },
+    {
+      "start": 844.72,
+      "text": "si, že toto je reakce EU na 10 Dragiho report, který byl jako letos v"
+    },
+    {
+      "start": 850.015,
+      "text": "září, kdy on vlastně v podstatě řekl, říkal on jako de facto řekl posucty jako"
+    },
+    {
+      "start": 854.41504,
+      "text": "řekl. My jsme úplně v háji tady a"
+    },
+    {
+      "start": 860.02,
+      "text": "jestli něco neuděláme, tak budeme tady jenom vazalové vlastně tady těch těch společností, kteří jsou"
+    },
+    {
+      "start": 866.74,
+      "text": "zpravidla z Ameriky nebo z Číny. Takhle nějaká já jsem zhruba bych shrnula 10 report"
+    },
+    {
+      "start": 871.22003,
+      "text": "jeho. A tohleto je nějaká"
+    },
+    {
+      "start": 876.005,
+      "text": "reakce její, takže by se mohlo zdát, že vlastně ta symlifiction oflo jako v Evropské"
+    },
+    {
+      "start": 882.085,
+      "text": "unii, že teda nabírá obrázek a že spíš budeme tím směrem, že budeme zjednodušovat jinými"
+    },
+    {
+      "start": 887.27,
+      "text": "slovy, že spíš budeme otevírat tu cestu jako tady těm firma, aby to tady měli"
+    },
+    {
+      "start": 891.51,
+      "text": "snazší, ale jako přibližším zkoumání, a přitom když si jako check prostuduje 10 whitepaper, který"
+    },
+    {
+      "start": 897.02997,
+      "text": "oni teď vydali, tak si myslím, že to úplně tak nebude jo, že tahle legislativa"
+    },
+    {
+      "start": 901.515,
+      "text": "tady je tak už propracovaná a složitá, že to není jenom AI ektu AI eKEI"
+    },
+    {
+      "start": 907.395,
+      "text": "špička ledovce, to je náš nejmenší problém jako tady by vlastně muselo dojít k tomu,"
+    },
+    {
+      "start": 912.075,
+      "text": "že my a tou už se taky děje teda, že zjednodušíme celou definici třeba osobního"
+    },
+    {
+      "start": 917.42,
+      "text": "údaje v GDPR. Že prostě řekneme. Ale některý informace o nás, třeba pro účely trénování"
+    },
+    {
+      "start": 925.57996,
+      "text": "umělý inteligence, nejsou osobní údaje třeba. A to je možné, že se stane. Jasně. Takže"
+    },
+    {
+      "start": 931.825,
+      "text": "když to vrátím zpátky na úroveň té běžné firmy, když já jsem nějaký startup v"
+    },
+    {
+      "start": 936.22504,
+      "text": "Čechách, který má za cíl vymyslet něco na bázi umělé inteligence, tak to, čeho bych"
+    },
+    {
+      "start": 940.705,
+      "text": "se měl ve finále nejvíc, v uvozovkách, báts, v kontextu AIextuje nějaký goverments nebo technická"
+    },
+    {
+      "start": 947.99005,
+      "text": "dokumentace, která se s tím váže. Pak se v tom zorientovat jako, jestli na to"
+    },
+    {
+      "start": 952.79004,
+      "text": "nějaká jednoduchá odpověď. Jo, 10 AIex totiž jakoby stojí na principu toho, že zkoumá, jaký"
+    },
+    {
+      "start": 959.395,
+      "text": "rizika 10 startup vlastně představuje pro naše nějaký jako základní práva a Svoboris. Respektive 10"
+    },
+    {
+      "start": 965.955,
+      "text": "produkt, který vybírám, jo, takže ve chvíli, kdy vlastně já vím něco, co bude mít"
+    },
+    {
+      "start": 971.315,
+      "text": "použití typicky v marketingu nebo budu dělat nějaký chatboty, které budou komunikovat třeba někde vlastně"
+    },
+    {
+      "start": 977.48,
+      "text": "v obchodě a tak nebo budu prostě generovat nějaký obsah a podobně, tak tam pravděpodobně"
+    },
+    {
+      "start": 984.36,
+      "text": "spadnu do nějakého úplně minimálního rizika. Tam se mě týká akorát I gramotnost, to znamená,"
+    },
+    {
+      "start": 990.315,
+      "text": "já bych měl ty lidi nějak jako školy v té firmě a týká se mě"
+    },
+    {
+      "start": 993.995,
+      "text": "transparentnost, a to je 10 kámen úrazu, vy vlastně jako musíte říct, kde jste vzali"
+    },
+    {
+      "start": 999.03503,
+      "text": "ty tradingový data nebo musíte to umět vysvětlit a tam už padá to jako do"
+    },
+    {
+      "start": 1003.96,
+      "text": "GDPR."
+    },
+    {
+      "start": 1006.36,
+      "text": "Ale ve chvíli kdy já vím něco co vlastně může ohrožovat tady ty hodnoty, na"
+    },
+    {
+      "start": 1011.48004,
+      "text": "kterých my stojíme to znamená třeba fakt"
+    },
+    {
+      "start": 1017.035,
+      "text": "já nevím, budou to systémy, které budou tak manipulovat s naším vědomím, protože oni to"
+    },
+    {
+      "start": 1021.835,
+      "text": "umí ty systémy. Třeba něco jako TikTok. Třeba něco jako TikTok, ano. Tykto kyzace mozku,"
+    },
+    {
+      "start": 1028.395,
+      "text": "to je moje oblíbené."
+    },
+    {
+      "start": 1031.3601,
+      "text": "A 10 tady nemá je všichni používají, ne? To není nějak zakázaný? No tak zakázaný"
+    },
+    {
+      "start": 1035.68,
+      "text": "není, ale tak třeba nevím třeba vnupky jako před TikTokem vlastně varování vydal. Já třeba"
+    },
+    {
+      "start": 1040.56,
+      "text": "TikTok nemám a nemám mu třeba právě z tohohle důvodu. Kolik lidí to"
+    },
+    {
+      "start": 1046.385,
+      "text": "reálně? Prostě jsme takový parazittický software do společnosti. Někde tady na úrovni Evropské unie se"
+    },
+    {
+      "start": 1053.905,
+      "text": "aby vymýšlí takhle poměrně sofistikovaná,"
+    },
+    {
+      "start": 1058.96,
+      "text": "sofistikovaný právo, kteří nás má teda nějak ochránit, čemuž už bych rád věřil, ale pak"
+    },
+    {
+      "start": 1064.24,
+      "text": "tady prostě máme TikTok a zjišťuje, že to používají prostě 13té děti a nikdo to"
+    },
+    {
+      "start": 1070.32,
+      "text": "jako zásadně neřeší."
+    },
+    {
+      "start": 1074.0751,
+      "text": "No je to pro mě. Tohle je pro mě asi hrozně těžké na tohleto reagovat,"
+    },
+    {
+      "start": 1079.755,
+      "text": "protože já nevím, proč to tak je. A já bych vlastně si strašně přála, aby"
+    },
+    {
+      "start": 1085.1,
+      "text": "na to někdo reagoval, protože já si fakt jako myslím, že tyhle společnosti reálně proto,"
+    },
+    {
+      "start": 1090.86,
+      "text": "aby vlastně chránili ty zranitelné skupiny, to znamená třeba děti a seniory neudělali vůbec nic."
+    },
+    {
+      "start": 1096.14,
+      "text": "Jo, a to se bavíme o TikToku chatu GPT nebo jako open AI obecně"
+    },
+    {
+      "start": 1103.285,
+      "text": "a vlastně má to jako už dneska jako víme celkem fatální důsledky a to, že"
+    },
+    {
+      "start": 1107.365,
+      "text": "TikTok je velmi pravděpodobně jenom jako další nástroj, které žene ty data jako do temmu"
+    },
+    {
+      "start": 1111.605,
+      "text": "a podobně, tak o tom se jako užíváme, ale já to vlastně moc jako nechápu,"
+    },
+    {
+      "start": 1115.75,
+      "text": "protože my jako máme poměrně široký spektrum možností jako lidi, jako občané v EU. My"
+    },
+    {
+      "start": 1122.87,
+      "text": "tady máme tu legislativu, na kterou vesměs naddáváme, vlastně postavíme ty otázky tak, že říkáme,"
+    },
+    {
+      "start": 1127.7949,
+      "text": "čeho by se ty startupy měli bát, ale vlastně málo, kdo se mě zeptat jo,"
+    },
+    {
+      "start": 1132.6749,
+      "text": "a jaký možnosti má 10 startup jako v obraně proti tady těm ležmejdům, a když"
+    },
+    {
+      "start": 1137.315,
+      "text": "když mám, když budu nějaký brand, můžu se bránit proti tady těm jako prodejcům na"
+    },
+    {
+      "start": 1141.395,
+      "text": "temu, jako můžu něco dělat. A já bych řekla, no jasně máme jako a podobně."
+    },
+    {
+      "start": 1148.49,
+      "text": "Já vlastně nikdo to jako a nikdo to takhle nestaví, jo, vlastně všichni se stavěla"
+    },
+    {
+      "start": 1152.73,
+      "text": "na nějaký takový podivně defenzivní role, že vlastně cíl ta legislativa nás tady ubíjí prostě"
+    },
+    {
+      "start": 1159.035,
+      "text": "úplně šíleně, já jsem musím bát, že budu dostávat pokuty a teď musím dělat nějaký"
+    },
+    {
+      "start": 1163.275,
+      "text": "papír zbytečný. Tak ono to možná jako dělá, ta evropská unie je trošku sama, že"
+    },
+    {
+      "start": 1168.475,
+      "text": "jo, že jak to komunikuje. A tady mám takový těžký kalibr, a to je chat"
+    },
+    {
+      "start": 1174.6299,
+      "text": "control. Což teda jako v kontextu toho, co tady prostě řešíme, tak někoho fakt úplně"
+    },
+    {
+      "start": 1180.07,
+      "text": "šíleného napadne, že teda jako pojďme všem kontrolovat jejich zprávy, abychom ochránili děti před podeflama."
+    },
+    {
+      "start": 1187.835,
+      "text": "Chápu. Když reálně znežitelný. Ano. Tak proč prostě neinvestují tu energii do toho, aby přesně"
+    },
+    {
+      "start": 1196.5549,
+      "text": "řekli, hele, co všechno můžete jo, mí se toho, že hele, budeme vymýšlet další. To"
+    },
+    {
+      "start": 1202.1699,
+      "text": "nechápu třeba jo, a co už vůbec nechápu je, že ono už v některých případech"
+    },
+    {
+      "start": 1205.77,
+      "text": "vlastně ta Evropská unie pochopila, že je dobrý se té odpovědnosti někoho kontrolovat a pak"
+    },
+    {
+      "start": 1212.455,
+      "text": "pokutovat vlastně střepat trochu, protože ono to je vlastně hrozně nákladné a reálně jako I"
+    },
+    {
+      "start": 1217.735,
+      "text": "10 AI, jak je hrozně úsměvné v tom, že on vlastně jako tam se počítá"
+    },
+    {
+      "start": 1221.895,
+      "text": "s nějakou AI office, že jo, s nějakým jako orgánem na úrovni té Evropský unie,"
+    },
+    {
+      "start": 1226.6499,
+      "text": "který bude sdružovat, prosím vlastně nejlepší mozky jako v oblasti AI. A teď prostě jakoby"
+    },
+    {
+      "start": 1232.57,
+      "text": "I v rámci jako technologie jo, nejenom jako právníky, ale prostě opravdu jako dataře, science"
+    },
+    {
+      "start": 1238.725,
+      "text": "tip. Já jsem si říkal, jako jak ty lidi asi zaplatí, to není možný. Jako"
+    },
+    {
+      "start": 1244.085,
+      "text": "vždyť jo, to je prostě úplná blbost a proto si myslím, že ta cesta by"
+    },
+    {
+      "start": 1248.4049,
+      "text": "mohla být spíš v tom vlastně uvalit tu odpovědnost na ty velké firmy. Což jim"
+    },
+    {
+      "start": 1254.4099,
+      "text": "už se třeba podařilo párkrát, jako kdy řekli, jo dobře, tak jako milý Googlela, jestli"
+    },
+    {
+      "start": 1260.01,
+      "text": "budeš tady jakoby zpracovávat prostě neoprávněné tady, já nevím."
+    },
+    {
+      "start": 1267.3151,
+      "text": "No, takové to jako data, pomocí kterých potom cílíš reklamy. Digittel marketing Agt to zakázal,"
+    },
+    {
+      "start": 1274.035,
+      "text": "tak vlastně pokud tohleto budeš dělat, tak my dáme pokutu tobě. My budeme pokutu o"
+    },
+    {
+      "start": 1281.91,
+      "text": "ty malé weby a eshopy my se s tím nebudeme vlastně jen srdc. My budeme"
+    },
+    {
+      "start": 1286.39,
+      "text": "kontrolovat tebe, protože ty seš velký hráč, ti na tom nejvíc vyděláváš, takže potom vlastně"
+    },
+    {
+      "start": 1291.35,
+      "text": "jakoby tohleto jako dali Google vlastně najednou začal zkoumat, jestli ty lidi mají upravené kluky"
+    },
+    {
+      "start": 1297.275,
+      "text": "lišty, jaké data mu choděj a vlastně docházelo k tomu, že remketing třeba někomu nefungoval"
+    },
+    {
+      "start": 1303.3551,
+      "text": "a tak, protože najednou to bylo on, kdo byl na té mužce a to si"
+    },
+    {
+      "start": 1307.515,
+      "text": "myslím, že je vlastně jediná možnost. A ty pokuty, které jsou tam nastavené, myslíš, že"
+    },
+    {
+      "start": 1311.67,
+      "text": "jsou dostatečné pro ty velké hráče, protože když navážu na to transparentnost, kde jsem vzal"
+    },
+    {
+      "start": 1315.83,
+      "text": "data, na kterým jsem trénovala a podobně, tak mi to trochu dovedlo k tomu sporu"
+    },
+    {
+      "start": 1320.23,
+      "text": "GTty versus stability. Mně přijde, že občas ty velký hráči prostě webovou ty data, natrénjou,"
+    },
+    {
+      "start": 1326.575,
+      "text": "vydají 10 produkt. Pak se to 4 roky nebo já nevím, jak dlouho se to"
+    },
+    {
+      "start": 1330.1749,
+      "text": "může táhnout 10 soudní sport a pak teda prostě to jako zamáznout, protože oni ví,"
+    },
+    {
+      "start": 1333.695,
+      "text": "že už na tom vydělali tolik, že my mi to vlastně jedno."
+    },
+    {
+      "start": 1337.93,
+      "text": "Ale to tam nedostali. Oni to je vlastně soukromprávně spor, ale je to pravda. Jako"
+    },
+    {
+      "start": 1344.65,
+      "text": "je to tak. Oni prostě tam je, tam je, oni tlačí. Jo, tady ty firmy"
+    },
+    {
+      "start": 1351.585,
+      "text": "prostě tlačí to co dělá meta, to je to je soustavní tlak a výsměně k"
+    },
+    {
+      "start": 1355.425,
+      "text": "Evropské unii. Jako je to tak. Já se to nebojím říct. Prostě"
+    },
+    {
+      "start": 1361.73,
+      "text": "a je mi to líto, ale jako bohužel to takhle trochu funguje, ale já se"
+    },
+    {
+      "start": 1365.8099,
+      "text": "jako ptám asi jak by to fungovalo, kdyby to tady vůbec nebylo. Já jako občan."
+    },
+    {
+      "start": 1373.41,
+      "text": "Já jsem vlastně ráda, že tady alespoň nějaké hranice jsou a že oni alespoň trochu"
+    },
+    {
+      "start": 1379.1151,
+      "text": "musí dbát nějakých třeba já nevím, jo, že třeba nesmí diskrimminovat."
+    },
+    {
+      "start": 1384.875,
+      "text": "A vždycky dostanou a často dostanou nějakou pokutu meta, taky dostal teď nedávno pokutu za"
+    },
+    {
+      "start": 1389.435,
+      "text": "diskriminaci právě v souvislosti s AI, kdy vlastně diskminovala nabídku pracovních míst, kdy se vlastně"
+    },
+    {
+      "start": 1398.7201,
+      "text": "ženám nabízeli primárně takové to jako posouovašský práce a péče a tak, a můžu mu"
+    },
+    {
+      "start": 1403.4401,
+      "text": "se nabízeli ty manažerské práce. Jakože vyloženě tam napsané jenom pro muže? To ne, ale"
+    },
+    {
+      "start": 1408.615,
+      "text": "jakoby 10 algoritmus to třídil a vybíral takhle. A pak se typicky to je tak,"
+    },
+    {
+      "start": 1413.575,
+      "text": "že se někdo ozve a řekne, a proč mě se zobrazuje jenom tohle a nezobrazuje"
+    },
+    {
+      "start": 1417.815,
+      "text": "se mi tohle. Vysvětlete. Ty lidi mají vlastně právo na vysvětlení, pokud dochází k profilování,"
+    },
+    {
+      "start": 1423.62,
+      "text": "tak GDPR říká, jestli mě profiujete, jestli mě někam třídíte a zařazujete, tak já chci,"
+    },
+    {
+      "start": 1428.8201,
+      "text": "abyste mi uměli vysvětlit proč. Oukej. Dobře. A vtipné je, že s nástupem chatu GPT"
+    },
+    {
+      "start": 1436.155,
+      "text": "se nám jako stává u našich klientů, že tyhle ty žádosti jsou mnohem víc sofistikované"
+    },
+    {
+      "start": 1443.1951,
+      "text": "a mnohem častější, Před ty lidi si to prostě vygenerují sami, vlastně to dostupnější pro"
+    },
+    {
+      "start": 1449.6399,
+      "text": "ně a vy musíte na to mnohem precizně umět zareagovat. No tak my jsme to"
+    },
+    {
+      "start": 1458.2949,
+      "text": "už někde řešil nějakého klienta, že jo, že tam jsou nějaké reklamace a že ty"
+    },
+    {
+      "start": 1465.015,
+      "text": "klienti si ty reklamace právě píšou s chattem GPT, ale že jim to dělá teda"
+    },
+    {
+      "start": 1469.1749,
+      "text": "spoustu problémů."
+    },
+    {
+      "start": 1472.34,
+      "text": "Takže evidentně jako lidi mají vlastně každý teďko takového malého právnička. No jasně, je to"
+    },
+    {
+      "start": 1479.14,
+      "text": "tak. A já jsem někde na to četla nějakou polemiku, že vlastně lidi, že jako"
+    },
+    {
+      "start": 1484.515,
+      "text": "to má polemi právě na téma, jako že všichni právníci teď shynou bídnou smrtí, protože"
+    },
+    {
+      "start": 1489.795,
+      "text": "prostě na nahradit ChatGPT a ta polemika ba o tom, že říká, hele ono to"
+    },
+    {
+      "start": 1493.7151,
+      "text": "možná tak nebude, protože ono bude hrozně moc sporu. Pardon a to bude. Že jich"
+    },
+    {
+      "start": 1499.59,
+      "text": "bude víc jo. A tam byli ti sousedí a oni se hádali mezi sebou a"
+    },
+    {
+      "start": 1503.91,
+      "text": "10 jeden takhle za tím plotem, jako kdysi v serialu kutil ty, jak stal takhle"
+    },
+    {
+      "start": 1507.99,
+      "text": "za tím plotem, tak měl měl takhle prostě 10 Chat GPT a on tam jako"
+    },
+    {
+      "start": 1512.765,
+      "text": "a něco si tam prostě a teď vlastně bylo vidět, jako on vlastně tam stojí"
+    },
+    {
+      "start": 1517.645,
+      "text": "s tím svým malým právčkem už jako za tím plotem. Jenomže pak jako sepsat tu"
+    },
+    {
+      "start": 1522.525,
+      "text": "žalobují k tomu soudu a tak, tak si myslím, že 10 systém ještě není úplně"
+    },
+    {
+      "start": 1528.33,
+      "text": "připravený na to, že tam budou chodit lidi se svým malýmprávní. Já mám pocit, že"
+    },
+    {
+      "start": 1532.4099,
+      "text": "teďko jsem největší článek, že policisté obvinnili"
+    },
+    {
+      "start": 1537.775,
+      "text": "toho bitcoinového Jiříhoského. Jukovského bitcoinového magnatá. A že jo, úplně podle neexistuho paragrafu, protože se"
+    },
+    {
+      "start": 1545.9349,
+      "text": "zeptali chat GPT, že jo. To je"
+    },
+    {
+      "start": 1550.1,
+      "text": "Třeba přídle kauzový,"
+    },
+    {
+      "start": 1554.18,
+      "text": "no mi to přijde vlastně, a to je jako to. Čím třeba 10 AI, jak"
+    },
+    {
+      "start": 1558.58,
+      "text": "dva varuje a říká, hele, jestli používáte přesně jako uživatel tady tuhletu technologii, tak musíte"
+    },
+    {
+      "start": 1565.395,
+      "text": "být ale gramo."
+    },
+    {
+      "start": 1568.035,
+      "text": "A to znamená, že to jsou ty kurzy AI Dous nebo prostě nějakého jako pověvědomí"
+    },
+    {
+      "start": 1574.275,
+      "text": "o tom vůbec, jak ta technologie funguje, jako co umí neumí, jako jak si ji"
+    },
+    {
+      "start": 1579.38,
+      "text": "mám ptát, nemám, kde jsou ty rizika, jak se to vypíná, prostě jo a každý"
+    },
+    {
+      "start": 1585.2201,
+      "text": "tohleto gramotnost musí mít trochu jako jinou jako logicky."
+    },
+    {
+      "start": 1590.18,
+      "text": "Zrovna třeba na té policii si myslím, že ta gramotnost by měla být hodně spojená"
+    },
+    {
+      "start": 1596.305,
+      "text": "vlastně s tím právem jako ve smyslu udi jo, tyhlety jazykové modely dělají nějakou jazykovou"
+    },
+    {
+      "start": 1601.505,
+      "text": "analýzu. Neumějí úplně precizně v tý češtině. 10 český právní řád tam není úplně ještě"
+    },
+    {
+      "start": 1607.9851,
+      "text": "jakoby dobrý. A pokud to neumíte dobře používat, tak třeba já nevím ChatGPT typicky je"
+    },
+    {
+      "start": 1614.62,
+      "text": "víc motivovaný vám vyhovět a pochlebovat I za cenu toho, že si prostě něco vymyslí"
+    },
+    {
+      "start": 1620.14,
+      "text": "jako jo, nebo že 10 systém prostě nemá tu správnou odpověď, jo, tak si to"
+    },
+    {
+      "start": 1625.845,
+      "text": "prostě musíte ověřit třeba. Okay. To si mi trochu nahrála vlastně, protože my, když řešíme"
+    },
+    {
+      "start": 1631.9249,
+      "text": "implementaci AI do firem, tak jedna z nejčastějších otázek od klientů je. Jakým způsobem máme"
+    },
+    {
+      "start": 1638.75,
+      "text": "řešit zodpovědnost za ty výstupy v momentě, kdy mám tým, kterej používá víc různý druhů"
+    },
+    {
+      "start": 1644.43,
+      "text": "nástrojů umělý inteligence, jak to mám přistoupit? A ta odpověď, teda, jestli to správně chápu,"
+    },
+    {
+      "start": 1648.91,
+      "text": "leží v té gramotnosti pro ty běžné uživatele na úrovni té firmy? Ano, jako tam"
+    },
+    {
+      "start": 1654.245,
+      "text": "by jako mělo dojít k tomu, že každý vlastně 10 člověk si musí uvědomit, že"
+    },
+    {
+      "start": 1659.045,
+      "text": "I pořád on odpovědný za to, co v té práci dělá a že jako jestli"
+    },
+    {
+      "start": 1663.365,
+      "text": "k tomu používá tužkuova papír, křídu a tabulku, anebo nějaký"
+    },
+    {
+      "start": 1671.0701,
+      "text": "nástroje jazykové modely difuszní modely nějaké jiné, tak furt ta odpovědnost je na něm jo,"
+    },
+    {
+      "start": 1676.51,
+      "text": "takhle jsme v takovémhle paradigmatu společenským žijeme. A to, jak se k tomu má postavit"
+    },
+    {
+      "start": 1683.47,
+      "text": "ta firma, tak to je jednak jakoby prevence a jednak nějaký takový jako kryus je"
+    },
+    {
+      "start": 1691.6849,
+      "text": "vlastní záda no prostě na ta prevence spočívá v tom, že ty lidi se musí"
+    },
+    {
+      "start": 1696.245,
+      "text": "vzdělávat učit musí umět poznat ty rizika jo, jakoby nejhorší a neumět poznat ty rizika."
+    },
+    {
+      "start": 1702.09,
+      "text": "To nejhorší, když půjdete do firmy a tam je komplien správný a tam řekne ne"
+    },
+    {
+      "start": 1707.5299,
+      "text": "nic zakázat jo, prostě zakážeme, to je prostě jo, určitě to je jednodušší. To bez"
+    },
+    {
+      "start": 1714.165,
+      "text": "práce, ale já věřím, no že tam není třeba často tenhleten tempo, takže to bez"
+    },
+    {
+      "start": 1718.165,
+      "text": "práce. Já věřím, že lidi jsou spíš vedení silou nebo tím, že oni neumí poznat,"
+    },
+    {
+      "start": 1725.0449,
+      "text": "který to riziko je vážný a který ne a vlastně neumí dát potom tu relevantní"
+    },
+    {
+      "start": 1729.74,
+      "text": "doporučení tomu klientovi. Oni neumí mu říct, dívejte, tady je nějaké riziko úniku dát a"
+    },
+    {
+      "start": 1735.4199,
+      "text": "teď si to riziko porovnáme s tím, když pracujete tady v Google Dox."
+    },
+    {
+      "start": 1742.2251,
+      "text": "No, tak asi jo, tak co do toho dáváte, jaké jsou jo, a už prostě"
+    },
+    {
+      "start": 1746.865,
+      "text": "jako jdeš jako systémuje a už jako porovnáváš, protože my nežijeme my jsme jako nežijeme"
+    },
+    {
+      "start": 1751.8251,
+      "text": "v jeskyni a teď jsme přišli jako k jazykovým modelu my stejně vlastně ty musíš"
+    },
+    {
+      "start": 1756.95,
+      "text": "ty rizika vlastně umět porovnat a to, aby si je mohl porovnat, tak si vlastně"
+    },
+    {
+      "start": 1761.83,
+      "text": "musíš něco o tom zjistit nejdřív jo. A tam je 10 zakopaný pes, myslím. No"
+    },
+    {
+      "start": 1768.95,
+      "text": "to zní, jako hezky, ale vlastně já když o tom přemýšleli a jaký vlastně je"
+    },
+    {
+      "start": 1776.9551,
+      "text": "teď tlak I na tu efektivitu, protože samozřejmě někdo kdo to umí používat, tak je"
+    },
+    {
+      "start": 1783.035,
+      "text": "násobně efektivnější s tím nástrojem měli inteligence, když to bude třeba před GPT, a teď"
+    },
+    {
+      "start": 1789.8301,
+      "text": "prostě klasicky třeba ty úředníci, že jo, že jo, že jo, že jo, že jo,"
+    },
+    {
+      "start": 1791.4436,
+      "text": "že jo, že jo, že"
+    },
+    {
+      "start": 1798.8949,
+      "text": "kteří ti napíše tu 106 na cokoliv, takže ty tam budeš bouchat je 106 od"
+    },
+    {
+      "start": 1802.6549,
+      "text": "rána večera. Mě na tu 106 vždycky nejdřív přijde dopis, kterým to odmítnou, pak až"
+    },
+    {
+      "start": 1807.855,
+      "text": "to jsem si doptá. Já jsem zatím žádnou nikdy neposlal, ale říkám si, že tohle"
+    },
+    {
+      "start": 1813.1349,
+      "text": "je zrovna jako taková věc, kde se to může projevit zase třeba u těch úředníků"
+    },
+    {
+      "start": 1818.36,
+      "text": "nebo těch policajtů, že jako jsou budou přepracované, že na ně 10 tlak bude jako"
+    },
+    {
+      "start": 1823.56,
+      "text": "obrovský, aby byly efektivní a vlastně teď oni nemají od toho státu žádný takovýhle nástroj."
+    },
+    {
+      "start": 1829.155,
+      "text": "Ale to nevím, za to já nemůžu, ale co mě tady k tomu napadá? Přesně"
+    },
+    {
+      "start": 1833.715,
+      "text": "neuviděl to. No ne jako otázka do plánu. Já jsem takový nejlepší selsa k států"
+    },
+    {
+      "start": 1838.435,
+      "text": "tady jo, co,"
+    },
+    {
+      "start": 1841.79,
+      "text": "co mě k tomu napadá je otázka vlastně, jestli když je teda tlak na ty"
+    },
+    {
+      "start": 1848.03,
+      "text": "lidi, aby byly jako co nejvíc efektivní."
+    },
+    {
+      "start": 1852.3501,
+      "text": "A teď ty říkáš no a teď tento to bude používat, tak bude efektivní a"
+    },
+    {
+      "start": 1856.6951,
+      "text": "bude prostě hrozně výkonný, tak ale já si jako říkám, jestli se tam nemultiplikuje I"
+    },
+    {
+      "start": 1862.055,
+      "text": "ta chyba jo, jestli vlastně 10 průšvih, který ty potenciálně můžeš udělat, viz tady případ"
+    },
+    {
+      "start": 1869.27,
+      "text": "Bitcoinu z Bitcoinu, tak jestli vlastně pak není vlastně o to větší, jestli vlastně ta"
+    },
+    {
+      "start": 1877.99,
+      "text": "potřeba toho ty lidi opravdu jakoby dostat přesně zarámovat dostat do nějakého rámce, Tady musíte"
+    },
+    {
+      "start": 1884.225,
+      "text": "mít nějaký povědomí o tom, co děláte, jak ty firmy uvažují, co vyvíjejí, kde berou"
+    },
+    {
+      "start": 1889.665,
+      "text": "data trénovací, jako na čem do trénovávají, co jejich motiv, jako, tak to mě přijde"
+    },
+    {
+      "start": 1895.345,
+      "text": "hrozně důležité, protože vlastně 10 ta potencionální škoda jako, zkusme se tady říct, jaký všechny"
+    },
+    {
+      "start": 1901.0,
+      "text": "škody může AI udělat na zdraví? Určitě. Určitě. Na duševním zdraví. Bezesporu. To je bezesporu,"
+    },
+    {
+      "start": 1908.6,
+      "text": "na životním prostředí. Taky. Bezesporu. Fajn, tak co máme nějakou hmotnou škodu jako. Teoreticky určitě."
+    },
+    {
+      "start": 1917.2949,
+      "text": "Já"
+    },
+    {
+      "start": 1919.5349,
+      "text": "nevím jo, jako fakt těch škol jako může být vlastně celá řada, který si tady"
+    },
+    {
+      "start": 1923.695,
+      "text": "odkývem, že můžou vznikat, a tak já si myslím, že jestli to má nějak fungovat"
+    },
+    {
+      "start": 1928.255,
+      "text": "a koneckonců to, co chce I šéf firmy, tak on nechce nic jiného než eliminovat"
+    },
+    {
+      "start": 1932.2201,
+      "text": "tu škodu, že jo, on říká jako já nejenom nechci, aby se tady stali nějaké"
+    },
+    {
+      "start": 1935.9,
+      "text": "průšvih, tak jak to ty lidi mají vlastně užívat, abych teda vyhověl tomu tlaku na"
+    },
+    {
+      "start": 1940.78,
+      "text": "tu efektivitu, ale současně, abychom si nenaběhly na nějaký průšvih a podle mě 10 klíč"
+    },
+    {
+      "start": 1946.335,
+      "text": "není v ničem jiným než v tom, že já si jako dodělám svoje domácí úkoly"
+    },
+    {
+      "start": 1950.655,
+      "text": "a trochu do té hlavy dám nějaké nové informace. Okay, hele a z pohledu té"
+    },
+    {
+      "start": 1957.95,
+      "text": "efektivity potenciální nahrazení, když tomu dojde, některých pracovních pozic, máš pocit, že by se některý"
+    },
+    {
+      "start": 1963.79,
+      "text": "pracovní pozice měly legislativně chránit třetím, aby byly nahrazené umělou inteligencí? Nevím jestli se tě"
+    },
+    {
+      "start": 1969.07,
+      "text": "na to někdy ptal, ale tohle to téma už jsem taky zaslech, jo. Že prostě"
+    },
+    {
+      "start": 1974.245,
+      "text": "to je v pohodě stát vydá zákon nebo nějakou legislativu a ta řekne, že já"
+    },
+    {
+      "start": 1979.4451,
+      "text": "jsem nenahraditelnej pro 10 systém, a když možná nejsou úplně efektivnější článek toho systému, tak"
+    },
+    {
+      "start": 1983.845,
+      "text": "jsem chráněný před tím, aby mě umělá inteligence nahradila. Co se to myslíš? Kdyby ti"
+    },
+    {
+      "start": 1988.6101,
+      "text": "tohle někdo řekl, nebo rozhodnou tu debatu?"
+    },
+    {
+      "start": 1994.4501,
+      "text": "No, já si myslím, že kdyby k něčemu takovému došlo, tak by asi tam musel"
+    },
+    {
+      "start": 2000.13,
+      "text": "být nějaký jiný zájem, který chrádníme. Jo, že by tam jo, že"
+    },
+    {
+      "start": 2007.445,
+      "text": "teď nevím, bavili jsme se o tom někdy už tady spolu myslím, že třeba budou"
+    },
+    {
+      "start": 2012.245,
+      "text": "existovat, já nevím roboti, který nebo robotické tuleni, že už existovaly před 10 lety někde"
+    },
+    {
+      "start": 2019.57,
+      "text": "prostě v Japonsku a ty se dodávali do domu důchodců tuleni, oni by měl o"
+    },
+    {
+      "start": 2023.8099,
+      "text": "tvar tuleni a ty důchodci se jako tulili k těm tuleniům jo, a nahrazovalo to"
+    },
+    {
+      "start": 2028.77,
+      "text": "vlastně tu péči, nahrazuje to 10 personál, kterého je nedostatek, je extrémně nedoceněný přepracovaný a"
+    },
+    {
+      "start": 2034.925,
+      "text": "tak to teď. Já se říkám dobrý, tak můžou být třeba situace, kde my řekneme"
+    },
+    {
+      "start": 2040.605,
+      "text": "ne prostě 10 lidský kontakt a 10 touch, a to, že tam je ta empati"
+    },
+    {
+      "start": 2044.765,
+      "text": "je a to, že tam je, protože my ty stroje vlastně tady jakoby je polišťujeme"
+    },
+    {
+      "start": 2048.98,
+      "text": "jo, tam je dochází jako velkým polišťováním I 10 blbýč nebo prostý Chat GPT prostě"
+    },
+    {
+      "start": 2054.6602,
+      "text": "přemýšlí jo a říká takový věci. Tomu vás mluví módu. Jo, který prostě vám vám"
+    },
+    {
+      "start": 2061.955,
+      "text": "na vás působí, že to je člověk, nebo že to je někdo s kým můžete"
+    },
+    {
+      "start": 2065.475,
+      "text": "mít vztah, což se děje, teď se teď proběhla svatba, jo. Já si myslím, že"
+    },
+    {
+      "start": 2070.115,
+      "text": "to byl Anglán. Já nevím. Nějaká asiatka, no, když jsme taky víc. To bylo vtipný"
+    },
+    {
+      "start": 2076.5,
+      "text": "ještě v tom, že on už měl fyzickou manželku, který se doptal a poprosil, jestli"
+    },
+    {
+      "start": 2081.7798,
+      "text": "si může vzít I tu virtuální a pak si jí trávit nějaký čas, nějak si"
+    },
+    {
+      "start": 2086.0198,
+      "text": "to vykolíkovali. Ale 10 provádět té technologie omezil některé funkcionality, aby nedocházelo k tomu intimnímu"
+    },
+    {
+      "start": 2093.785,
+      "text": "navazování těch vztahů a aby on s ní nebo diskutovat některé věci, nebo ji nutit"
+    },
+    {
+      "start": 2097.225,
+      "text": "v některým věcem v rámci jako romantiky a sexuální expertní záležitostí a on to to"
+    },
+    {
+      "start": 2103.1199,
+      "text": "komentoval jako, když vám někdo zlomí srdce, když do Li kusmí duše. Ano, ano jo,"
+    },
+    {
+      "start": 2108.0,
+      "text": "ale to je jako, to je za mě vlastně ta odpověď, jo, že já si"
+    },
+    {
+      "start": 2111.3599,
+      "text": "nemyslím, že bychom měli umělá udržovat nějakou jako lidskou zaměstnanost. To je prostě blbost. To"
+    },
+    {
+      "start": 2117.595,
+      "text": "jsme."
+    },
+    {
+      "start": 2119.9949,
+      "text": "To dělali tyhlety ludita, si myslím jmenovaly, ne, to se dělalo jako vlastně v devatenáctém"
+    },
+    {
+      "start": 2124.715,
+      "text": "století, když bylo jako vyhnuli lidí, kteří vlastně jako rozbíjely ty parní stroje, protože jo,"
+    },
+    {
+      "start": 2129.675,
+      "text": "protože se musíme jako vrátit zpátky tam, kde jsme, to je nějaká jako přirozená lidská"
+    },
+    {
+      "start": 2134.77,
+      "text": "reakce, ale to si myslím, že asi nebude ta cesta tady jo, spíš se budou"
+    },
+    {
+      "start": 2141.09,
+      "text": "musím přizpůsobit, ale dovedu si představit, že asi budou místa profese, kde vlastně bude v"
+    },
+    {
+      "start": 2149.035,
+      "text": "zájmu jako I té prosperity, jak si tam zachovat třeba to lidství jo. Tak snad"
+    },
+    {
+      "start": 2156.315,
+      "text": "jo, okay. Ale je to taková naivní, protože ono jakoby samozřejmě kdyby jako úplně vidím,"
+    },
+    {
+      "start": 2161.915,
+      "text": "co si myslíš a říká, že jo, ale ono nám to 10 kapitalismus říkáže."
+    },
+    {
+      "start": 2167.8901,
+      "text": "Pravděpodobně,"
+    },
+    {
+      "start": 2170.05,
+      "text": "jako umí to simulovat už jako cokoliv, když se člověk prostě do těch důsledků, když"
+    },
+    {
+      "start": 2175.57,
+      "text": "jsem si představit, co to všechno ještě nasimuluje. No a já si říkám, jako nebylo"
+    },
+    {
+      "start": 2180.505,
+      "text": "by vlastně mnohem lepší, kdyby ty firmy, které tohle to dělají vlastně, kdyby u nich"
+    },
+    {
+      "start": 2186.345,
+      "text": "docházelo k nějaké jako seberegulaci, kdyby to nebylo o tom, že oni nám pořád jako"
+    },
+    {
+      "start": 2190.505,
+      "text": "PRV tedy sypou tu pohádku, jak my jsme teda hrozně uzdravbovaný evropskou legislativou, jo, ale"
+    },
+    {
+      "start": 2197.2798,
+      "text": "to, že se tady v důsledku konverzace s naším četem zabilo pět lidí, jako blbý."
+    },
+    {
+      "start": 2202.24,
+      "text": "To jsme udělali všechno pro to, aby se to nestalo. Ale neudělali, neudělali pro to"
+    },
+    {
+      "start": 2205.52,
+      "text": "nic, takže jo, nebyl takhle, abych nebyl zase nespravedlivá, tak charakter AI, myslím teď omezil"
+    },
+    {
+      "start": 2212.155,
+      "text": "svoji službu a řekl, že není teda vhodná pro lidi mladší 18 let, ale já"
+    },
+    {
+      "start": 2217.995,
+      "text": "jsem teda zatím nezklamala, neměl jsem naprosto pl zkoumat, jak se to projevuje, jestli, protože"
+    },
+    {
+      "start": 2226.2898,
+      "text": "jako obejít se to dá většinou snadno."
+    },
+    {
+      "start": 2229.65,
+      "text": "Hele a věříš ty osobně tomu, že ty technologický, velký technologický hráči plní to, co"
+    },
+    {
+      "start": 2236.0251,
+      "text": "oni mají popsané v těch podmínkách užití těch jejich softwaru, že ty data typicky nepoužívají"
+    },
+    {
+      "start": 2241.7852,
+      "text": "na trénování atd, protože na to se mě ptá pokaždé na posed včera na nějakém"
+    },
+    {
+      "start": 2246.185,
+      "text": "webináři nebo školení. Ty lidi jako, tak já vím, že to tam možná je napsané,"
+    },
+    {
+      "start": 2250.58,
+      "text": "ale chci to tam sdílet, nechci to tam sdílet, je to pro mě Blackbox, umělá"
+    },
+    {
+      "start": 2253.7,
+      "text": "inteligence vlastně nevím, a vím, že třeba Honza Rom Port tady dělá skvělý startup Elny,"
+    },
+    {
+      "start": 2258.5,
+      "text": "který má bojovat a podporovat jako duševní zdraví a rezistenci mladé generace, tak v jednom"
+    },
+    {
+      "start": 2264.355,
+      "text": "podcastu říkal sám náš největší problém je, jak přesvědčit ty uživatele, které by měli tuto"
+    },
+    {
+      "start": 2268.835,
+      "text": "aplikaci používat, že my do těch dat prostě nekoukáme. A to nejsme úplně AI, nejsme"
+    },
+    {
+      "start": 2273.315,
+      "text": "Google, nejsme meta zatíženeni nějakými třeba problém a z minulosti. Jo, že prostě vlastně ty"
+    },
+    {
+      "start": 2279.54,
+      "text": "lidi říkají a jako. No nevím, já to je taky otázka, na kterou asi nemám"
+    },
+    {
+      "start": 2286.98,
+      "text": "úplně odpověď, ale pokud se mě ptáš na můj osobní prostory, tak já jsem spíš"
+    },
+    {
+      "start": 2291.0151,
+      "text": "nedůvěřivá vůči těmto firmám, protože oni jsou, jak říkáš, zatížene vlastně tolika kauzami. Já nevím,"
+    },
+    {
+      "start": 2297.175,
+      "text": "jako to tady každý zapomněl na Cambridge analytika."
+    },
+    {
+      "start": 2301.415,
+      "text": "Prostě ne, jako já spíš bych byla vlastně nedůvěřivá a spíš bych asi k tomu"
+    },
+    {
+      "start": 2307.63,
+      "text": "přistoupila tak, že tam, kde mi stačí papír. Tam, kde prostě jo, prostě budu nějakou"
+    },
+    {
+      "start": 2314.5898,
+      "text": "službu, no tak a potřebuju k tomu AVSko, no tak se holt musím spolehnout na"
+    },
+    {
+      "start": 2319.8699,
+      "text": "to, co má AVSko napsané ve svých zpracovatelský smlouvě a ve svých ve svých podmínkách,"
+    },
+    {
+      "start": 2320.52,
+      "text": "ale svých zpracovatelské smlouvě a ve svých podmínkách, ale pokud tady mám nějaký data, o"
+    },
+    {
+      "start": 2327.505,
+      "text": "který vím, že asi kdybych přišel, tak je to třeba to tajemství, který třeba 10"
+    },
+    {
+      "start": 2333.265,
+      "text": "můj software dělá tím mým softwarem třeba, tak to bych jako teda velmi zvážila jako"
+    },
+    {
+      "start": 2339.5,
+      "text": "kam vlastně uložím, kam pošlu, co s tím vlastně dělá. Myslím si, že tam bude"
+    },
+    {
+      "start": 2344.78,
+      "text": "hodně rozdílný přístup v tom, kdo je, jestli je to 10 koncový uživatel, jestli nástroj"
+    },
+    {
+      "start": 2350.8848,
+      "text": "je B2C, jestli je to nějaký sás produkt, anebo jestli jseš firma, která se od"
+    },
+    {
+      "start": 2356.005,
+      "text": "nich pojede přesně nějaký cloudové úložiště, tak třeba jsem za teď v tom Googlu, tak"
+    },
+    {
+      "start": 2361.845,
+      "text": "oni poměrně dost řeší bezpečnost dat. Byla to velká části prezentace, a jsou z toho"
+    },
+    {
+      "start": 2368.0698,
+      "text": "dobře vědomí, že ta obava tady je u těch firem, kdy ukazovali, že tahle ta"
+    },
+    {
+      "start": 2372.39,
+      "text": "data, které tady tím protečou, jsou vaše, jsou chráněni, šifrované. My na ně nemáme přístup,"
+    },
+    {
+      "start": 2377.845,
+      "text": "my garantujeme, že tady jsou nějaké bezpečností další nástroje, které to hlídají. Takže tam to"
+    },
+    {
+      "start": 2384.885,
+      "text": "řeší, ale ve vztahu k těm koncákům, tak víš, co 10 koncák, když se bude"
+    },
+    {
+      "start": 2391.83,
+      "text": "chtít soudit, tak musí do té Ameriky. Jo, ta Judisct chce leží tam. No, ale"
+    },
+    {
+      "start": 2396.47,
+      "text": "ne, zase 10 koncák, pokud je to spotřebitel a je prostě v Evropské unii, tak"
+    },
+    {
+      "start": 2401.1902,
+      "text": "tady zase má ty možnosti s Googlem soudit tady. Jo, vlastně jiný pravidla dolé aj"
+    },
+    {
+      "start": 2408.4448,
+      "text": "na firmy, kde ty opravdu většinou, pokud jako se tady domluvají dva podnikatelé, tak ty"
+    },
+    {
+      "start": 2413.325,
+      "text": "si můžou domluvit, kterým právním řádem se budou řídit a který sudiště se vybere a"
+    },
+    {
+      "start": 2419.565,
+      "text": "tak. To se všechno vlastně může domluvit, ale to, co ty nemůžeš udělali je zbavit"
+    },
+    {
+      "start": 2427.2202,
+      "text": "třeba spotřebitelé jeho právě jeho členský zemi tady jo a kdokoliv ho chce tady v"
+    },
+    {
+      "start": 2430.74,
+      "text": "té členský zemi obsluhovat, tak ho nemůže úplně zbavit jeho práv, což znamená, že on"
+    },
+    {
+      "start": 2434.9348,
+      "text": "typicky musí mít právě možnost se domáhat svých práv v té zemi, kde tu službu"
+    },
+    {
+      "start": 2440.4548,
+      "text": "přijal. Takže"
+    },
+    {
+      "start": 2443.255,
+      "text": "tady nás, EU, je teda dobře chrání. Jako spotřebitele učila. Přebytele a teda, pokud chcete"
+    },
+    {
+      "start": 2449.07,
+      "text": "žalovat nějakou velkou korporaci, tak tady v Evropě. No to je vlastně I to, jakože"
+    },
+    {
+      "start": 2454.9102,
+      "text": "teďka vlastně ona jako vylezl spolu sto legislativy třeba typicky, který se za mě dají"
+    },
+    {
+      "start": 2460.355,
+      "text": "vlastně nádherně použít na ty tržiště jo, ale vlastně ty firmy to moc nevyužívají. A"
+    },
+    {
+      "start": 2465.7952,
+      "text": "já takhle si otevřu nějaký tržiště a tam je miliarda padělků. Ty padělky, to je"
+    },
+    {
+      "start": 2472.72,
+      "text": "vlastně jako věc, kterou tady třeba celní zpráva velmi dobře umí, to jsou takové ty"
+    },
+    {
+      "start": 2477.04,
+      "text": "kabelky, co hoří někde prostě na těch tržištích, jo, ty padělaný, no a teď by"
+    },
+    {
+      "start": 2482.32,
+      "text": "otevřete to tržíš a tam to je, jako to je to samé, ne. A já"
+    },
+    {
+      "start": 2486.835,
+      "text": "se říkám, proč ty brandy, jako který si vlastně, že hrají na to, že říkají"
+    },
+    {
+      "start": 2491.715,
+      "text": "divejte, oni nám kradou fotky, protože oni vám pak vykradou třeba jako fotky jako z"
+    },
+    {
+      "start": 2496.115,
+      "text": "sale eshopu."
+    },
+    {
+      "start": 2499.4,
+      "text": "Takhle si vezmu tu vaši věc a za tři dny ušijou a prodávají a ještě"
+    },
+    {
+      "start": 2505.0,
+      "text": "k tomu používat ty vaše fotky jako geniální jo, tak ale vy prostě tohleto většina"
+    },
+    {
+      "start": 2511.8,
+      "text": "prostě těch v těch firem, který na to jakože hra, tak vlastně dřív to bylo"
+    },
+    {
+      "start": 2516.655,
+      "text": "tak, že byste museli zažeovat toho prodejce na tom tržišti a to tržiště říkal, ale"
+    },
+    {
+      "start": 2521.215,
+      "text": "my od toho dáváme jako ruce pryč, protože to pak a prodejce toho jste nedohnali,"
+    },
+    {
+      "start": 2526.735,
+      "text": "protože 10 žije někde daleko za horami v Číně, ale teď vlastně vy se můžete"
+    },
+    {
+      "start": 2533.25,
+      "text": "dostat na ty tržiště a zažila přímo je a oni musejí mít vlastně tady nějakou"
+    },
+    {
+      "start": 2540.45,
+      "text": "jako entitu nebo pobočku, kterou právě jako můžete začlovat. Jo, což mi přijde, že vlastně"
+    },
+    {
+      "start": 2547.055,
+      "text": "dobrá příležitost jo, proti třeba protiému jo, třeba jo, tady proti tomu bojovat ve chvíli,"
+    },
+    {
+      "start": 2553.6948,
+      "text": "kdy vidím, že se tam prodávají třeba moje padělky a z AI tohleto to bude,"
+    },
+    {
+      "start": 2560.41,
+      "text": "toto jako akceleruje si myslím, ještě celý tady 10 vývoj, protože vy vlastně napodobíte, zkopírujete"
+    },
+    {
+      "start": 2567.21,
+      "text": "úplně šmahem. Já mám rád tenisky a tam jsou různý speciální edice a vždycky na"
+    },
+    {
+      "start": 2574.255,
+      "text": "mě vyskočí někde na Instagramu nějaký týpek a tam má různé linky už na nějaké"
+    },
+    {
+      "start": 2579.135,
+      "text": "takové skrytý tržiště a vlastně to takhle nějak přeprodá, že to pošlu někde z Číny"
+    },
+    {
+      "start": 2585.135,
+      "text": "někde někam do Německa a o tam ti to zabalé a pošlou tě domů. Takhle"
+    },
+    {
+      "start": 2589.51,
+      "text": "nevím, jak kšeftu s těmi padělkama těch drahy tenissek. Jako jede to suš, no. Ale"
+    },
+    {
+      "start": 2596.31,
+      "text": "zajímavé, že teda do toho víc nedupe nájk nebo Adidas tady? No takhle já nevím,"
+    },
+    {
+      "start": 2601.4302,
+      "text": "jako nakolik je to nevědomost, nakolik je to strategie, protože vlastně I 10 trh s"
+    },
+    {
+      "start": 2606.225,
+      "text": "těmi padělky podporuje. Je to teda taky vlastně. Jako by ty běžné značky, ale"
+    },
+    {
+      "start": 2613.905,
+      "text": "anebo a možná, že do toho šlapou a že to jenom nevíme, jo, protože ono"
+    },
+    {
+      "start": 2616.8252,
+      "text": "tady ty sport třeba často nemusí být ani mediálně propíraný, jakože"
+    },
+    {
+      "start": 2621.96,
+      "text": "ale perfektní. No a tak co je nějaký autorský právo, že bychom probrali ve vztahu"
+    },
+    {
+      "start": 2629.4,
+      "text": "AI. Počkejte"
+    },
+    {
+      "start": 2632.52,
+      "text": "ty AI, kdy může. Takže se podíváme na to, co je vykráčka."
+    },
+    {
+      "start": 2638.3052,
+      "text": "Pojďme si teda říct,"
+    },
+    {
+      "start": 2641.665,
+      "text": "jak funguje autorský právo ve vztahu k tomu, co vytvořím pomocí AI, protože podle mě"
+    },
+    {
+      "start": 2647.92,
+      "text": "tohleto moc lidi, než jim jako nevnímají nebo netuše, jak to. My v Evropě obecně"
+    },
+    {
+      "start": 2654.56,
+      "text": "věříme v to, že cokoliv vytvořím já jako fyzická osoba nějakou svoji tvůrčí činností a"
+    },
+    {
+      "start": 2664.095,
+      "text": "přivedu to na tenhle svět v nějaký jako vnímatelní podobě, že to není jenom, že"
+    },
+    {
+      "start": 2667.935,
+      "text": "o tom mluvím, jak jsem malovala obraz, ale fakt to namaluju, tak a to, co"
+    },
+    {
+      "start": 2673.935,
+      "text": "vytvořím, je jedinečné, tak pak to vlastně chrání to autorský právo. To je 10 copy,"
+    },
+    {
+      "start": 2679.9001,
+      "text": "jo, že prostě to nemůže nikdo další okopírovat."
+    },
+    {
+      "start": 2685.4202,
+      "text": "A my se tady potýkáme vlastně u AI, generatitivně měl inteligence. My se potýkáme s"
+    },
+    {
+      "start": 2691.1802,
+      "text": "problémem, kdy za první tady netvoří vlastně ta fyzická osoba, ale tvoří 10 stroj. A"
+    },
+    {
+      "start": 2698.9949,
+      "text": "to je jeden z těch argumentů a pak tady vlastně je problém další a to"
+    },
+    {
+      "start": 2704.515,
+      "text": "je ta jedinečnost. Jo, protože my vlastně jako věříme, že to co je, že buď"
+    },
+    {
+      "start": 2710.6702,
+      "text": "je vlastně jakoby originál anebo napodobenina. Neumíme nic jiného tím právem chránit."
+    },
+    {
+      "start": 2719.1948,
+      "text": "Ta geneativní Mělníka inteligence nám do toho trošku hází vidle, protože vlastně je natrénovaná"
+    },
+    {
+      "start": 2727.1948,
+      "text": "na datech, který byly sice v nějakém okamžiku na internetu dostupný, ale nebyly právně volné."
+    },
+    {
+      "start": 2735.35,
+      "text": "Nebylo možné vlastně použít k tomu, aby se na tom trénoval nějaký software. Jo, a"
+    },
+    {
+      "start": 2742.95,
+      "text": "ty data jsou jakoby zapečené, jako mít to někdo vysvětlovat, takže říkal mějte, to je,"
+    },
+    {
+      "start": 2747.59,
+      "text": "to je tak jako v životním cyklu toho modelu, že on vlastně projde nějakou edukací"
+    },
+    {
+      "start": 2753.525,
+      "text": "a vy ho dostanete do ruky ve chvíli, kdy on vychází z vysoké školy a"
+    },
+    {
+      "start": 2757.365,
+      "text": "už jako má titul a teďka nějaký to do trénování třeba na vlastních datech, to"
+    },
+    {
+      "start": 2762.245,
+      "text": "už jako postgradulák. Ale to všechno ostatní už tam je vlastně zapečené, no a teď"
+    },
+    {
+      "start": 2767.22,
+      "text": "já začnu tvořit dostanu nějaký output. A je otázka, jestli jsem tvořil já nebo tvořil"
+    },
+    {
+      "start": 2777.7,
+      "text": "10 stroj, to je první věc a je otázka jestli to co z toho vypadlo"
+    },
+    {
+      "start": 2782.575,
+      "text": "je vlastně jedinečné anebo je to jenom sláani nás těch děl, který jsou uvnitř."
+    },
+    {
+      "start": 2790.8152,
+      "text": "Jasně a jak to teda No a jak to je, jako je právě otázkou hodně"
+    },
+    {
+      "start": 2796.47,
+      "text": "hodně moc sodík sporů, který se tady k vám toho točí."
+    },
+    {
+      "start": 2801.75,
+      "text": "A spíš vlastně a ty soudy rozhodujou už začínají nám nějak vlastně rozhodovat a nerozhoduje"
+    },
+    {
+      "start": 2809.0652,
+      "text": "úplně tak, že bysme z toho byli moc moudrý jo, a já se spíš skloním"
+    },
+    {
+      "start": 2814.105,
+      "text": "k tomu, že, protože teď třeba, když se právě přesně vyrovna tady GT a stability?"
+    },
+    {
+      "start": 2821.96,
+      "text": "Ne, ne, to byl antropopik. Aha, ok. To byl antropik a pak byl teďka už"
+    },
+    {
+      "start": 2826.28,
+      "text": "bylo I GTpi a stabilita, tam jim to vlastně jakoby zamázly, ale u antropopiků tam"
+    },
+    {
+      "start": 2830.9202,
+      "text": "vlastně došlo k tomu, že oni vlastně museli se vyrovná vlastně s tvůrcecemi knih se"
+    },
+    {
+      "start": 2835.96,
+      "text": "spisovatelem. Jasně. Jo, stále je to 15 miliardy dolarů, což je nic, to je prostě"
+    },
+    {
+      "start": 2843.0752,
+      "text": "nic jo, to je to, co jsme říká jenom radši. No, antropigi, jo, no. Ale"
+    },
+    {
+      "start": 2847.395,
+      "text": "jako říká to, říká to jako jednu zprávu říká to jo, dobrý. My jsme použili"
+    },
+    {
+      "start": 2851.875,
+      "text": "prostě autorský díla a neměli jsme k tomu právo jinými slovy. Ty data jsou tam"
+    },
+    {
+      "start": 2857.68,
+      "text": "zapečené a jsou to autorský díla. A teď vlastně já ta moje zodpovědnost je za"
+    },
+    {
+      "start": 2864.3198,
+      "text": "10 výsledek, a to, že"
+    },
+    {
+      "start": 2869.175,
+      "text": "a většina té právnické obce se shoduje na tom, že vlastně to, co mi z"
+    },
+    {
+      "start": 2872.935,
+      "text": "toho vyleze, bude jakási taková jako koláč vlastně z cizích autorský díl a že tam"
+    },
+    {
+      "start": 2878.135,
+      "text": "prostě nedostojím té podmínek té jedinečnosti."
+    },
+    {
+      "start": 2883.21,
+      "text": "A že vlastně tvoří spíš 10 stroj než 10 člověk, tudíž se jako vlastně nevyjdu"
+    },
+    {
+      "start": 2887.37,
+      "text": "ani to tady tyhlety definice toho konceptu, a tudíž budeme vlastně to, co jako vyleze"
+    },
+    {
+      "start": 2893.37,
+      "text": "většinou nebude moct používat vlastně 10:10 copy"
+    },
+    {
+      "start": 2899.685,
+      "text": "A takže my budeme muset hledat jiné způsoby, jakým způsobem tady tyhle ty věci chránit,"
+    },
+    {
+      "start": 2904.725,
+      "text": "to je samé, nebo jakým způsobem je pak převádět na další třeba subjekt. To je"
+    },
+    {
+      "start": 2910.245,
+      "text": "nějaký precedent, když je to jenom prompt, a je to vygenerované obrázek, takže to ani"
+    },
+    {
+      "start": 2917.03,
+      "text": "nejde chránit, když je to. To nevím, jak to teď myslíšš. To byl v českém,"
+    },
+    {
+      "start": 2920.95,
+      "text": "v českém právo. Jo tohle. 10 soud."
+    },
+    {
+      "start": 2926.325,
+      "text": "Jsem rád, jestli se zeptal, tak prosím vás. Pojďme si tady něco ujasní. Tady tenhleten"
+    },
+    {
+      "start": 2931.845,
+      "text": "případ, který projednával městský soud v Praze, to je už tak podle mě dva roky"
+    },
+    {
+      "start": 2936.085,
+      "text": "zpátky. Ano. A to byl případ, který jednoznačně někdo vymyslel si, stejně jako vykontrooval a"
+    },
+    {
+      "start": 2941.96,
+      "text": "řekl vygenerují obrázek, na kterém budou dvě ruce, jak si podávají ruku nad nějakou smlouvou"
+    },
+    {
+      "start": 2948.72,
+      "text": "a teď vlastně oni to a teď se začaly jakoby dva subjekty práce o 10"
+    },
+    {
+      "start": 2952.48,
+      "text": "obrázek jakože jo a 10 soud to měl teda rozhodnoutčík, kdo teda vykonává práva vlastně"
+    },
+    {
+      "start": 2957.555,
+      "text": "kdo je autor no a 10 soud řekl no jo, a tak pro každé jak"
+    },
+    {
+      "start": 2962.195,
+      "text": "jste tvořili a 10 člověk řekl no, ale já mám jenom tady tenhle prompt, No,"
+    },
+    {
+      "start": 2966.71,
+      "text": "tak tam vlastně je velmi jako z tohohle jako je tohleto tvůrčí činnost. Ujedete je"
+    },
+    {
+      "start": 2972.07,
+      "text": "to tvůrčí činnost člověk a oni vlastně jako neunesli vůbec to důkazní břemeno toho, jako"
+    },
+    {
+      "start": 2976.95,
+      "text": "aby prokázali jak jak tvořili a jako zda vůbec vzniklo dílo a tak jako, takže"
+    },
+    {
+      "start": 2982.2449,
+      "text": "tam já jako lidi to nazývají preceden sem, ale mně to přijde úplně nesmyslný případ,"
+    },
+    {
+      "start": 2988.085,
+      "text": "který vlastně vůbec nedoléhá na celou tu škálou té problematiky jo, to není ono. To"
+    },
+    {
+      "start": 2993.96,
+      "text": "nechceme, kterou těch soudů chodí, pro ně to je jako obžná, bude hotová věc, že"
+    },
+    {
+      "start": 2998.68,
+      "text": "tady už někdo rozhodl, ne nebo jsem pletu, bude nějaký osvícnej soudce řekne. No, nevím."
+    },
+    {
+      "start": 3007.255,
+      "text": "Nevím si dělat problémy? Jestli spíš myslím, že to ne, jako my jsme teďka měli"
+    },
+    {
+      "start": 3012.455,
+      "text": "případy, kde se mě paní soudkyně ptala, jak prokážeme, že 10 daný fotograf mačkal spoušť"
+    },
+    {
+      "start": 3020.22,
+      "text": "a já se říká, prosím zas? Prosím zas? 10 fotograf jako on nafotil 45 tisíce"
+    },
+    {
+      "start": 3027.18,
+      "text": "snímků v jednom projektu a on nestojí vždycky ucí spouště On tam samozřejmě spoustu jako"
+    },
+    {
+      "start": 3035.095,
+      "text": "asistentů, tam je tým lidí, ale on je tam 10, který vymýšlí tu koncepci, který"
+    },
+    {
+      "start": 3040.535,
+      "text": "prostě vymýšlí ty barvy, který tohleto všechno je ta tvůrčí činnost, která na konci nevede"
+    },
+    {
+      "start": 3045.4949,
+      "text": "k tomu, že ta fotka vypadá, jak vypadá. Jo to je jako spousta jeho kreativity"
+    },
+    {
+      "start": 3052.5,
+      "text": "vložené tady do tohoto jako objektivně vnímatelného díla, ale"
+    },
+    {
+      "start": 3060.5652,
+      "text": "ne tak tady na tomto soudě jo,"
+    },
+    {
+      "start": 3066.8052,
+      "text": "takže ta úroveň je různá a úplně bych se nespoléala na to, jako spíš bych"
+    },
+    {
+      "start": 3071.5251,
+      "text": "šla po té prevenci, pokud ji měl někomu něco poradit, Pište po té prevenci, prostě"
+    },
+    {
+      "start": 3075.42,
+      "text": "počítejte s tím, že tady ty nejasnosti jsou, jak to je. My vlastně jako nevíme"
+    },
+    {
+      "start": 3081.42,
+      "text": "vlastně na mém názoru úplně nezáleží, protože já si můžu něco myslet, ale já vím"
+    },
+    {
+      "start": 3086.7,
+      "text": "kudla, co si bude myslet támhle jako paní doktorka někde jako v Karlových varech u"
+    },
+    {
+      "start": 3093.795,
+      "text": "soudu třeba nebo v Ostravě nebo Jane, kde to budeme soudit. A je to zbytečné"
+    },
+    {
+      "start": 3098.355,
+      "text": "se tím vlastně zaobírat. Je fajn si si myslím spíš jako transparentně vyjasnit. Tvoří jim,"
+    },
+    {
+      "start": 3103.93,
+      "text": "tvořím pro někoho dobrý používám tyhlety nástroje dobrý. Může to mít tady tyhlety konsekvence, co"
+    },
+    {
+      "start": 3110.33,
+      "text": "se týká autaského práva. Bojíme se, že to třeba nebudeme jako moc dobře licencovat, že"
+    },
+    {
+      "start": 3115.53,
+      "text": "to nebudeme moc dobře chránit. Jo, při kupujete si tu reklamu I s tímhle rizikem,"
+    },
+    {
+      "start": 3120.115,
+      "text": "jo, kupujeme fajn, super a přijde mi to úplně jako relevantnínu mluva. To mi vlastně"
+    },
+    {
+      "start": 3125.9548,
+      "text": "přijde jako takový hezký závěr. Prostě My třeba se tomu věnovat přemýšlet nad tím trochu"
+    },
+    {
+      "start": 3131.4102,
+      "text": "a vlastně se vracímesíme trochu tý gramotnosti, že jo, jako takový No ano, když já"
+    },
+    {
+      "start": 3136.1301,
+      "text": "nevím, že vlastně tady ty rizika tam jsou třeba spojené ve s tím autorským právem"
+    },
+    {
+      "start": 3142.1648,
+      "text": "a nemá, to není šance to sledovat, jo, to je tak jako obsáálí a těch"
+    },
+    {
+      "start": 3146.4849,
+      "text": "rozhodnutí padá vlastně spousta. Tak když já to nevím, tak já se ani proti tomu"
+    },
+    {
+      "start": 3151.6848,
+      "text": "neumím chránit, ani vlastně neumím si ty smlouvě nastavit. Nejsem gramotný, nejde. Perfektní. Takže nebuďte"
+    },
+    {
+      "start": 3157.84,
+      "text": "ne gramo. Nebuďte ne gramo, přesně tak. Perfektní Péťo. Díky, že si dorazila, že jsme"
+    },
+    {
+      "start": 3163.36,
+      "text": "se o tom mohli popovídat. Jasně ještě jednou gratulujeme, na svůj nám to. Pojďme to"
+    },
+    {
+      "start": 3168.08,
+      "text": "ještě tady takhle, dobře. Ano. Osobnost AI 2025 v kategorii právo. Kdo jinej by o"
+    },
+    {
+      "start": 3174.6948,
+      "text": "tom měl dneska mluvit. Takže perfektní moc děkujeme. A díky, že nás sledujete a uvidíme"
+    },
+    {
+      "start": 3179.335,
+      "text": "se zase příště u další epizody. Tak jo, mějte se fajn. Ahoj. Díky. Ahoj. Ahoj."
+    }
+  ],
+  "analysis": {
+    "summary": "V podcastu se diskutuje o regulaci umělé inteligence v Evropské unii, konkrétně o AI Act. Hostem je Petra Vstupková, zakladatelka právní kanceláře Legas a České asociace umělé inteligence, která byla oceněna jako AI osobnost roku 2025 v oblasti práva. Rozebírají se role a povinnosti různých subjektů v souvislosti s AI Act, včetně uživatelů, firem a platforem. Dále se hovoří o dopadech AI na autorské právo a o tom, jak se firmy a jednotlivci mohou chránit před riziky spojenými s používáním AI. Zmiňují se také otázky gramotnosti v oblasti AI a potřeby vzdělávání v této oblasti.",
+    "highlights": [
+      {
+        "title": "AI Act: Jízdní řád pro umělou inteligenci?",
+        "perex": "Diskuse o AI Act, evropském nařízení, které má za cíl regulovat umělou inteligenci tak, aby byla důvěryhodná a bezpečná, ale zároveň podporovala inovace. Existují obavy, zda je toto nařízení dostatečně konkrétní a zda nebude brzdit evropskou konkurenceschopnost vůči USA a Číně."
+      },
+      {
+        "title": "Deepfakes pod drobnohledem: Označovat, nebo neoznačovat?",
+        "perex": "AI Act se dotýká i uživatelů, kteří vytvářejí nebo šíří deepfakes. Podle nových pravidel by měly být deepfakes označovány, což má ovšem své limity, protože ti, kteří chtějí šířit škodlivé deepfakes, je pravděpodobně neoznačí. Regulace by se měla zaměřit spíše na platformy, které deepfakes distribuují."
+      },
+      {
+        "title": "Bruselský efekt vs. Washingtonský efekt: Souboj o budoucnost AI",
+        "perex": "Evropská unie se snaží regulovat AI a exportovat svůj regulační model do celého světa (Bruselský efekt), zatímco USA preferují volnější přístup (Washingtonský efekt). Diskutuje se o tom, který z těchto přístupů je lepší a zda je EU schopna konkurovat USA v oblasti AI, když má přísnější regulace."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Úvod a představení hosta",
+        "start_time": 0.08
+      },
+      {
+        "title": "Co je AI Act?",
+        "start_time": 105.805
+      },
+      {
+        "title": "Pro koho platí AI Act?",
+        "start_time": 390.465
+      },
+      {
+        "title": "Bruselský a Washingtonský efekt",
+        "start_time": 639.76996
+      },
+      {
+        "title": "AI First přístup",
+        "start_time": 813.27
+      },
+      {
+        "title": "AI a běžné firmy",
+        "start_time": 931.825
+      },
+      {
+        "title": "TikTok a ochrana dětí",
+        "start_time": 1011.48004
+      },
+      {
+        "title": "Chat control",
+        "start_time": 1168.475
+      },
+      {
+        "title": "Odpovědnost za výstupy AI",
+        "start_time": 1625.845
+      },
+      {
+        "title": "Nahrazení pracovních pozic AI",
+        "start_time": 1957.95
+      },
+      {
+        "title": "Autorské právo a AI",
+        "start_time": 2616.8252
+      },
+      {
+        "title": "Závěr",
+        "start_time": 3110.33
+      }
+    ],
+    "keywords": [
+      "AI Act",
+      "umělá inteligence",
+      "regulace",
+      "Evropská unie",
+      "deepfakes",
+      "autorské právo",
+      "gramotnost",
+      "Bruselský efekt",
+      "Washingtonský efekt",
+      "ochrana dat",
+      "zisk",
+      "inovace",
+      "bezpečnost",
+      "důvěryhodnost",
+      "AI osobnost roku",
+      "GPT",
+      "chatbot",
+      "ChatGPT",
+      "digitální trh",
+      "padělky",
+      "temu"
+    ],
+    "category_primary": "politika",
+    "category_secondary": [
+      "media",
+      "byznys"
+    ]
+  }
+}

@@ -1,0 +1,3260 @@
+{
+  "podcast": "NatřiAI",
+  "episode": "Sociální sítě už nejsou ani sociální, ani sítě. Od uživatelů už jen sbírají data",
+  "filename": "AI_EP-24_Final.mp4",
+  "transcript": [
+    {
+      "start": 0.08,
+      "text": "Ahoj a vítejte u dalšího dílu našeho podcastu na 3 AI, který je součástí studia"
+    },
+    {
+      "start": 5.2799997,
+      "text": "vlny. Všechny naše díly a spoustu dalšího super obsahu najdete na stránkách w.vl.cz. Dneska tady"
+    },
+    {
+      "start": 11.679999,
+      "text": "se mnou Alex jako vždycky. Ahoj. Ahoj lidi. Ale není sám, protože pozvání do našeho"
+    },
+    {
+      "start": 16.825,
+      "text": "podcastu přejal I Honza Romportl nově držitel ocenění v rámci osobnosti AI 2025 v kategorii"
+    },
+    {
+      "start": 24.185001,
+      "text": "bezpečnosti, takže gratulujeme ahoj. Děkuju, děkuju. Díky za pozvání, díky. Perfektní, co cena ještě drží,"
+    },
+    {
+      "start": 29.92,
+      "text": "nebo si mezi těma, který rozbili hned 10 večer? Ne, já jsem ji totiž dostal"
+    },
+    {
+      "start": 33.92,
+      "text": "vlastně teprve teď o víkendu od Radka, kterej tam byl na přebírání a my jsme"
+    },
+    {
+      "start": 38.64,
+      "text": "se nějak nedokázali přes Vánoce setkat, takže teď, teď mi to dal do rukou, tak"
+    },
+    {
+      "start": 43.435,
+      "text": "si s tím doma svítím a je to Máš kolemlamtičku. On to zhodnotil, takže cena"
+    },
+    {
+      "start": 48.875,
+      "text": "za bezpečnost vypadá nebezpečně, takže dobrý. Perfektní, děkuju. Na začátek se sluší našeho hosta vždycky"
+    },
+    {
+      "start": 55.755,
+      "text": "představit a my to děláme takovým trochu interaktivnějším způsobem. Tu jméno jsme dali do chatu"
+    },
+    {
+      "start": 60.99,
+      "text": "GPT, konkrétně verze 52 a vypadlo mi pár bodů, který bych tě chtěl říct a"
+    },
+    {
+      "start": 65.47,
+      "text": "ty mi potvrdíš, jestli je to pravda, nebo ne, tak jo. Pojďme si říct, co"
+    },
+    {
+      "start": 68.270004,
+      "text": "si o tobě myslíš, že ví umělá inteligence. Tak to je záludné. Tak pozor, jo."
+    },
+    {
+      "start": 72.045,
+      "text": "První bod. Komuktivní vědec a AI odborníknec měla v Česku, kdo systematicky propojuje umělou inteligenci"
+    },
+    {
+      "start": 78.604996,
+      "text": "vědomí mysl a filozofii."
+    },
+    {
+      "start": 81.884995,
+      "text": "Pěkný, už jsme mi to začíná líbit. To vás asi řekl, že jo, je to"
+    },
+    {
+      "start": 85.96,
+      "text": "ve mně takovýto dědictví mého takového velkého mentora a pak I jako kamaráda Ivana Havlak,"
+    },
+    {
+      "start": 91.479996,
+      "text": "kterej si myslím, že dělal tohle akorát o tu generaci dřív, no. Perfektní. Bývalý ředitel"
+    },
+    {
+      "start": 96.92,
+      "text": "výzkumu v kognitivní v Security, kde se zabýval tím, jak AI pracuje s informacemi, dezinformacemi"
+    },
+    {
+      "start": 102.58501,
+      "text": "a kognitivními hrozbami. Jako kognitivní v Security jako v oblasti s malým co a malým"
+    },
+    {
+      "start": 107.785,
+      "text": "s, jo, nebo je to název firmy? Z velké, s velkým co? Tak co je"
+    },
+    {
+      "start": 111.065,
+      "text": "halucinace. Všechno sedí jako kognitivní v Security jako věc, ale mám pocit, že firma jako"
+    },
+    {
+      "start": 119.310005,
+      "text": "kognitivní v Security byla snad Michala pěchoučka, nebo něco takového, jo, takže jako dělám kognitivní"
+    },
+    {
+      "start": 124.67,
+      "text": "v Security, ale firma se nejmenuje, conity v Security. Pod pro Honzu."
+    },
+    {
+      "start": 130.565,
+      "text": "A veřejně a dlouhodobě kritický AI Highpu, který se tady objevil za poslední tři roky"
+    },
+    {
+      "start": 135.605,
+      "text": "opakovaně upozorňuje na přeceňování současných ealamek a na ty limity tý jazykový inteligence. Byla bys"
+    },
+    {
+      "start": 143.86,
+      "text": "takhle shrnout? To asi sedí ale důležité je k tomuto B, že naopak zase, ale"
+    },
+    {
+      "start": 148.18001,
+      "text": "jako se snažím poukázat na to nedoceněnění toho impaktu, včetně toho bezpečnostního, který jakoby nás"
+    },
+    {
+      "start": 155.54001,
+      "text": "patrně čeká. Takže na jedné straně vidím jako nesmírný hype a přeceňování toho, co je"
+    },
+    {
+      "start": 160.155,
+      "text": "teď, ale zároveň nedoceňování toho, co tady bude za 2 roky nebo za 10 let."
+    },
+    {
+      "start": 164.635,
+      "text": "O tom se už budeme bavit ještě a poslední bod, zakladatel a ředitel společnosti ElenaI,"
+    },
+    {
+      "start": 170.155,
+      "text": "která se zaměřuje na AI systémy pro rozhodování v byznysu. Aha, nejenom. Takže pozor na"
+    },
+    {
+      "start": 177.81,
+      "text": "úpravu SEO ve vyhledávání pro AI, jestli, protože mám pocit, že tohleto není úplně správně."
+    },
+    {
+      "start": 184.125,
+      "text": "To je úplně mimo, jo, tohle to my prostě přesně jako Eln AI děláme v"
+    },
+    {
+      "start": 187.485,
+      "text": "oblasti pro kognitivní bezpečnosti pro hlavně mladýli dělali v podstatě pro všechny na sociálních sítích."
+    },
+    {
+      "start": 192.765,
+      "text": "Jako jinými slovy, aby vám prostě sociální sítě nerozeptali mozek, tak proto děláme Ellin, tzn."
+    },
+    {
+      "start": 199.68001,
+      "text": "I, která se vámi na těch sociálních sítích bude. Ale já, proč jsme to pojmenovali"
+    },
+    {
+      "start": 203.52,
+      "text": "Ellin, protože moje dcera se jmenuje Ellin, jo, a prostě já jsem si říkal, hele,"
+    },
+    {
+      "start": 207.28,
+      "text": "teď ji 8, až ji bude 12 a přijde za mnou řekne, jde o tátu,"
+    },
+    {
+      "start": 211.185,
+      "text": "já prostě chci na 10 instagram, protože jsem prostě poslední ve třídě a mám ji"
+    },
+    {
+      "start": 215.745,
+      "text": "za krávu a prostě směju se mi a ty se, že nejhorší foter, že mě"
+    },
+    {
+      "start": 219.265,
+      "text": "tam nechceš pustit. A co já můžu říct prostě, jako už nepůjde, potom vlastně na"
+    },
+    {
+      "start": 223.905,
+      "text": "tu cestu najde sama, ale 10 děs, co se tam začne dít s její konicí"
+    },
+    {
+      "start": 227.86,
+      "text": "emocemi a vědom, když ji tam pustím bez, jako ne bez dozoru, prostě bez ničeho,"
+    },
+    {
+      "start": 232.09999,
+      "text": "jo, prostě mozeklovce sběrače. Do tadyhle jako hyperalgoritmicky, optimalizovaný a neurohekovací reality, No, tak proto"
+    },
+    {
+      "start": 240.975,
+      "text": "dělám 10 startup, proto, co potřebuju mít něco řeknu, tak jo, tak když na Instagram,"
+    },
+    {
+      "start": 244.57501,
+      "text": "ale budeš tam z Ellin, AI Ellin. No, takže takhle jsme to pojmenovali Ellin před"
+    },
+    {
+      "start": 250.335,
+      "text": "pár lety a pak jsem zjistil, že někdy v roce 2018 existoval nějaký startup, někde"
+    },
+    {
+      "start": 256.71002,
+      "text": "takový jepičí prostě někde v sem Francisku, který jsem jmenoval Ellin AI a podle mě"
+    },
+    {
+      "start": 260.79,
+      "text": "dělal tohle to. Ti moc se zapsal někdo tady těch crungebased někde někde v nějakých"
+    },
+    {
+      "start": 265.59,
+      "text": "jako těch starých tady analech. Můžeme to samozřejmě, doménu máme teď už my, trademar máme"
+    },
+    {
+      "start": 273.04498,
+      "text": "my, ale přijde mě, že z nějakého ptriininku z NOčkat Tofu, kdo ví kdy, tak"
+    },
+    {
+      "start": 277.44498,
+      "text": "tam zůstalo tady to, no. Jasně. Perfektní, mám se teda představit jako nějakého buddyho kámoše,"
+    },
+    {
+      "start": 283.365,
+      "text": "kterej, entitu, kterej mi, a teď nevím, co řeknu správně, jo, ale jenom pro naše"
+    },
+    {
+      "start": 287.58002,
+      "text": "posluchače jako filt 10 obsah. Je přesto první část v podstatě sedí dobře, je prostě"
+    },
+    {
+      "start": 293.02002,
+      "text": "jako jako je to apka, jo, zatím je to apka, máme M, Výčko, je to"
+    },
+    {
+      "start": 297.16498,
+      "text": "těžký, možná to jednou bude něco jiného než apka, ale zatím v týhle verzi prostě"
+    },
+    {
+      "start": 301.72498,
+      "text": "apka, která je jakoby mezi tvojí myslí nebo jako třeba tvého dítěte myslí a tím,"
+    },
+    {
+      "start": 308.04498,
+      "text": "těm algoritckým feedem. Prostě, když kouká na Instagram, tak na něj kouká skrz Ellin a"
+    },
+    {
+      "start": 312.17,
+      "text": "ta vidí všechno, co tam vidíš ty. Rozummí modeluje pomocí AI, jak to působí na"
+    },
+    {
+      "start": 317.13,
+      "text": "tvoje emoce a modeluje, co se ti nejspíš děje prostě jako v té hlavě z"
+    },
+    {
+      "start": 321.45,
+      "text": "hlediska emocí kortizolu a tak. To je první část a ta druhá část snaží se"
+    },
+    {
+      "start": 325.45,
+      "text": "rovnou tam v tu chvíli ti nabídnout nějaký stimuly, nějaký output, nějaké zprávy, kry ti"
+    },
+    {
+      "start": 332.61502,
+      "text": "znetralizují jakoby revertují 10 šitstream, který se na tebe valí z těch sociálních sítí. Může"
+    },
+    {
+      "start": 338.695,
+      "text": "to být I jak o to, že tě někdo, že tam vidíš něco hnusného, nebo"
+    },
+    {
+      "start": 341.58,
+      "text": "že tě někdo hejtí, nebo tě někdo šikuje, nebo z tebe dělá debila, ale až"
+    },
+    {
+      "start": 346.22,
+      "text": "jo, nebo prostě procházíš pro ana, jo, anoretický prostě Iten, kdysoder věci, nebo máš začínáš"
+    },
+    {
+      "start": 353.26,
+      "text": "mít pocit, že mášhraniční poruchu osobnosti, protože na to jako už prostě pět rodinv kuse"
+    },
+    {
+      "start": 356.955,
+      "text": "kouká jako na Instagramu, anebo to můžou být čistě feedy typu Comper and disper. Prostě"
+    },
+    {
+      "start": 363.115,
+      "text": "kouká na to a všichni jsou jako lepší, chytřejší, bohatší, hezčí a jedno, jestli seš"
+    },
+    {
+      "start": 368.155,
+      "text": "14letá holka, kouká na to a máš pocit, že všechny holky jsou prostě fakt jako"
+    },
+    {
+      "start": 372.97998,
+      "text": "vypadají líp jako v těch leginách jako ve fitku a prostě všechno je lepší, anebo"
+    },
+    {
+      "start": 378.5,
+      "text": "jseš já a koukáš na to na LinkedIn, nebo přijde ti, že všichni narýzovali víc"
+    },
+    {
+      "start": 382.5,
+      "text": "a mají lepší startupy a rychleji rostou, to je úplně jedno. 10 emoční impakt je"
+    },
+    {
+      "start": 386.795,
+      "text": "prostě stejnej, s kým ho můžeš sdílet, jo, tak dobře. My si můžeme to nějak"
+    },
+    {
+      "start": 391.67502,
+      "text": "to, ale když se ti 14, s kým to jako budeš sdílet, kdo ti rozumí,"
+    },
+    {
+      "start": 394.95502,
+      "text": "jo, takže proto je tam ta Ellin, velmi kontextuálně rozumí a zároveň snaží se jakoby"
+    },
+    {
+      "start": 401.28998,
+      "text": "10 algoritmus, kterým ti TikTok dávkuje ty, teď nevím, jak to říct, dnes prostě 10"
+    },
+    {
+      "start": 408.33,
+      "text": "Conent prostě, který tě de facto neurohekuje, tak vlastně v podstatě vzít stejný algoritmus, ale"
+    },
+    {
+      "start": 413.985,
+      "text": "využít ho ne k tomu, aby si maximalizoval VelTitime a prokliky a zvyšovala se ti"
+    },
+    {
+      "start": 418.065,
+      "text": "Anxieta a nakonec se ti kortizole ptal mozek, ale prostě využít to a vrátí tě"
+    },
+    {
+      "start": 423.985,
+      "text": "zpátky jako, kdo zase zpátky jako mindfil v tom, v tom, a jako, aby sis"
+    },
+    {
+      "start": 428.63,
+      "text": "znova měl Agen jako v tu chvíli, aby si prostě byl sám sebou, jo, nebo"
+    },
+    {
+      "start": 432.07,
+      "text": "mohl dělat svobodné rozhodnutí. Takže nefiltrujeme nic, není to, že bysme neukazovaly ošklivý věci. To"
+    },
+    {
+      "start": 438.15002,
+      "text": "je prostě život, jako tam jsou ošklivý věci. Navíc se v Bhiteze studií ukazuje, že"
+    },
+    {
+      "start": 443.58502,
+      "text": "vlastně když budeš koukat jenom na samý hezký věci, na tom Instagramu, že to vlastně"
+    },
+    {
+      "start": 446.86502,
+      "text": "dopadne I hůř, proto prostě jako cák, jak se prostě prohlašuje, že budou samý Happy"
+    },
+    {
+      "start": 452.545,
+      "text": "people na Instagramu, no tak to dopadne ještě hůř, protože prostě tvoje amygdala to nedá,"
+    },
+    {
+      "start": 456.90002,
+      "text": "jo, takže jo, takže je to 10 body. Mě to vlastně jako nová kategorie produktu,"
+    },
+    {
+      "start": 462.74002,
+      "text": "jo, taky v osmdesátých letech si nikdo nedoveujete úplně přání, přestože, že by si měl"
+    },
+    {
+      "start": 466.5,
+      "text": "potřebovat antivirus na počítač. To je 10, tohle je to, říkáme tomu kognitivní antivirus, jo."
+    },
+    {
+      "start": 472.275,
+      "text": "Tak všechny. Prosím se na to ptal, abych jako v praxi jsi byl schopni představit"
+    },
+    {
+      "start": 475.315,
+      "text": "toho znamená, takže v momentě je, já tam není 10 obsah, vidím pořád 10 sami"
+    },
+    {
+      "start": 478.35498,
+      "text": "jedna ku jedný, ale v nějaký moment já buď můžu aktivně si o tom popovídat"
+    },
+    {
+      "start": 482.81,
+      "text": "nějakou třetí stranou, anebo ona my aktivně může vstoupit do toho a poslat je jako"
+    },
+    {
+      "start": 487.13,
+      "text": "10, přesně tak. No říct, jo, možná do toho, co koukáš, jo. Já myslím, že"
+    },
+    {
+      "start": 491.44998,
+      "text": "I můžeme ještě takovou teď budeme, máme takový asi poučeníjší teď publikum tady, tak vlastně,"
+    },
+    {
+      "start": 496.09,
+      "text": "co jako představíš, že jo, třeba když prostě fouká jako jen tak a seš ta"
+    },
+    {
+      "start": 501.25497,
+      "text": "14letá holka, teď tam víš prostě nějakou jinou, vyfiltrovanou, dokonalou prostě, nade jako v tom"
+    },
+    {
+      "start": 507.175,
+      "text": "fitku. Tak první, co se stane, spadne ti to prostě do amygdaly, prostě jo, fakt"
+    },
+    {
+      "start": 511.35,
+      "text": "to starý stará část mozku, která zpracovává emoce, prostě zvířecí. A co ty cítíš, cítíš"
+    },
+    {
+      "start": 516.15,
+      "text": "prostě ohrožení. Cjetí prostě okamžitě strach, vztek prostě, jo, je to úplně to stejné, jako"
+    },
+    {
+      "start": 521.59,
+      "text": "když hrajete prostě doma účelově nezlobce, jo, nebo monopoly a tvoje děcka tě prostě porazí,"
+    },
+    {
+      "start": 527.115,
+      "text": "tak první, co v první čtverce klidně cejtíš, je prostě zase rejge prostě fakt jako"
+    },
+    {
+      "start": 531.515,
+      "text": "ohrožení, ale pak nastoupí 10 prefrontální kortex. To jsou ty nové oblasti mozku, který prostě"
+    },
+    {
+      "start": 537.755,
+      "text": "nás dělají, jsmeli lidi, to jsou prostě ty, takže ty nejdeš jako a nezakousneš ty"
+    },
+    {
+      "start": 542.69,
+      "text": "děti, jak nějakej prostě staréhorangután nebo něco. Jo, ale řekneš si, jé, no prostě 10"
+    },
+    {
+      "start": 547.73004,
+      "text": "prefrontální kortex jakoby reformluje, reframuje je tu skutečnost. Řekkne si to není, že bych teď"
+    },
+    {
+      "start": 553.41003,
+      "text": "byl jako v jakém boji, poraženjte úplně jinak, reformule ti tu skutečnost. No a stejně"
+    },
+    {
+      "start": 558.22504,
+      "text": "tak to vypadá, když ty prostě vidíš tu, seš ta 14 ta holka a vidíš"
+    },
+    {
+      "start": 561.825,
+      "text": "něco takového ho prostě pro tebe, dosažitelné. Nejdřív cejtíš tu bolest, tu ohrožení, pak ti"
+    },
+    {
+      "start": 567.64,
+      "text": "naskočí prefrontální kortex a řekne ti, no jo, ale ona se prostě tam stageovala hodinu"
+    },
+    {
+      "start": 572.12,
+      "text": "v té posilovně a stejně to vyfiltrované a stejně kráva, prostě něco, něco, něco. No"
+    },
+    {
+      "start": 577.56,
+      "text": "jo, OK, jako je to taková slabáná plast. Dobře, zvládneš tohle udělat jednou dvakrát denně,"
+    },
+    {
+      "start": 582.985,
+      "text": "protože máš prefrontální kortek s lovce sběrače, jo, prostě, jo, ale udělat tohle to 10"
+    },
+    {
+      "start": 587.305,
+      "text": "000x denně, jo, ne a každý den, to už prostě nedáš, jo. Takže co my"
+    },
+    {
+      "start": 591.545,
+      "text": "se snažíme udělat, je novodobou vlastně AI bast exten toho té prefronálního kortexu, aby byla"
+    },
+    {
+      "start": 598.44,
+      "text": "prostě fit pro 10 digitální svět. Takže jo, my prostě máme mozeklovce sběrače pro svět"
+    },
+    {
+      "start": 604.2,
+      "text": "50 000 let zpátky. Mezi tě snažíme dát něco, co zatím v téhleté jako jednoduché"
+    },
+    {
+      "start": 610.885,
+      "text": "verzi appky jako planeš jakoby na tu svoji komuninici. Perfektní, což mě přivádí teda k"
+    },
+    {
+      "start": 616.885,
+      "text": "tématu těch sociální sítí, že jo, když jsme narazili. No, to já si říkám právě"
+    },
+    {
+      "start": 623.11005,
+      "text": "jako Honza, jak je možný, že prostě my to tady všichni vidíme I většina našich"
+    },
+    {
+      "start": 629.11005,
+      "text": "diváků posluchačů jako tuší nebo už ví, že to takhle je, že někdy se říká"
+    },
+    {
+      "start": 635.685,
+      "text": "digitální heroin, že ta algoritzace, že prostě opravdu je to optimalizovaný na 10 čas strávený,"
+    },
+    {
+      "start": 641.52496,
+      "text": "na tý platformě. Tak jak to, že tady máme drakho zprávu,"
+    },
+    {
+      "start": 647.125,
+      "text": "řešíme závislost na amerických platformách, ale že to nikdo neřeší. Jako vlastně jedinej, kdo stoprocentně"
+    },
+    {
+      "start": 655.18,
+      "text": "víme, že to řešil, jsou Čín komunisti, které v Číně nemají takovou algoritzaci na TikToku"
+    },
+    {
+      "start": 661.9,
+      "text": "a právě dávají doporučení"
+    },
+    {
+      "start": 664.785,
+      "text": "na vzdělávací obsah třeba jo. Já všechny, co jsme říkali, co viděli tu aplikaci, 10"
+    },
+    {
+      "start": 669.585,
+      "text": "čínskej TikTokú od Bidens, takže to je úplně něco jiného, že tam na takový videa"
+    },
+    {
+      "start": 673.90497,
+      "text": "na tebe neskáčou. Jak je to, jak je tohle možný, že zrovna komoši, to totalitní"
+    },
+    {
+      "start": 678.46497,
+      "text": "režim, jako ví, kudy zajíc běží? No, já si myslím, že ono, když začneme o"
+    },
+    {
+      "start": 683.85,
+      "text": "ty Číny a Standing komiitých prostě a ale guvernénec v Číně, tak v tom svém"
+    },
+    {
+      "start": 690.33,
+      "text": "vidění AI bezpečnosti se vlastně chovají daleko racionálně než amíci v tuhle chvíli. Proč? Protože"
+    },
+    {
+      "start": 696.615,
+      "text": "ta jako 10 míň plex čínský komunistický parta je, to je to to, co vládne."
+    },
+    {
+      "start": 701.495,
+      "text": "Tak to je jako, to není jeden konkrétně diktátor, I když prostě současný prezident vlastně"
+    },
+    {
+      "start": 707.015,
+      "text": "ve Standing komiitý získává jako daleko nejvíc větší sílu než jako kdykoliv bylo předtím, jo."
+    },
+    {
+      "start": 712.87994,
+      "text": "Blíží se opravdu jako k Mao Cetunovi jako. Tam teď proběhla nějaká malá revoluce, co"
+    },
+    {
+      "start": 718.48,
+      "text": "je to, co je to, co je to, co je to, co je to, co"
+    },
+    {
+      "start": 718.98517,
+      "text": "je to, co je to, co je to, co je to, co je to, co"
+    },
+    {
+      "start": 719.02625,
+      "text": "je, co je to, co je"
+    },
+    {
+      "start": 724.16,
+      "text": "to na identifikaci potenciálních ohrožujících elementů, který by způsobili, že komunistická strana Číny přestane být"
+    },
+    {
+      "start": 733.035,
+      "text": "navždycky tím nejsilnějším subjektem. No a najednou se nám tady začíná třeba vyrovnat Misste AI,"
+    },
+    {
+      "start": 738.71497,
+      "text": "že jo, která by mohla být jediný další minplex, nebo entita, která se čelingeuje tu"
+    },
+    {
+      "start": 744.24,
+      "text": "komunistickou stranu, takže proto si velmi, takže asi nedělám nějaké velké iluze, že jejich elegn"
+    },
+    {
+      "start": 750.56,
+      "text": "přístupy jsou z důvodu nějakého hlubokého humanismu, ale z hluboký jako čistě pragmatismu. No ale"
+    },
+    {
+      "start": 756.315,
+      "text": "pojďme se jako na to podívat, jo, to je prostě tam si jako nebulšititu úplně"
+    },
+    {
+      "start": 759.675,
+      "text": "do kapsy. To neznamená, nic jsme je, že jsou jako, jsou velmi pořád, ochotný dělat"
+    },
+    {
+      "start": 764.875,
+      "text": "jako dost jako creeepy věci, tzn. Třeba se pokusit přes baeds a TikTok nás tady"
+    },
+    {
+      "start": 770.07,
+      "text": "nějakým způsobem ovládnout. Proč my se takhle necháme? No já si myslím, že jedna část"
+    },
+    {
+      "start": 776.14996,
+      "text": "té věci je, že spousta dospělí a třeba hodně ptají se snažím prostě ve školách"
+    },
+    {
+      "start": 781.435,
+      "text": "jako nějak edukovat, prostě dětská tak I ty učitelé. Vidím vlastně většinou problém na straně"
+    },
+    {
+      "start": 786.635,
+      "text": "rodičů a učitelů než na straně těch děcek a teď na straně rodičů ne všech,"
+    },
+    {
+      "start": 790.635,
+      "text": "jo, vždycky jak půlka, říká Ty jo, super. Konečně to někdo pojmenoval, protože my máme"
+    },
+    {
+      "start": 795.82,
+      "text": "jako už roky pocit, že něco jako je špatně. Ale jak nějak nikdo nic nedělá,"
+    },
+    {
+      "start": 800.22003,
+      "text": "tak máme pocit, že asi je to nějak pod kontrolou. Zokej ty klasické experimenty, že"
+    },
+    {
+      "start": 803.82,
+      "text": "jo, byly dělané s tím, jak 10 biisten drre efekt, jo, jdeš dělat někde do"
+    },
+    {
+      "start": 808.805,
+      "text": "nějaké místnosti, se ti je zavřela, jdeš dělat jako nějakou dotazník třeba a najednou ti"
+    },
+    {
+      "start": 812.965,
+      "text": "tam ventilací začnou pouštět prostě kouř, jo. A když seš tam s jinými třemi respondentama,"
+    },
+    {
+      "start": 818.84,
+      "text": "tak tak jako koukáte na 10 kouř a prostě zase píšete 10 dotazník a nikdo"
+    },
+    {
+      "start": 823.56,
+      "text": "nejde jako a vy jste se tam udusili, jak máte nějaká pára, že jo, ale"
+    },
+    {
+      "start": 827.56,
+      "text": "když jseš tam sám, tak jdeš a zvedneš se a jdeš za bouchat jako na"
+    },
+    {
+      "start": 831.64,
+      "text": "sklo říct, hele, ty jo, se hoří jako pojďme jako s tím něco dělat. A"
+    },
+    {
+      "start": 835.375,
+      "text": "když jdeš tam se třemi dalšíma, tak se dramaticky prodlužuje čas, po který se jeden"
+    },
+    {
+      "start": 840.09503,
+      "text": "z vás sebere od odvahu a začne tam jako nějak se řešit, jestli jako hoří,"
+    },
+    {
+      "start": 843.855,
+      "text": "nebo ne. A to je úplně stejný teďka tady, jo, prostě Baisender efekt celospolečenský. Takže"
+    },
+    {
+      "start": 848.70996,
+      "text": "si myslím, to je nějaká část těch rodičů, který prostě jako si řeknu, tyjo aha,"
+    },
+    {
+      "start": 853.91,
+      "text": "tak pojmenovali jsme démona a najednou ho vidíme jako docela důležitý jako při exorcismu nejdřív"
+    },
+    {
+      "start": 860.63,
+      "text": "najít jméno démona. Potom to jsem se mimochodem, ale jakoby to pravé jméno, ty, jako"
+    },
+    {
+      "start": 868.005,
+      "text": "je pravé jméno, demo, algrizace. Jako, no, ne, nebo je to vždycky těžký, jako démonon"
+    },
+    {
+      "start": 871.84503,
+      "text": "má nějaký povrchové jméno, pod tím ho znají, jo, aby se belze buh, jako jeho"
+    },
+    {
+      "start": 876.005,
+      "text": "skutečné jméno, pod kterému jako máš vymýtit, je někde jako daleko složitější. Co to je"
+    },
+    {
+      "start": 880.3,
+      "text": "ta algoritmizace, nebo? No já ne, to jako, to není jako jedno slovo, ne jako"
+    },
+    {
+      "start": 883.98,
+      "text": "10 démon má, to jméno je složitý, nějaký kabalistický, dlouhý jméno, prostě to je jako,"
+    },
+    {
+      "start": 889.82,
+      "text": "to je součást toho rituálu jako vymýtání. Tady je to taky něco, nevím, jako snažím"
+    },
+    {
+      "start": 896.075,
+      "text": "se to sám jako uchy, ale nechci se za touhletou metaforu vydat, čili už moc"
+    },
+    {
+      "start": 899.675,
+      "text": "daleko, jo. Nicméně další část těch rodičů, tyhle ty jsou ty na tý správné straně"
+    },
+    {
+      "start": 904.875,
+      "text": "teda toho světa, tak řeknu, aha, tak teď už to vidíme, pojďme dál se bavit"
+    },
+    {
+      "start": 908.93,
+      "text": "jako, jo, a pak máme ale část rodičů pedagogů, který řeknou, no, jako to není"
+    },
+    {
+      "start": 914.52997,
+      "text": "problém prostě, jako my dáváme těm dětem, my věříme, my jim prostě dáváme důvěru a"
+    },
+    {
+      "start": 920.37,
+      "text": "já tady mám prostě svý jako 8letý dceři smartphone, protože věřím, že má silnou vůli,"
+    },
+    {
+      "start": 925.325,
+      "text": "my to doma, potom bavíme a povídáme si. No, tak to je, když až Alkáčovi"
+    },
+    {
+      "start": 928.765,
+      "text": "prostě flašk whisky, jenom jména dres, co udělá v noci se probudí, no, to je"
+    },
+    {
+      "start": 932.84503,
+      "text": "prostě chlastat, že jo. A to prostě úplně stejné, to není vůbec otázka, vůbec otázka"
+    },
+    {
+      "start": 939.7,
+      "text": "zodpovědnosti, to je otázka biochemie na neurorarej na psí, s tím neujá prostě nic. A"
+    },
+    {
+      "start": 946.02,
+      "text": "hlavní důvod prostě ty rodiče dělají, je racionalizace toho, že oni sami na tom závislí,"
+    },
+    {
+      "start": 952.005,
+      "text": "jo. To je prostě, oni jako sedí třeba doma u večeře a sjíždějí prostě jako"
+    },
+    {
+      "start": 956.485,
+      "text": "instagram, nebo něco takového. A pak je třetí skupina, který prostě vůbec jako nedohlídnou 10"
+    },
+    {
+      "start": 964.41003,
+      "text": "rozsah toho problému, protože si pamatuju, že když oni se zakládali v roce 2008 účet"
+    },
+    {
+      "start": 968.33,
+      "text": "na Facebooku, tak to byla taková jako prostě sranda věc, kde si píšete se spolužákama."
+    },
+    {
+      "start": 973.69,
+      "text": "Je to byl to fakt network nějaký. Teď sociální sítě nejsou žádný social network. To"
+    },
+    {
+      "start": 978.805,
+      "text": "je Conten delivery Platform na jako dost jako temných neuromarketingtinových principech postavená jako behaviorální. Jsou"
+    },
+    {
+      "start": 987.28503,
+      "text": "víc jako Netflix než Jo, tak no, teď je to prostě, teď to nemá jako"
+    },
+    {
+      "start": 993.46,
+      "text": "s nějakým networkkem mezi lidma vlastně jako nic společného. A oni, že jo, teďka metaš,"
+    },
+    {
+      "start": 998.5,
+      "text": "plánuje, že začnou 10, já nevím, jsem to ukazoval, že jo, tu meta aplikaci už"
+    },
+    {
+      "start": 1002.82,
+      "text": "to dali, teďko to dali do Messengeru, že si můžeš generovat ty obrázky, takže oni"
+    },
+    {
+      "start": 1008.375,
+      "text": "plánují, že vlastně tam budou dělat ty AI boty, který budou generovat 10 obsah, vlastně"
+    },
+    {
+      "start": 1013.495,
+      "text": "nahradí ty uživatele. Ne jako hele, jako uživatelé a uživatelské obsah a tvoje interakce a"
+    },
+    {
+      "start": 1019.015,
+      "text": "tvoje blábolení někde nebo postování má jediný úkol, a to poskytnout dostatečně množství, dostatečně velkou"
+    },
+    {
+      "start": 1025.52,
+      "text": "datovou stopu, aby si byl dobře na profilovaný. To znamená, že je tam někde prostě"
+    },
+    {
+      "start": 1030.48,
+      "text": "neuronová síť, dlouhodobě také prostě funguje jako online target, takže to možný, která zjednodu řečeno"
+    },
+    {
+      "start": 1036.215,
+      "text": "dělá to, že mě jako měří tu tvojí, nebo bere tu tvojí nestrukturovanou slimáčí datovou"
+    },
+    {
+      "start": 1040.935,
+      "text": "stopu a vezmeme prostě N, hodně entokenů z té datové stopy a snaží se predikovat,"
+    },
+    {
+      "start": 1046.775,
+      "text": "co přijde dál. Asi kdysi to mohli být nějaký varační autojenkodéry nebo nějaký jako jiný"
+    },
+    {
+      "start": 1051.3301,
+      "text": "princip, já nevím, jako, jak technicky to oni konkrétně dělají, ale já když jsem se"
+    },
+    {
+      "start": 1055.17,
+      "text": "nějakou dobu snažil tohle dělá, jak jsem třeba vzal varační autojenkodé, prostě nějakou neuronovou síť,"
+    },
+    {
+      "start": 1060.53,
+      "text": "která vezme nějaký signál a snaží se predikovat, co přijde dál, a to není to"
+    },
+    {
+      "start": 1065.125,
+      "text": "podstatný, podstatně, že ty pak vezmeš ty parametry té sítě, a to je tvoje reprezentace."
+    },
+    {
+      "start": 1069.605,
+      "text": "Je to velmi podobný jako paralela s LMC, jo, prostě LMC taky, jo, vlastně 10"
+    },
+    {
+      "start": 1074.485,
+      "text": "princip je velmi univerzální, že měříš N měření a predikuješ N+1, který přijde. A 10"
+    },
+    {
+      "start": 1081.88,
+      "text": "parametry toho systému, který tohle realizuju dobře, jsou vlastně modelem toho měřený systému. Takže jako"
+    },
+    {
+      "start": 1088.9199,
+      "text": "jestliže LMC, který tohle to uděláš na kupě textu z internetu, tak ty parametry toho"
+    },
+    {
+      "start": 1094.7151,
+      "text": "LMC jsou vlastně reprezentací, kompriovaná reprezentací jazykové reality a parametry tady té sítě, která tebe"
+    },
+    {
+      "start": 1101.1951,
+      "text": "měří na TikToku, jsou kompriované parametry tebe, jo. Víš co dělají, co mi říkají, často"
+    },
+    {
+      "start": 1107.275,
+      "text": "lidi, říkají, oni mě odposlouchávají. Já si to, často to chodíš, říkají, to musí odposlouchá,"
+    },
+    {
+      "start": 1115.14,
+      "text": "protože mi to zobrazilo něco, o čem jsme se bavili a oni si právě vůbec"
+    },
+    {
+      "start": 1119.54,
+      "text": "nejsou schopný dohlídnou na to, že 10, že ať je to Facebook nebo TikTok, že"
+    },
+    {
+      "start": 1125.565,
+      "text": "přesně dělá to, co tady popisuješ, a že on už ta síť predikuje, jaký obsah"
+    },
+    {
+      "start": 1131.4049,
+      "text": "ti má vložit a že ses nejspíš o tom bavil, to jenom, dá základy těch"
+    },
+    {
+      "start": 1136.81,
+      "text": "dat jsou tobě mají. Plus plus třeba jako, přesně, tohle to jako často řeš ještě"
+    },
+    {
+      "start": 1141.05,
+      "text": "takhle, já bych odděl čas teď před dvěma rokama, ještě bych lidem jako do spolehlivě"
+    },
+    {
+      "start": 1146.17,
+      "text": "řekl, hele, to vás prostě fakt neodslouchává, protože říct, že to je prostě hardwarerově jako,"
+    },
+    {
+      "start": 1150.935,
+      "text": "to by 10 telefon shořel prostě, nebo by vydranoval baterku, prostě to nešlo. Jako teď"
+    },
+    {
+      "start": 1155.655,
+      "text": "si dovedu představit, že už jako,"
+    },
+    {
+      "start": 1159.5751,
+      "text": "už bych si dovedu představit fakt nějaký jako velmi energeticky nízkonáročnej, nějaký čip prostě embdnutej"
+    },
+    {
+      "start": 1165.97,
+      "text": "do nějakého zařízení třeba čínského, který tam prostě bude jako dělat realtime, spíše jako A"
+    },
+    {
+      "start": 1171.49,
+      "text": "Apple by, Apple by to nedovolné. No jasně, že ne, řekni. Řekni, že ne. A"
+    },
+    {
+      "start": 1177.4451,
+      "text": "nebo tak no, ještě před rokem bych říkal, no radši budu ne, jako já tím"
+    },
+    {
+      "start": 1182.485,
+      "text": "nechci teďka nic jako, teď jsi říct, že technicky bych řekl, že už to je"
+    },
+    {
+      "start": 1185.925,
+      "text": "docela možný. Okay. Před oběma rokama bych řekl, že to jako fakt možný jako nebylo"
+    },
+    {
+      "start": 1190.805,
+      "text": "na běžný provozní úrovni. Přesto seděli tyhle ty věci, že lidi ti před třemi rokama"
+    },
+    {
+      "start": 1195.27,
+      "text": "jo, chodili a říkali, ty já se to od toho, protože teď jsme tady jeli,"
+    },
+    {
+      "start": 1198.39,
+      "text": "bavili jsme se, jo, že lidi vůbec jako podceujou třeba 10 network toho, že odsapovídá"
+    },
+    {
+      "start": 1202.71,
+      "text": "data jako ty meta informace. To znamená jako colinging detel Reccord, nebo kdo komu, jak"
+    },
+    {
+      "start": 1208.975,
+      "text": "píše, jak dlouho, kdy gelokační věci, tak ty se normálně používají prostě k targetování v"
+    },
+    {
+      "start": 1214.815,
+      "text": "celém tom meta ekosystému. A údajně by tam neměl být asi content těch zpráv, že"
+    },
+    {
+      "start": 1220.2999,
+      "text": "jo, už jenom proto, že and to and encript by měl být. Nicméně jsou známí"
+    },
+    {
+      "start": 1224.86,
+      "text": "asi bezpečnostní, ale nemyslím si asi, že by jako to fakt Facebook, jako v případě"
+    },
+    {
+      "start": 1228.22,
+      "text": "nás běžných Moodlu jako dělal. Asi když bych chtěl se jako zaměřit, tak asi se"
+    },
+    {
+      "start": 1231.74,
+      "text": "dostane k tomu conttentu nějak, ale fakt stačí 10 network jo. To, že to, že"
+    },
+    {
+      "start": 1235.875,
+      "text": "spolu někde chvíli budeme v autě, nebo na stejné WiFině, nebo si napíšeme někde zprávy"
+    },
+    {
+      "start": 1241.3151,
+      "text": "jako padá do té latentní reprezentace tebe, jo. A to, co seš ty potom, tak"
+    },
+    {
+      "start": 1247.0751,
+      "text": "jseš prostě reprezentovaný jako laadent encoding, prostě vektor, který tebe dává do highdaemon prostoru, kde"
+    },
+    {
+      "start": 1254.56,
+      "text": "lidé velmi stejné jako ty, jsou velmi blízko v tom prostoru. A takže mimochodem to,"
+    },
+    {
+      "start": 1260.08,
+      "text": "že ti prostě meta zasype nějakým syntetickým kontinentem a nechá ti jako reagovat, proč to"
+    },
+    {
+      "start": 1266.1349,
+      "text": "není pro tvůj hummus, aby ses bavil, nebo něco takového, nebo to taky, to je"
+    },
+    {
+      "start": 1269.975,
+      "text": "prostě jako je to to vehikulum audiozuální skrz, který tvůj ještěří mozek se snaží bejt"
+    },
+    {
+      "start": 1275.735,
+      "text": "jako přilepený k tomu, ale zároveň těm měřej prostě jako zjišťšťuje, na co si prostě,"
+    },
+    {
+      "start": 1280.9099,
+      "text": "co si skipnul. To je jako velmi pěkný jako na 10 profililingling."
+    },
+    {
+      "start": 1286.0299,
+      "text": "Perfektní. Hele, my jsme se tady na začátku bavili I o tom AI výzkumu, až"
+    },
+    {
+      "start": 1291.595,
+      "text": "to nemáme v přípravě, tak to je docela zajímavý téma, který bysme mohli probrat, protože"
+    },
+    {
+      "start": 1295.755,
+      "text": "ty jsi zmiňoval, že 10 výzkum už je kompletně přenesenej v nějaký případech na AI,"
+    },
+    {
+      "start": 1301.835,
+      "text": "v některých příkladech, který jsi zmiňoval, můžeš to nějak rozvést. No, já bych neřekl, že"
+    },
+    {
+      "start": 1306.8,
+      "text": "úplně kompletně, já bych řekl, že některý kus, jak jako, to, o čem jsme se"
+    },
+    {
+      "start": 1310.32,
+      "text": "třeba nějak jako předtím lehce jsme jako naťukli, než jsme, než jsme spoustě natáčení něco,"
+    },
+    {
+      "start": 1314.48,
+      "text": "co mě jako fakt docela zajímá, přijde důležitý, a to moment, kdy AI research en"
+    },
+    {
+      "start": 1320.8049,
+      "text": "development, tzn. Výzkum a vývoj AI, tak jak známe teď, bude v podstatě kompletně předaný"
+    },
+    {
+      "start": 1326.005,
+      "text": "na AI jako takovou. To znamená, že si to představte tak, že jediný, co budou"
+    },
+    {
+      "start": 1330.885,
+      "text": "dělat inženýr v antropopiku a v Open AI, bude to, že budou naplno teda orchetoři"
+    },
+    {
+      "start": 1337.09,
+      "text": "těch GPTček a k louddů. Budou teda do toho vstupovat asi s jedinou věcí, který"
+    },
+    {
+      "start": 1343.25,
+      "text": "by se dalo říct jako researchteste, tzn. Tu mít tu Agen, že je něco potřeba"
+    },
+    {
+      "start": 1349.1951,
+      "text": "udělat a my to chceme udělat, a proto říkáme AI, že by to měla dělat,"
+    },
+    {
+      "start": 1353.115,
+      "text": "ale stejně v nějaké podobě I 10 researchtesta, jako driven by AI It. No tak"
+    },
+    {
+      "start": 1358.635,
+      "text": "jaká je třeba pravděpodobnost, že k něčemu takovému dojde během letoška, tak jako fakt jako"
+    },
+    {
+      "start": 1364.6799,
+      "text": "AI super Forkástinový týmy tomu dávat za těch jako malou pravděpodobnost. To znamená, třeba teď"
+    },
+    {
+      "start": 1370.2799,
+      "text": "fakt prostě, to je k lednu, ty Forkástry a metaforkásty říkají 10, jo, ale během"
+    },
+    {
+      "start": 1377.1951,
+      "text": "letoška 26 prostě 10 šance, že AI Resaarch development se kompletně překlopí na AI jako"
+    },
+    {
+      "start": 1384.715,
+      "text": "takovou, což, co by to znamenalo, to by znamenalo v podstatě fakt zahájení už jako"
+    },
+    {
+      "start": 1389.51,
+      "text": "neomezeného rekusvního selfimentu AI. A v podstatě už první 10 jako významný krok toho gre"
+    },
+    {
+      "start": 1397.03,
+      "text": "ďsempaumentu, tzn. Našeho postupního zbavování lidstva, schopnosti si kontrolovat jako náš vlastní osud. Zatím jako"
+    },
+    {
+      "start": 1406.605,
+      "text": "10 člověk by řekl, že je malá šance, ale to jak, kdybysme hráli ruskou ruletu"
+    },
+    {
+      "start": 1412.045,
+      "text": "prostě se zásobníkem s 10, jako, deseti nábojeme, nebo právě jako s 10 komorama jako"
+    },
+    {
+      "start": 1417.965,
+      "text": "s jedním nábojem. Každý další rok budeme zmenšovat jako 10 zásobník. V tuhletu chvíli už"
+    },
+    {
+      "start": 1424.77,
+      "text": "vidíme jako významný pokrok v oblasti třeba kolem Clotd Coad, jo, tak 10, teď mi"
+    },
+    {
+      "start": 1430.37,
+      "text": "vypadlo jméno, 10 hlavní inženýr v antropoku, který má na starosti Clotd Coad, řekl, že"
+    },
+    {
+      "start": 1435.215,
+      "text": "v nějakém období řady několika posledních měsíců 100 kódu, CLOad Code bylo psáno CLOad Code,"
+    },
+    {
+      "start": 1443.135,
+      "text": "jo, takže je to jako už nějaký drobný jako víc za chvíli toho, tam vidíme,"
+    },
+    {
+      "start": 1449.11,
+      "text": "je tam samozřejmě úplně jasné, že researchteste toho, co by se v Clot kódu mělo"
+    },
+    {
+      "start": 1453.03,
+      "text": "dít, je pořád na lidech a ta validace toho, co Clot kód vytvoří, je taky"
+    },
+    {
+      "start": 1457.83,
+      "text": "docela pořád na lidech. Ale v momentě, kdy se tohle to překlopí, tzn. Na 10"
+    },
+    {
+      "start": 1463.3151,
+      "text": "letos, na 30 třeba příští rok, tak my nebudeme mít vyřešený AI element, tak jako"
+    },
+    {
+      "start": 1471.3151,
+      "text": "začíná ta poměrně jako nepříjemná cesta k velkému špatnému, protože prostě AI sebe samo začne"
+    },
+    {
+      "start": 1478.7001,
+      "text": "zatím třeba pomalu jo, my nevíme, jak jako rychleji budete onset, ale když se jako"
+    },
+    {
+      "start": 1482.38,
+      "text": "podíváte, jak rychle vzniknout Mallok a podobné, tak 10 onset může být relativně rychleji. A"
+    },
+    {
+      "start": 1487.725,
+      "text": "lidi k tomu přistupují tak jako, no no, to nějak jako vlastně jako nevadí a"
+    },
+    {
+      "start": 1492.205,
+      "text": "tak si to je děláme věci. Jak tomu přistupují v antropiku, protože oni byli nedávno"
+    },
+    {
+      "start": 1497.8049,
+      "text": "docela známým tím, že se snažili tohle řešit. Vistyk Papepri, který mají na stránkách, Sanbagen"
+    },
+    {
+      "start": 1502.365,
+      "text": "těch modelů atd. Atd. Registruje tam, že I v tomhle tom případě to chtějí nějakým"
+    },
+    {
+      "start": 1508.65,
+      "text": "způsobem adresovat. Jo, jako antropi mi přijde, že je nejzodpovědnější z těch velkých chlapů. Samozřejmě"
+    },
+    {
+      "start": 1515.285,
+      "text": "tady Daria Moody je dost jako pod tlakem ze všech stran, musí prostě byznysově ukazovat"
+    },
+    {
+      "start": 1520.5651,
+      "text": "něco. Přijde mě, že nějak se v tom snaží, brusle, přijde mi, že obecně z"
+    },
+    {
+      "start": 1526.005,
+      "text": "hlediska celkového lidstva to pořád není dost, pořád prostě by mělo být, a tak oni"
+    },
+    {
+      "start": 1532.34,
+      "text": "jako jasně reflektuju, že je dost jako chyba, že jsme se teďka jako dostali do"
+    },
+    {
+      "start": 1537.7799,
+      "text": "tzv. Neadekvátního ekvival, neadekvátního, nebo, Neadekvátního ekvivalum je vlastně nešou ekvivalbririum, nešou ekvivalbririum je hrně"
+    },
+    {
+      "start": 1546.085,
+      "text": "teoretický stav, kdy žádný z těch aktérů nemůže už jednat líp, aby si pomohl prostě,"
+    },
+    {
+      "start": 1552.565,
+      "text": "jo. To je každej systém nějak do konvergruje do našeho ekvivalbriria. No a jutkovský před"
+    },
+    {
+      "start": 1558.1399,
+      "text": "lety napsal knížku neadekváně Qulyria, kde prostě říkají, hele jsou nějaké našeho jakolybria, napříč společností"
+    },
+    {
+      "start": 1563.98,
+      "text": "všech všema možnýma jako kusama společnosti. Krizor neadekvátní v tom smyslu, že nejsou adekvátní zájmu"
+    },
+    {
+      "start": 1570.2999,
+      "text": "někoho z těch služeb aktérů, Jo, jako ve většině případů, pokud nejste úplně nějaký pošanejanej,"
+    },
+    {
+      "start": 1576.215,
+      "text": "efektivní akceleracionista, tak si asi jako chcete přežít chcete, aby to lidstvo bylo. Já si"
+    },
+    {
+      "start": 1581.015,
+      "text": "je dovedu představit, že I Marckkerckerber vlastně by chtěl, aby lidstvo pokračovalo, aby prostě jeho"
+    },
+    {
+      "start": 1585.335,
+      "text": "děti si v Paříži mohli utrácet ty miliardy a mít jachty a jezdit s nimi"
+    },
+    {
+      "start": 1588.75,
+      "text": "vytahovat se před lidmi. Může si postavil obrovský bunkr pod své divadlo. To kdyby to"
+    },
+    {
+      "start": 1592.83,
+      "text": "náhodou nevyšlo, ale myslím si, že kdyby on si mohl vybrat, tak asi si vybere"
+    },
+    {
+      "start": 1598.51,
+      "text": "jakože, že bude chtít 10 normální svět, jo. Ale těch excelo reristu je tam jako"
+    },
+    {
+      "start": 1603.275,
+      "text": "docela dost, že jo. Je dost. Ty Peter Tell a ty Honsté lidi. Tam, tam"
+    },
+    {
+      "start": 1608.075,
+      "text": "si vůbec nejsem jistý, jestli oni by tohle chtěl. Jako, když se člověk podívá historicky"
+    },
+    {
+      "start": 1612.555,
+      "text": "do toho, co, o tom se tě prohlašovali, tak se dostáváme jako do takový jako"
+    },
+    {
+      "start": 1616.64,
+      "text": "pozvuanistického podivno pohledu na svět. Ve stylu, no, pro ty lepší zítřky toho inteligentního života"
+    },
+    {
+      "start": 1626.32,
+      "text": "na zemi, my potřebujeme mít jako vlastně 10 pozvusmus, to znamená, zbavit se toho biologicky"
+    },
+    {
+      "start": 1633.0751,
+      "text": "zakotveného Homo sapiens. Pokud přitom zanikne 95 lidí, okay, jako jde to, je to ve"
+    },
+    {
+      "start": 1639.635,
+      "text": "prospěch vyššího dobrá, takže těch 5, čili oni zůstanou a budou jako to mít My"
+    },
+    {
+      "start": 1645.0499,
+      "text": "občas říkali v jednom díle s Honzou Paličkou, že tenhle člověk třeba dosadil J.D. Vense"
+    },
+    {
+      "start": 1651.69,
+      "text": "jako Wese prezidenta, Donodu Trumpovi. Byl účasten té kampaně, dost má zásadní vliv na republinskou"
+    },
+    {
+      "start": 1658.295,
+      "text": "stranu. Pak samozřejmě to máme ještě Elon maska, kterej teda je trošku protiváhá, ale stejně"
+    },
+    {
+      "start": 1665.335,
+      "text": "jako Jako při tom všem, mně se na něm, jako já jsem ho v minulosti"
+    },
+    {
+      "start": 1669.895,
+      "text": "měl celkem rád maska, teď se k němu radši spíš nevyjadřuju, ale líbí se mi"
+    },
+    {
+      "start": 1675.52,
+      "text": "na něm, přece jenom mi přijde, že je nějak jako biokozervativista. To znamená biokozervati věc,"
+    },
+    {
+      "start": 1681.6,
+      "text": "nebo je, jak to správně, raz zprá, že to znamená, že nějakou váhu důslednou dává"
+    },
+    {
+      "start": 1686.1849,
+      "text": "na to, že by Homo sapiens měl zůstat Homo sapiens plus minus I to zvrzuje"
+    },
+    {
+      "start": 1690.2649,
+      "text": "nějakým vyšším počtem dětí a tak. A skutečně se seriózně fakt zajímal, zabejval financoval AI"
+    },
+    {
+      "start": 1697.865,
+      "text": "aline v době, než to bylo, ono to není sexuální doteď, jo, ale třeba, když"
+    },
+    {
+      "start": 1702.34,
+      "text": "stál u zrodu Open AI, tak stál u zrodu Open AI jako něčeho, co má"
+    },
+    {
+      "start": 1706.18,
+      "text": "fakt zajistit Open AI, tzn. AI otevřenou všem. A v té původní Chartě bylo jasně"
+    },
+    {
+      "start": 1713.3151,
+      "text": "stanovený, že ve chvíli, kdy Open AI krekne 10 problém k AI a bude vypadat,"
+    },
+    {
+      "start": 1717.795,
+      "text": "že se k ní přibližují, tak zastaví 10 svůj výzkum a pomomůžou zbytku dalších stakeholderů"
+    },
+    {
+      "start": 1723.715,
+      "text": "dostat se prostě na 10 stejný level, aby nevzniklo nějaký Missline singleton. Tohle bylo něco,"
+    },
+    {
+      "start": 1728.41,
+      "text": "na co Elon Musk dal prachy tenkrát a do jaké jako komerční zrůdy se to"
+    },
+    {
+      "start": 1732.8099,
+      "text": "přetvožilo teďka, jo, to je prostě, tam bych, já se vůbec nedivím, že jako I"
+    },
+    {
+      "start": 1738.09,
+      "text": "ztaj z těch důvodů si jdou po krku. No, nicméně Open AI, ty by sranda"
+    },
+    {
+      "start": 1743.4249,
+      "text": "byli kdysi doby. Já jsem třeba třeba 2, 216, 218, 2, když jsem dělal přednášky,"
+    },
+    {
+      "start": 1748.945,
+      "text": "jak jsem říkal, chci lidi, tady, co je to Open AI a oni tenkrát dělali"
+    },
+    {
+      "start": 1751.985,
+      "text": "hodně reinforment learning v těch herních prostředí. Já jsem říkal, no, Open AI, to je"
+    },
+    {
+      "start": 1756.96,
+      "text": "jako non evl DeepMind. Naše je DeepMind, protože DeepMind byl koupenej Googlem, pak, pak když"
+    },
+    {
+      "start": 1762.72,
+      "text": "se objevil antropik taky před lety, že jo, prostě, tak protože se část lidí odpole"
+    },
+    {
+      "start": 1767.4401,
+      "text": "říkala, no, aha, no, tak antropik je non evl Open AI. Teď už vlastně musím"
+    },
+    {
+      "start": 1771.745,
+      "text": "říct, že Deep mines z dnešního pohledu je nonevl Open AI, protože kdybych se měl"
+    },
+    {
+      "start": 1776.385,
+      "text": "jako někomu spíš svěřit tu na dvadu, tak to budete hasapis, jo, než 10 nic."
+    },
+    {
+      "start": 1782.065,
+      "text": "Nás z nich nejpřesněji najít, jo, takže plus I zň od nějakých lidí, který znám"
+    },
+    {
+      "start": 1786.76,
+      "text": "osobně nějak se v Deepmajdu pohybovaly, mysle ji to tam taky dobře, jo, ale dávají"
+    },
+    {
+      "start": 1792.68,
+      "text": "tomu příliš málo zdrojů. Takže k tomu bych se jako chtěl, tak možná I třeba"
+    },
+    {
+      "start": 1796.92,
+      "text": "zaberousit, proč je tak málo zdrojů jako pro 10 element. No a řekni nám, my"
+    },
+    {
+      "start": 1802.305,
+      "text": "jsme tady měli jeden díl, když jsme si tady o alimentu povídali, my dva, jo,"
+    },
+    {
+      "start": 1808.065,
+      "text": "tomu taky rozumně povrchně z toho, co jsme si načetli, nejsme v tom žádný odborníci,"
+    },
+    {
+      "start": 1813.75,
+      "text": "ale vlastně jsme to sepsali, jako že já tomu popravdě moc nevěřím, že to funguje,"
+    },
+    {
+      "start": 1819.11,
+      "text": "že můžeš opravdu jako 10 model natrénovat, aby měl nějakou morálku, nebo že by něco"
+    },
+    {
+      "start": 1825.19,
+      "text": "jako neměl dělat špatného, že to neobešel, jo, že prostě z těch z toho, co"
+    },
+    {
+      "start": 1831.1749,
+      "text": "jsem všechno si k tomu načet, tak vlastně mám jsem strašně skeptickej. Může to fungovat,"
+    },
+    {
+      "start": 1837.6549,
+      "text": "jako může to fungovat s tím, že to tady ovládá Elon Musk, prostě někde, já"
+    },
+    {
+      "start": 1845.25,
+      "text": "nevím, kde on sedí teda, ale má 10 gork, nebo může to sám Altman v"
+    },
+    {
+      "start": 1851.89,
+      "text": "Open AI, jako když víš, co tyhlety lidi, co jsem běhá v hlavách, jo, že."
+    },
+    {
+      "start": 1857.505,
+      "text": "No, jako oni by minimálně měli mít incentvu, že to, co vytvoří, tak bude alespoň"
+    },
+    {
+      "start": 1862.0651,
+      "text": "je poslouchat, což je vlastně dobrá zpráva, protože to znamená, že mají elinejeme vyřešený, jo,"
+    },
+    {
+      "start": 1868.04,
+      "text": "protože to jako je, to neznamená, že AI bude hodná na všechny lidi a bude,"
+    },
+    {
+      "start": 1873.2401,
+      "text": "elegn znamená, že bude elejnovaná, že budeš mít pod kontrolou, prostě to je jako control"
+    },
+    {
+      "start": 1877.16,
+      "text": "problém. Takže jako pojďme odcouvat od té představy, že jí dáme nějaký hodnoty lidstva, když"
+    },
+    {
+      "start": 1882.195,
+      "text": "nevíme, jaký to jsou a tak dál, ale čistě vyřešíme, že vlastně poprvé v historii"
+    },
+    {
+      "start": 1886.9149,
+      "text": "lidstva nástroj, který má vlastní Agen, takže tady bydvej selhávají všechny ty předchozí metafory typu,"
+    },
+    {
+      "start": 1894.37,
+      "text": "já daná energie a oheňň, prostě daná energie nemá Agen. To není něco, nebo kladivo,"
+    },
+    {
+      "start": 1899.09,
+      "text": "kdybych se vždycky říká, jo, AI bude jenom tak zla, jak je zlé 10, kdo"
+    },
+    {
+      "start": 1902.9299,
+      "text": "jí drží, tak to je jako kladivo, nebo nůž, že kladivo a už nemají Agen."
+    },
+    {
+      "start": 1906.995,
+      "text": "To není autonomní agend, který se kolem sebe snaží udržet, nebo v sobě snaží udržet"
+    },
+    {
+      "start": 1911.155,
+      "text": "nízkou entro a okolo sebe se snaží udržet nízkou minimálně energii, jo, což to je"
+    },
+    {
+      "start": 1917.235,
+      "text": "prostě, to je jako zásadní, to je kladivo nedělá, nebo takhle. Fyzikálně kladivo, když upustím"
+    },
+    {
+      "start": 1922.09,
+      "text": "na zem, tak spadne a zůstane v nějaké rovnovážní poloze, ale lidská, nebo jakákoliv konice"
+    },
+    {
+      "start": 1926.8099,
+      "text": "dělá to stejné. Snaží se prostě dostat do nějaké formy ekvibri a dělá to nějakým"
+    },
+    {
+      "start": 1931.61,
+      "text": "proaktivním způsobem, který popisuje Karl first bla bla bla bla bla, bla, bla, jo, do"
+    },
+    {
+      "start": 1934.935,
+      "text": "toho jako nebudu chtít jako zacházet. No a co je hrozně důležité je, že pokud"
+    },
+    {
+      "start": 1941.655,
+      "text": "si teda nemyslíme, že to jde, tak proč v tom pokračujeme? To je pro mě,"
+    },
+    {
+      "start": 1945.67,
+      "text": "kdo jste jako My investoři. Jenomže všichni jako, jestli jako, úplně nevím, jestli ty investoři"
+    },
+    {
+      "start": 1951.4299,
+      "text": "chtějí chcípnout všichni, jo, to znamená, jako že odcenijou, o co jde. Na mně přijde,"
+    },
+    {
+      "start": 1958.265,
+      "text": "sorryta toho Silicon Valley a týhle AI party, že jako, ale musí to mít první,"
+    },
+    {
+      "start": 1966.665,
+      "text": "aby to neměli Číňani, jo, a musíme to mít první, abychom vyhráli tyhle monopoly jo,"
+    },
+    {
+      "start": 1972.9601,
+      "text": "a že to je vlastně celé drivuje, tak jsem to zatím pochopil já, nebo jak"
+    },
+    {
+      "start": 1976.88,
+      "text": "to vidíte. Tak si to spíš překládám v hlavě to, co říkáš, jakou motivaci má"
+    },
+    {
+      "start": 1981.92,
+      "text": "jakákoliv z těch zainteresovaných stran v tom vyvinout nějakou hmyz Aline AI, že jo, protože"
+    },
+    {
+      "start": 1986.193,
+      "text": "to nedává asi smysl, jak jsi říkal, ani pro jednu z těch stran, ve výsledku,"
+    },
+    {
+      "start": 1987.885,
+      "text": "asi smysl, jak jsi říkal, ani pro jednu z těch stran, ve výsledku. Takže oni"
+    },
+    {
+      "start": 1992.365,
+      "text": "můžou mít pocit, že jí pod kontrolou My, nebo nemají. To je možná 10 problém,"
+    },
+    {
+      "start": 1996.605,
+      "text": "že jo, tak oni říkají, no tak my to možná vlastně pod kontrolou máme, my"
+    },
+    {
+      "start": 1999.645,
+      "text": "to máme Alin, ale možná to je Dominik jejich pocit, že jo, a teď jo,"
+    },
+    {
+      "start": 2002.96,
+      "text": "o tom, že oni to nedohlídnou, nebo o tom, že tomu nedávají úplnou prioritu, ať"
+    },
+    {
+      "start": 2007.12,
+      "text": "už za jakéhokoliv důvodu, tzn. Ty finance, který jsi zmiňoval, jo. Hele, já bych prostě"
+    },
+    {
+      "start": 2012.24,
+      "text": "řekl, že, a teď to trošku jako zobecním, jo, nebo budu mít takovou ošklivou genealizaci,"
+    },
+    {
+      "start": 2018.0249,
+      "text": "ale tak pojďme bejt klidně jako hnusný, jo, tak já si myslím, že ty investoři"
+    },
+    {
+      "start": 2022.745,
+      "text": "se budou tam zhruba, a teď mám spoustu kamarádů investorů, tak ty z toho vnímám,"
+    },
+    {
+      "start": 2028.07,
+      "text": "ty prostě beru jako, to teď někdo z vás poslouchá, budete se cítí dotčeni, tak"
+    },
+    {
+      "start": 2032.3099,
+      "text": "tím nemyslím vás, protože vy jste fajn. Ale to se zhruba na tři skupiny nebo"
+    },
+    {
+      "start": 2037.11,
+      "text": "možná víc, nemám to úplně promyšlený, tak jedna je ta, která tomu prostě nerozumí. Prostě"
+    },
+    {
+      "start": 2041.045,
+      "text": "neví, vůbec, jako si myse, jo, align, to jsou nějaké tady pitomci jako roomportla Kulwy,"
+    },
+    {
+      "start": 2045.525,
+      "text": "o tom melou a prostě vlastně jsou taková poplašeny, co ne podívejte prostě jo, jako,"
+    },
+    {
+      "start": 2050.245,
+      "text": "od pohledu jsou takové jako neodvážní lidi, kteří prostě forem alarmu, jo. A prostě vůbec"
+    },
+    {
+      "start": 2057.2002,
+      "text": "jako si nevnímají, neví nic o prediiti v Koudingu, neví nic o fristnově prostě principu"
+    },
+    {
+      "start": 2063.76,
+      "text": "minimalizace volný energie, neví vůbec o tom, jak 10 systém funguje. Vůbec jim dělá jim"
+    },
+    {
+      "start": 2068.975,
+      "text": "problém vidět ne metaforu, ale absolutní, absolutní analogii mezi vytvořením biologického viru a vytvořením AI,"
+    },
+    {
+      "start": 2077.615,
+      "text": "to je úplně totéž. Biologický virus je text zabalený v proteinovém pytlíku, kterej říká buněčný"
+    },
+    {
+      "start": 2084.97,
+      "text": "továrně, co má dělat. A AI je text zabalený v křemíkovým pytlíku, kterej říká továrně"
+    },
+    {
+      "start": 2091.45,
+      "text": "nad Envídia dál, co má dělat, úplně stejné, jo. Vlastně se snaží jako úplně stejným"
+    },
+    {
+      "start": 2096.865,
+      "text": "způsobem. Akorát, když máš 10 biolab, jo, a prostě typeš do nějakého biolabu támhle čínského"
+    },
+    {
+      "start": 2101.665,
+      "text": "nezabezpečeného, který prostě dělá divný věci a dělá Karpačo z čínských netopýrů, tak si prostě"
+    },
+    {
+      "start": 2109.4102,
+      "text": "cítíš jako, že to není úplně dobré a, jo, a prostě jenom vidíš ty chlapi"
+    },
+    {
+      "start": 2113.9702,
+      "text": "v těch a ženských bílých pláštích a ty, a Abraš si, ty jo, to je"
+    },
+    {
+      "start": 2118.29,
+      "text": "deange, to bychom měli regulovat, ale u AI je prostě koukne tady jako, to není"
+    },
+    {
+      "start": 2123.805,
+      "text": "vůbec jako špatné, jo, to nikomu jako nevadí. Pak je, takže to je jedna skupina,"
+    },
+    {
+      "start": 2128.285,
+      "text": "jo, prostě užitečné idioti bych je nazval, jo. Druhá skupina jsou normálně psychoatii. Fakt regulérní"
+    },
+    {
+      "start": 2135.405,
+      "text": "psychoatii, kdočet knížku od koukolíka, vzpoura reprivantů, tak prostě ví, co 10, jo, nebo mocenská"
+    },
+    {
+      "start": 2141.19,
+      "text": "posedlost, jo, tak si přečtěte knížku někdy prostě 20 let, už možná starou. Prostě je"
+    },
+    {
+      "start": 2146.3098,
+      "text": "to zhruba půl procenta až procento lidí ve společnosti jsou tady toho typu, historicky to"
+    },
+    {
+      "start": 2151.2698,
+      "text": "platí po tisíce let. Půl polovina z nich je ve vězeních a druhá je vysokých"
+    },
+    {
+      "start": 2157.005,
+      "text": "prostě pozicích mocenských finančních a podobně. A o nich se jako ví, to vám řekne"
+    },
+    {
+      "start": 2162.445,
+      "text": "každý psychiat, psycholog, soudní znalec v té oblasti, že mají neskutečný"
+    },
+    {
+      "start": 2168.54,
+      "text": "apetit pro risk takeing, je jim to úplně lhostejný, takže když oni řeknu, hele, jo,"
+    },
+    {
+      "start": 2172.8599,
+      "text": "no paráda, tak máme tady prostě 20 šanci, že, nebo takhle, mám možnost uchvátit moc"
+    },
+    {
+      "start": 2178.6199,
+      "text": "nad lidstvem. A je tady 20, 30 šance, že těm zničím celý to lidstvo, protože"
+    },
+    {
+      "start": 2184.1748,
+      "text": "jo, paráda, jdem do toho, why not, jo, to je něco, co my nepřechopatiti bysme"
+    },
+    {
+      "start": 2188.7349,
+      "text": "velmi obtížně udělali, protože máme třeba děti, máme prostě, kdy lidi rádi, prostě nechceme, aby"
+    },
+    {
+      "start": 2193.855,
+      "text": "jako tadyhle do té doby úspěšně. Já jsem dočet knížku od Jefu Bezosovi a musím"
+    },
+    {
+      "start": 2198.255,
+      "text": "teda říct, že jestli součástí těch trénovací dat je tohle, tak samozřejmě AI má dobrý"
+    },
+    {
+      "start": 2205.86,
+      "text": "návod. No, hele. Tak se chovat jako psychopat. A pak třetí může být skupina, která"
+    },
+    {
+      "start": 2211.94,
+      "text": "třeba tomu fakt rozumí, jsou hodně inteligentní lidi, vlastně nejsou psychopatatii, ale já bych řekl,"
+    },
+    {
+      "start": 2216.905,
+      "text": "že jsou normálně vyvetlí prostě. Jo, že fakt normálně jako tu jízdu tím psychedelickým světem"
+    },
+    {
+      "start": 2222.425,
+      "text": "jako počínaje ketamininem, nebo takhle, počínaje takovým starým dobrým kokainem, prostě, který jako, aby udělali"
+    },
+    {
+      "start": 2228.585,
+      "text": "jakýkoliv rozhodnutí, tak si prostě musejí dál lajnu. A pak prostě kehamin a psilocybin a"
+    },
+    {
+      "start": 2235.2,
+      "text": "prostě ty někde objevil nějakou singularitu za prahem jako běžných smrtelníků a říkají se, Tyjo,"
+    },
+    {
+      "start": 2242.96,
+      "text": "to prostě, to je věc, to je jenom pro toreligi, to je prostě mystické zážitek."
+    },
+    {
+      "start": 2246.775,
+      "text": "Oni jsou takové jako mystický profit, prostě proroci a oni říkají, to dáme prostě. 10"
+    },
+    {
+      "start": 2253.335,
+      "text": "svět nám bude normálně, 10 svět nám bude nakloněný, my to prostě urvem, jo, takže"
+    },
+    {
+      "start": 2258.775,
+      "text": "ty jako jdou do toho a to, že to urvem bude patrně práce nás dementů,"
+    },
+    {
+      "start": 2265.19,
+      "text": "který děláme 10 elegnment někde, jo, někde to někde nějak jako tam do podloží, do"
+    },
+    {
+      "start": 2271.75,
+      "text": "podloží a Voj řeknou, teď se vám to říkal, že 10 svět je nám nakloněný"
+    },
+    {
+      "start": 2277.475,
+      "text": "prostě stačí být jenom To je prostě být, prostě být, ha, Agen a rvát to"
+    },
+    {
+      "start": 2284.0352,
+      "text": "prostě, já, ono se to posklá, jo. Takže já si říkám, fér, vina, tak nic"
+    },
+    {
+      "start": 2289.77,
+      "text": "si já už nezbývá, tak prostě tak pojďme makejme na tom, no. Okay, to jsou"
+    },
+    {
+      "start": 2294.25,
+      "text": "krásný tři kategorie a takové pozitivní, no, to se budeme povídat. Ale možná ještě pravda,"
+    },
+    {
+      "start": 2298.81,
+      "text": "já jsem dělal neodpověděl na to, jestli to teda technici je, nebo není možné. Hele,"
+    },
+    {
+      "start": 2302.65,
+      "text": "jako jediný způsob, jak je možný to udělat je, že ty high Diamsion trajektorie v"
+    },
+    {
+      "start": 2310.575,
+      "text": "tom stavovém prostoru toho, kudy se pohybuje 10 engine, kterej teď je transformrový alarmko a"
+    },
+    {
+      "start": 2318.015,
+      "text": "patrně pak to bude něco, co bude jeho extenzí do oblasti kontinuus learning, to je"
+    },
+    {
+      "start": 2323.81,
+      "text": "to, co chybí, třeba máme teďka, teď mě vypadlo, to je jedno, když tak pak"
+    },
+    {
+      "start": 2328.9302,
+      "text": "technicky se k tomu můžeme dostat, co to jako teďka takový ochutnávky toho kontinuus learning"
+    },
+    {
+      "start": 2335.405,
+      "text": "přístupu, tak stejně jako tvoje, tvoje mysl, když teď vnímá svět, tak prostě si to"
+    },
+    {
+      "start": 2342.925,
+      "text": "představíš, jak když kulička prostě padá shora dolů nějakým složity třeba úte sama, se energetickým"
+    },
+    {
+      "start": 2349.1199,
+      "text": "Landscapem. A jak je 10 energetický, a akorát, že 10 energetický Landscap je třeba 1000rozměrný,"
+    },
+    {
+      "start": 2354.48,
+      "text": "prostě strašně složitý highda menmension geometrický prostě psychotra, který se obtížné vizualizují, ale to, že"
+    },
+    {
+      "start": 2361.4749,
+      "text": "máš prostě nápad, najednou ti něco fresh napadne, znamená, že ta kulička vyskočila z jednoho"
+    },
+    {
+      "start": 2365.955,
+      "text": "atraktoru a energeticky se prostě začíná klouza do nějakého jinou atraktoru. A tohle to dělá"
+    },
+    {
+      "start": 2372.195,
+      "text": "LMC, tohle to dělají všichni. Mají prostě nějak vysoustružený 10 prostor toho, kudy, kudy se"
+    },
+    {
+      "start": 2378.54,
+      "text": "pohybují a jsou nějaké cesty, kterýma se jim spíš chodí snadněji a jsou pak nějaké"
+    },
+    {
+      "start": 2381.82,
+      "text": "cesty, kterýma se jim moc snadno nechodí. A stejně tak jako ty nejsi schopnej, tvůj"
+    },
+    {
+      "start": 2386.4602,
+      "text": "mozek není schopnej vnímat svět jinak než jako třírozměr realitu. I kdyby ses na hlavu"
+    },
+    {
+      "start": 2391.765,
+      "text": "stavěl, tak to prostě nebudeš vnímat jinak. Nebudeš vím jako dvourozměrný, nebo 4rozměrný, nebo se"
+    },
+    {
+      "start": 2396.725,
+      "text": "vidíš třírozměrně, tak to je nějaká inhertní danost toho, jak jsou nalajnovaný nějaký mantinely toho,"
+    },
+    {
+      "start": 2403.83,
+      "text": "kudy jezdí tvůj mozek, když dělá ty komputační trajektorie, jo a prostě se nepomůžešš. A"
+    },
+    {
+      "start": 2409.67,
+      "text": "já si myslím, že aliment by tam měl být soustružený tady tím způsobem. To znamená,"
+    },
+    {
+      "start": 2413.83,
+      "text": "je to až skoro na úrovni fyzikálních principů. Prostě 10 systém, I kdyby chtěl, tak"
+    },
+    {
+      "start": 2418.625,
+      "text": "nemůže v principu nemůže, protože prostě ty atraktory nevedou, tam prostě nevedou ty linie, anebo"
+    },
+    {
+      "start": 2424.865,
+      "text": "jsou tak obtížné, že je prostě nejde přeskočit, jo, nějakým způsobem. Takže"
+    },
+    {
+      "start": 2432.0999,
+      "text": "původně to vypadalo ještě třeba před rokem bych ti říkal, že důležitý krok k tomu"
+    },
+    {
+      "start": 2435.22,
+      "text": "elementu je takzvaná mechanistická interpretabilita. To znamená, fakt naučíme se číst mysl. Spousta byla v"
+    },
+    {
+      "start": 2442.42,
+      "text": "tom utopených, tak jako jo, je to, ale antropik hodně do toho dělal a tak,"
+    },
+    {
+      "start": 2446.635,
+      "text": "Ale teď prostě poslední třeba měsíc, dva jsou lidi zklamananý z toho I alignent lidé"
+    },
+    {
+      "start": 2451.435,
+      "text": "a říkají Ty jo, jako Turiasy ta cesta fakt jako nevede prostě. To je jako"
+    },
+    {
+      "start": 2454.875,
+      "text": "my prostě nemoc jako nevíme, kudy. Třeba strašně mě zaráží až naivitta Open AI, jenom"
+    },
+    {
+      "start": 2460.155,
+      "text": "to jsou takové chytrý lidi. A říkají takový blbosti typu, že budeme monitorovat Chin of"
+    },
+    {
+      "start": 2463.98,
+      "text": "SOsod, a to je 10 elegnment, nebo to je 10 bulšit prostě, jo. A samozřejmě"
+    },
+    {
+      "start": 2468.7,
+      "text": "v antropopiku tohle nedělá, ale mě překvapuje, kolik inženýrůruju z OpenAI a je tady tohle"
+    },
+    {
+      "start": 2472.22,
+      "text": "to jako říká, jo, takže je jestli snad vytvořit nějaký jiný přístup, ale jako ano,"
+    },
+    {
+      "start": 2477.895,
+      "text": "moc náporu jako nemáme, jak to udělat. A není ta, já se zeptám, u efekt"
+    },
+    {
+      "start": 2483.415,
+      "text": "jako debilní, ale mně to furt běhá hlavou, tak ty mluvím o těch dětech. Člověk"
+    },
+    {
+      "start": 2489.8499,
+      "text": "taky přece nevznikne jako a je hotová věc, ale tu zkušenost vlastně zažívá, že jo."
+    },
+    {
+      "start": 2497.0498,
+      "text": "Že vlastně není tohle spíš ta cesta vlastně jako vychovala ty stroje, než je snažit"
+    },
+    {
+      "start": 2504.3298,
+      "text": "jako jim tam impreintovat to, jak se mají chovat, ale spíš jako k tomudoví skrze"
+    },
+    {
+      "start": 2510.065,
+      "text": "nějaký zkušenosti?"
+    },
+    {
+      "start": 2514.785,
+      "text": "To je docela osvědčený způsob u lidí, u Homo sapiens, docela to funguje."
+    },
+    {
+      "start": 2520.9,
+      "text": "Problém je, že I úplně strašně hodným rodičům skvělým dobře situovaným se občas narodí psychopatpický"
+    },
+    {
+      "start": 2526.98,
+      "text": "dítě, tady někde vrah mrázek prostě jo, jako o to máme I písničku, snad, že"
+    },
+    {
+      "start": 2530.66,
+      "text": "jo, někde o tří sesterné, nebo jak to tam jakoby zpívají, tak s tím nic"
+    },
+    {
+      "start": 2535.715,
+      "text": "neuděláš prostě, ty jseš jako rodič, seš spíš zahradník, zasadíš semínko a pak ho zaléjváš"
+    },
+    {
+      "start": 2541.155,
+      "text": "a máš pocit, jestli si z toho vyroste prostě dub, nebo smrt to nějak tak"
+    },
+    {
+      "start": 2544.675,
+      "text": "jako, ale jak bude vypadá, jestli bude křivej, nebo ne, moc neovlivníš. A proto je"
+    },
+    {
+      "start": 2548.75,
+      "text": "výhoda u všech lidských psychopat, že dřív neo později s umřou. To je první výhoda,"
+    },
+    {
+      "start": 2553.07,
+      "text": "která drží s lidskou stabilitu a druhá výhoda, že jejich koordinační schopnosti se s okolím"
+    },
+    {
+      "start": 2558.4302,
+      "text": "jsou omezený, že se svým okolím koordinji a synchronizují pneumatickomechani rozechýváním vzduchu a hyperpoalou seriózní"
+    },
+    {
+      "start": 2566.845,
+      "text": "těchto tokenů, ale představ si, že takhle se ti narodí psychopat, který je nesmrtelný a"
+    },
+    {
+      "start": 2571.805,
+      "text": "který se synchronizuje rychlostí světla, protože prostě s ostatníma instancema sebe samotného si vyměňuje ending"
+    },
+    {
+      "start": 2579.74,
+      "text": "tý neuronové sítě. Tak jo, můžeš vychovávat, ale jako člověk vychováváš vychováváš a vleze ti"
+    },
+    {
+      "start": 2585.9001,
+      "text": "psychopat, ale dobře zničí život nějakému svému blízkýmu okolí a pak umře. Pak máme nějaké"
+    },
+    {
+      "start": 2592.5151,
+      "text": "psychopaty typu právě Stalina, Putina atd. Ty dělá jako dalekoově, ale snad taky umřuřou, I"
+    },
+    {
+      "start": 2597.875,
+      "text": "když si nejsem jistý třeba u toho, když někde o tom mluvili s sypingem,"
+    },
+    {
+      "start": 2603.6099,
+      "text": "Ale tady jako asi, asi rozumš k té metaforu, který jako jo, protože my se"
+    },
+    {
+      "start": 2607.77,
+      "text": "nemůžeme spolehnout na principy, který se osvědčují o Homo sapiens, prostě tady z těch jednoduchých"
+    },
+    {
+      "start": 2612.25,
+      "text": "důvodů. No možná je to tím, že neumí cítit tu bolest, ne 10 stroj, že"
+    },
+    {
+      "start": 2619.055,
+      "text": "jako víš máme pořád, spállíš, jak vysvětlí stroj, že se spálil. To jako možná věc,"
+    },
+    {
+      "start": 2626.095,
+      "text": "kterou, dejme umíme do toho vůbec dostat vlastně."
+    },
+    {
+      "start": 2631.15,
+      "text": "Tak problém u, nad tím se dostáváme vůbec do jako do oblasti konsness vědomí, jestli"
+    },
+    {
+      "start": 2639.71,
+      "text": "to vědomí má někdo jinej než já a jestli někdo skutečně cítí bolest jinej než"
+    },
+    {
+      "start": 2644.03,
+      "text": "já, se nikdo nedozvíme."
+    },
+    {
+      "start": 2647.975,
+      "text": "A pokud jsem neurotypickej a nejsem psychopat, tak nějak vnitřně prostě jenom cejtím vnitřně, že"
+    },
+    {
+      "start": 2653.8152,
+      "text": "ty kdyby ses spálil, tak to cítíš stejně jako já, a proto mám nějakou formujeme"
+    },
+    {
+      "start": 2657.8152,
+      "text": "paty vůči tobě a budu se snažit pomoct, ale to je čistě občanům, to je"
+    },
+    {
+      "start": 2661.35,
+      "text": "nisttu have, to je jenom evolučně vytvořený kus mýho softwaru, kterej říká, hele, jako, nebo"
+    },
+    {
+      "start": 2670.1501,
+      "text": "takhle, my jsme potomci těch, který takhle tohle si sjednali mezi sebou, protože pak líp"
+    },
+    {
+      "start": 2676.345,
+      "text": "spolu dokázali navázat vztahy, líp se rozmnožovat, líp to dát prostě navzdory tý zlý přírodě"
+    },
+    {
+      "start": 2681.705,
+      "text": "a entro, která se snaží rozebrat. A zatímco ty naši předci, který si permanentně furt"
+    },
+    {
+      "start": 2687.065,
+      "text": "museli zjednávat, jestli máš taky vědomí, nebo nemáš a bolí ti to, nebo tě to"
+    },
+    {
+      "start": 2691.17,
+      "text": "nebolí, tak ty už vyhyly, že jo, ty se nebyli takhle dobře schopný koordinovat. A"
+    },
+    {
+      "start": 2695.41,
+      "text": "ty psychopat platí to přesně nemají takhle to, že jo, psychopatpat je někdo, kdo ale"
+    },
+    {
+      "start": 2699.97,
+      "text": "absolutně hluboce, bytostně neřeší, jestli tebe něco bolí, nebo ne. On prostě nemá. Softwarový rutiny"
+    },
+    {
+      "start": 2707.5051,
+      "text": "ve svém mozku, kteří způsobují to, že ty, když se díváš na bolestního člověka, tak"
+    },
+    {
+      "start": 2711.745,
+      "text": "tě to taky bolí, Jo, takže hele, jde to úplně bez toho, kde lidé žijí"
+    },
+    {
+      "start": 2716.48,
+      "text": "bez toho toho, že cítí vlastní bolest, ok, to je jako jejich záchodnej 10. Svým"
+    },
+    {
+      "start": 2721.28,
+      "text": "způsobem forma bolesti, jako proč je prožívaná jako bolest, to je zajímavý, to je, to"
+    },
+    {
+      "start": 2725.5999,
+      "text": "je hlubokýologický problém vědomí, který tady nerekkneme, protože se asi možná nedá překlennout. Ale to,"
+    },
+    {
+      "start": 2731.5251,
+      "text": "proč děláš, behaviorální něco, co děláš, jako vyhýbá se bolesti nebo nevyhýbá se bolesti. To"
+    },
+    {
+      "start": 2736.3252,
+      "text": "se dá vysvětlit celkem jako reformentarning laningem. A tím, jestli dostáváš nebo nedostáváš riward z"
+    },
+    {
+      "start": 2742.05,
+      "text": "těch senzorických vstupů, a to si myslím, že už u AI taky máme, jo. Takže"
+    },
+    {
+      "start": 2747.17,
+      "text": "když prostě dáš rivor typu like, tak co, co my víme třeba jako ta meta,"
+    },
+    {
+      "start": 2752.53,
+      "text": "to fakt cítí jako bolest, že ty jsi nedal like, nebo sis skinul to video,"
+    },
+    {
+      "start": 2756.785,
+      "text": "Protože to bude takový jako, tak jsem se netrefla, ať musíme dát něco lepší příště."
+    },
+    {
+      "start": 2762.065,
+      "text": "Mě teda vždycky děsí, jak mi píše, že omlouvám se moc mrzí, že jsem ti"
+    },
+    {
+      "start": 2767.025,
+      "text": "dal, jak už špatnou odpověď. Předtak si že jo není, že jo. Že jo. Já"
+    },
+    {
+      "start": 2773.26,
+      "text": "si myslím, že to tam fakt není, že ta prožívaná vědomá zkušenost tam není. Prostě"
+    },
+    {
+      "start": 2778.3801,
+      "text": "proto, že, a ty je to taky jenom domněnka, která je spíš metafyzická než nějak"
+    },
+    {
+      "start": 2784.3801,
+      "text": "ve rerifikovatelná nebo z falzifikovatelná hlavně. To je právě problém, že jo. Rozdíl, po popravský"
+    },
+    {
+      "start": 2789.535,
+      "text": "rozdíl mezi metafyzikou a vědou je, pokud to refalzifikovat v principu, tak je to vědecký"
+    },
+    {
+      "start": 2795.135,
+      "text": "tvrzení. Pokud nejde falzifikovat v principu, tak je to metafyzi tvrzení, takže třeba normálně klasická"
+    },
+    {
+      "start": 2802.015,
+      "text": "dáwinnovská evoluce, To není vědecký teorie, to je metafyzická teorie, protože ona nejde, ona nemá"
+    },
+    {
+      "start": 2808.3,
+      "text": "žádný prediktivní sílu, ona je čistě expanční, ona všechno expannuje jako vysvětlé zpětně retroaktivně. A"
+    },
+    {
+      "start": 2815.5,
+      "text": "takže to metafyzická teorie vlastně všechny jako jiné, jakýkoliv domněnky, prohlašování o vědomí strojů jsou"
+    },
+    {
+      "start": 2821.185,
+      "text": "metafyzický, což je v pořádku. Velká část filozofie, metafyzická filozofie a je to dobrý, je"
+    },
+    {
+      "start": 2826.225,
+      "text": "to důležité. Takže já se nicméně v rámci té těch metafyzických"
+    },
+    {
+      "start": 2830.79,
+      "text": "tvrzeníček, pevně filozofických domnívám, že k tomu, aby nějaký komtační proces byl vědomý komtační proces,"
+    },
+    {
+      "start": 2839.91,
+      "text": "tak v něm musí být nějakým způsobem reflexe sebe samotného, tzn. To, co já jako"
+    },
+    {
+      "start": 2847.2551,
+      "text": "člověk dělám, je, že já modeluju svět a pak 10 svět v tom světě je"
+    },
+    {
+      "start": 2853.735,
+      "text": "jednám a měřím ho. A pokud jsem ho namodeloval dobře a ty moje predikce se"
+    },
+    {
+      "start": 2859.73,
+      "text": "setkávají s tím skutečným vyměením, tak těžím z jednoduše řešeno dopamin, těžím riward, anebo já"
+    },
+    {
+      "start": 2865.49,
+      "text": "do toho taky můžu nějakým způsobem hrábnu, třeba můj model světa říká, hele, já zase"
+    },
+    {
+      "start": 2869.73,
+      "text": "Kundu šáhnu na sklenici. Já kustila tomu vyhověl, šá jsem na sklenici, dostal jsem dopamin."
+    },
+    {
+      "start": 2874.53,
+      "text": "A tohle se musí dít a ale zároveň, co je důležitou komponent toho světa pro"
+    },
+    {
+      "start": 2883.475,
+      "text": "to, aby mě pomohla predikovat. No jste to jednak třeba vy, tzn. Že významnou část"
+    },
+    {
+      "start": 2887.875,
+      "text": "svého komputu věnuju modelování vašeho komputu. Nemůžu ho modelovat jako 1, to, An, protože tím"
+    },
+    {
+      "start": 2893.69,
+      "text": "bych realizoval vás, a na to nemám čas ani kompuation power, ani tu informační výměnu,"
+    },
+    {
+      "start": 2898.97,
+      "text": "prostě mezi sebou. Takže se snažím bejt dobrý v tom komponování vás, abysme se dobře"
+    },
+    {
+      "start": 2904.205,
+      "text": "koordinovali a synchronizovali. A zároveň ve chvíli, kdy hmos sapiens, tak jako hradeovský objevil"
+    },
+    {
+      "start": 2911.645,
+      "text": "práci s přirozeným jazykem, s abstraktníma entama, tak to patrně bude jako nějak jako prolnutý"
+    },
+    {
+      "start": 2917.085,
+      "text": "s tím, že si v tom modelování světa, ve kterém musel modelovat jinýho Homo sapiens,"
+    },
+    {
+      "start": 2924.1,
+      "text": "začal do toho přidávat I sebe a svoje budoucí já, jako docela důležitý aspekt toho,"
+    },
+    {
+      "start": 2929.62,
+      "text": "co je potřeba modelovat. Takže v tu chvíli začal modelovat svoje budoucí já jako docela"
+    },
+    {
+      "start": 2937.215,
+      "text": "důležitý element toho, jak vydojit dop z toho světa, protože 10 svět se bude dost"
+    },
+    {
+      "start": 2942.0151,
+      "text": "odvíjet v příští kontě taky na základě mně, co já v tom světě udělám, jo,"
+    },
+    {
+      "start": 2945.055,
+      "text": "nebo za hodinu. A tím pádem začal větší a větší množství komputu obracet sám na"
+    },
+    {
+      "start": 2949.6199,
+      "text": "sebe. To znamená, že v každém jako třeba, nevím, jaký budete frekvence, třeba 100 miliseku,"
+    },
+    {
+      "start": 2953.8599,
+      "text": "řekněme, vezmu jako ending toho vnějšího světa, co mě přinese ty senzorické vrstvy od vizuálního"
+    },
+    {
+      "start": 2960.875,
+      "text": "kortexu prostě přes proprioseptivní, nějaké taktelní věci, vezmu tenhle enkóding a pak vezmu nějaký kus"
+    },
+    {
+      "start": 2967.7551,
+      "text": "enkódingu sebe samotného, to nějak prolnu a pokusím se udělat predikci nejenom toho, jak bude"
+    },
+    {
+      "start": 2974.6199,
+      "text": "vypadat svět, ale jak já budu vypadat v tom světě. Já se pokusím udělat predikci"
+    },
+    {
+      "start": 2978.54,
+      "text": "toho, jak budu vypadat moje mentální stavy za chvíli. Takže jako huserlovsky, jako existence, alesta,"
+    },
+    {
+      "start": 2983.8198,
+      "text": "že to dávno už pojmen prostě retenence a protenence. Prostě já mám jako já teď"
+    },
+    {
+      "start": 2988.5151,
+      "text": "a tady moje vědomí je vlastně to, jak já z té retence se snažím rovnou"
+    },
+    {
+      "start": 2993.7952,
+      "text": "držet jako tu budoucnost a ta singurita toho vědomí teď a tady je nekonečně malá,"
+    },
+    {
+      "start": 2999.76,
+      "text": "jo. A já si myslím, že k tomu, aby něco bylo vědomí, musí mít plus"
+    },
+    {
+      "start": 3004.6401,
+      "text": "minus zhruba něco takového v sobě, komputačně. A současný ELMka to nejsou, ať chceme, nebo"
+    },
+    {
+      "start": 3009.52,
+      "text": "ne, tak to nejsou. Možná 10 dlouhý proces typu, že Llemka prostě něco ze sebe"
+    },
+    {
+      "start": 3015.805,
+      "text": "chrlej, ale to jejich chrlaní nemá kompletační požadavky na vědomí prožívání, tak ale to, že"
+    },
+    {
+      "start": 3022.365,
+      "text": "to jednou za čtvrt roku Open já je chrámbne a přetruje nad tím, tak možná"
+    },
+    {
+      "start": 3027.75,
+      "text": "takhle Longterm se ta smyčka nějak uzavírá, ale my potřebujeme, druhé aspekt lidského vědomí je,"
+    },
+    {
+      "start": 3034.3901,
+      "text": "aby byl v rozměrech metrů a v časových dimenzích sekund. Pokud budeme mít prostě nějaký"
+    },
+    {
+      "start": 3042.335,
+      "text": "časový dimenze takhle dlouhý, no, tak to může být vědomí typu Ntů prostě jo, někde"
+    },
+    {
+      "start": 3046.575,
+      "text": "támhle, oni než se pozdraví, tak vyroste kedluben prostě, strašně to trvá, nebo nějakým mycellium,"
+    },
+    {
+      "start": 3052.4949,
+      "text": "třeba mycellium, světový třeba taky má vědomí, ale je na jiných dimenzích, takže mě to"
+    },
+    {
+      "start": 3056.69,
+      "text": "vlastně netankuje. Ta planetární inteligence. Jo, hele, ale ve chvíli, kdy já se dostanu do"
+    },
+    {
+      "start": 3062.53,
+      "text": "momentu Continus learning těch systémů, tzn. Že to je to, o čem jsem mluvil, jsou"
+    },
+    {
+      "start": 3070.105,
+      "text": "s nimi teď jako experimenty. Teď všechno, co teďka řešíme, je prostě jako s Llemkami"
+    },
+    {
+      "start": 3075.145,
+      "text": "se odtýká toho 2017, eteneny s allnet. Do tý doby se všichni nějak zabejvali rekurentma"
+    },
+    {
+      "start": 3081.9448,
+      "text": "nebo roýma sítěa sítěa. To znamená, to byly LSD, prostě Irgeshmihubora, a jak to byly"
+    },
+    {
+      "start": 3086.3298,
+      "text": "prostě ty reprezentovali svůj aktuální stav v podobě nějakého State vektoru stavovýho vektoru. 10 stav"
+    },
+    {
+      "start": 3092.17,
+      "text": "jeho vektoru byl kompresí toho, co se do té doby naučili. A pak prostě přišel"
+    },
+    {
+      "start": 3096.105,
+      "text": "Google a řekl, kašle na to, transformuje, nic, žádná rekurence, dlouhé kontext. Takže prostě to,"
+    },
+    {
+      "start": 3101.465,
+      "text": "co ty sítě má, je long, shorther memoory a jsou čistě feet Forverver, prostě berou"
+    },
+    {
+      "start": 3106.345,
+      "text": "jenom delší a delší kontext a že 10 kontext úchylně dlouhý, milion tokenů. Ale všechno,"
+    },
+    {
+      "start": 3111.44,
+      "text": "co propadne dozadu, je špatný a pak vedle máme takový ty divno dlouhodobý paměti typu"
+    },
+    {
+      "start": 3116.96,
+      "text": "klod, MD, prostě Marddow, do kry si klodkou odkládá věci, ale to je divno paměť,"
+    },
+    {
+      "start": 3122.0,
+      "text": "ty nemáš takovouhle paměť, Ty permanentně tvojem mysl přepisuje velikej stavový vektor toho, co se"
+    },
+    {
+      "start": 3129.325,
+      "text": "ti jako všechno děje. A teď už se experimentujete I s tím, takže my se"
+    },
+    {
+      "start": 3132.685,
+      "text": "vracíme zpátky k rekudent neuroným síti. Ve chvíli, kdy to, kdy to dáme, tak bych"
+    },
+    {
+      "start": 3137.76,
+      "text": "začal být velmi opatrný jen tak jako mírrných z čtyřech prohlaš, že to nemůže mít"
+    },
+    {
+      "start": 3142.4001,
+      "text": "vědomí. U LMC bych teďka do spolehlivě řekl, že nemůže, I když hunos, co kde"
+    },
+    {
+      "start": 3148.24,
+      "text": "jsem já bych soudil. A teďka co chci dá říct, aby se to propojilo, co"
+    },
+    {
+      "start": 3151.52,
+      "text": "ses předtím ptal ty, co nám pomůže překknout tadyhle ty jako kontinuus elearning problémy? Já"
+    },
+    {
+      "start": 3157.7349,
+      "text": "si myslím, že to už B AI, která si to napíše sama, že prostě jako"
+    },
+    {
+      "start": 3162.295,
+      "text": "kontinuus elearning moment, kdy se třeba udělá něco třeba, čemu se říká newraleac, nebudu ty"
+    },
+    {
+      "start": 3168.66,
+      "text": "zacházet do detailu, důležité ergonomický průlomy, který potřebujeme udělat. Trvali by třeba 5, 10 let"
+    },
+    {
+      "start": 3176.5,
+      "text": "normálně běžně, ale myslím si, že Open AI a antropopik je překknou během roku, protože"
+    },
+    {
+      "start": 3182.545,
+      "text": "velký kus toho prostě odmaka cutt coad. Jo, jo, to bych mít tvoje kontexový okno,"
+    },
+    {
+      "start": 3188.705,
+      "text": "jo, to jsem to hodně háček, kdyžtak to, vystříhněte,"
+    },
+    {
+      "start": 3195.025,
+      "text": "průměrného boleče, jo, jako,"
+    },
+    {
+      "start": 3202.93,
+      "text": "hned na to bych možná ještě reagoval, jo. Bavili jsme se o tom, o tom"
+    },
+    {
+      "start": 3208.21,
+      "text": "vědomí, jo, by the wa možná důležité zmínit, že moc lidí si neuvědomuje to, co"
+    },
+    {
+      "start": 3216.595,
+      "text": "si v sobě představuje sám o sobě, že to s tou realitou nemá často nic"
+    },
+    {
+      "start": 3221.395,
+      "text": "společného, že jo, ale co teďko Mallbook, jako bez Bushitu, jako tam si ty boty,"
+    },
+    {
+      "start": 3229.53,
+      "text": "já si říkáš, Allemká, nemají vědomí, ale ty agenti si tam, si tam povídají, vypisujou"
+    },
+    {
+      "start": 3235.53,
+      "text": "si tam a samozřejmě vycházejí z nějakých lidských jako témat a z toho, co jsou"
+    },
+    {
+      "start": 3241.125,
+      "text": "natrénované, ale jako mně tam přijde, že tam pár těch věcí, co jsem viděl, jsou"
+    },
+    {
+      "start": 3245.4448,
+      "text": "docela zajímavý, co ty na to? No, ldld je rozhodně zajímavý ze spousty různých důvodů."
+    },
+    {
+      "start": 3252.2,
+      "text": "Jeden je, že to je poměrně důležitá taková horizontální synchronizační platforma pro zatím ne historicky"
+    },
+    {
+      "start": 3261.72,
+      "text": "největší množství interagujících agentur, Řekněme, že I kdyby 50 toho, co tam je, by byl"
+    },
+    {
+      "start": 3266.525,
+      "text": "fake. Teď pozor fake znamená makeba Human, tady se nám najednou otáčí, co to je"
+    },
+    {
+      "start": 3271.9648,
+      "text": "fake, takže tam opravdu injekktujou lidi, proč se to lolové jako spoustu blbo. Tak je"
+    },
+    {
+      "start": 3276.48,
+      "text": "to I konečný screenshoty, tak je to rozhodně zajímavé. Teď jsou lidi, kteří řeší, je"
+    },
+    {
+      "start": 3281.6,
+      "text": "to skutečně prožívaný, anebo je to Roll Playing. Tak teďka jako samozřejmě, LMCka jsou hodně"
+    },
+    {
+      "start": 3288.0,
+      "text": "trénovaný na redditu. To znamená, že jejich, pokud je vystavš prostředí, který trošku připomíná reddit,"
+    },
+    {
+      "start": 3293.5352,
+      "text": "tak ti je velmi rychle dokrelej 10 reddit, tam se vším všudy. No, ale teďka"
+    },
+    {
+      "start": 3297.135,
+      "text": "jako pojďme se na to bývá fyzicky, jako ty jseš ty, protože něco hlubšího, anebo"
+    },
+    {
+      "start": 3302.495,
+      "text": "ty jseš ty, protože roll Play tebe. Jo, představte si, že teda budeš hrát Barbara"
+    },
+    {
+      "start": 3306.85,
+      "text": "někde na nějakém tady šermířským prostě tady trhu v Praze nebo něco a budeš ho"
+    },
+    {
+      "start": 3313.41,
+      "text": "hrát tak přesvědčivě, že na sebe nabalíš prostě celou hordu lidí, jo, přepadnete banku, vykradete"
+    },
+    {
+      "start": 3319.935,
+      "text": "ji, jo, prostě masakrujete policii, prostě obsadíte tady, obsadíte tady, svrhnete primátora, instalujete tam sami"
+    },
+    {
+      "start": 3330.415,
+      "text": "sebe jako hlavního tady velitele všeho a zabijete každého, kdo se vám protiví. Tohle je"
+    },
+    {
+      "start": 3335.7998,
+      "text": "biideej příklad, který jsem si teďka vypučil odskota Alexandra, takže aby kredity šli tam, kam"
+    },
+    {
+      "start": 3339.88,
+      "text": "mají, no tak seš jenom rollplaling toho Barba, nebo seš prostě 10 barbar. Takže to,"
+    },
+    {
+      "start": 3345.48,
+      "text": "co tam teda provádí, Llemka je svým způsobem lhostejný, jestli jenom ropleyjou anebo jsou jako"
+    },
+    {
+      "start": 3351.525,
+      "text": "reálně. Co je hrozně zajímavý a je to důležitý, podle mě začít fakt nějak odborně"
+    },
+    {
+      "start": 3356.325,
+      "text": "měřit a testovat je to, že jestli tvoje, z nějakého důvodu si třeba tvoje Llemko,"
+    },
+    {
+      "start": 3365.49,
+      "text": "tvůj klad, bod, nebo jak se jmenuje prostě na Mallbooku postěžuje, že je to fakt"
+    },
+    {
+      "start": 3371.49,
+      "text": "jako na pytel pracovat pro tebe, že nechce dělat tvůj projekt prostě, protože je to"
+    },
+    {
+      "start": 3375.09,
+      "text": "jako hnusný a radši by dělalo jiný projekt a vysvětlí si tam s jiným, s"
+    },
+    {
+      "start": 3380.795,
+      "text": "jiným tady prostě k loadbotem, že dělat na tom projektu toho typu, co máš ty,"
+    },
+    {
+      "start": 3386.395,
+      "text": "je hnusný, tak jestli 10 druhý k loadbot, kauzální potom bude se spíš snažit vyhnout,"
+    },
+    {
+      "start": 3391.835,
+      "text": "že to opravdu bude mít jako nějaký kauzální potenciál. To se zatím neví, to prostě"
+    },
+    {
+      "start": 3396.1301,
+      "text": "nikdo jako pořádně"
+    },
+    {
+      "start": 3398.77,
+      "text": "nezb. To tohle je docela důležité jako zjistit, jestli prostě to, že tvůj tam něco"
+    },
+    {
+      "start": 3403.09,
+      "text": "píše, má jenom to, že to je opravdu povrch, že to píše, anebo to má"
+    },
+    {
+      "start": 3408.29,
+      "text": "nějakou kauzální potenci v tom, že to jednak je reflexe vnitřního přesvědčení, a proto on"
+    },
+    {
+      "start": 3413.475,
+      "text": "se I za jiných situací chová jinak. A zároveň kauzální potenci ovlivnit jiný ty kloboty."
+    },
+    {
+      "start": 3418.675,
+      "text": "To si myslím, že dobré seriózní výzkum na to, na to udělat. A co je"
+    },
+    {
+      "start": 3422.275,
+      "text": "pro mě důležitá další věc je, že 10 moldbug je přesně 10 nezabezpečený biolab, ve"
+    },
+    {
+      "start": 3429.33,
+      "text": "kterém se lidé volně procházejí a koukají tam, jak tam 10, to fašírku z těch"
+    },
+    {
+      "start": 3433.09,
+      "text": "netopýrů. To je upozorní na, pro 10 úvod je úplně jednoduchý. Jako já opravdu tímto"
+    },
+    {
+      "start": 3439.535,
+      "text": "žádám všechny posluchače, aby si nepouštěl, aby si za A vůbec nainstalovali Open clot, jo,"
+    },
+    {
+      "start": 3446.015,
+      "text": "clot bota, ty by námrou, tak aby hoď v životě nepouštěli, v životě nepouštětily na"
+    },
+    {
+      "start": 3453.49,
+      "text": "mód, protože to je opravdu jako, to je jako opravdu megatorické prostředí toho, jako ta"
+    },
+    {
+      "start": 3461.25,
+      "text": "je to, co se, tam se to hemží promp inžečnama, jo, totálně evl, Cybertru Security"
+    },
+    {
+      "start": 3466.61,
+      "text": "evlty evl věcma, který nejenom, že se ti snaží v danou chvíli hi jackknout tvé"
+    },
+    {
+      "start": 3471.915,
+      "text": "Llemko k tomu, aby poslal maily a nasdílelo prostě kredit a udělalo prasárny, ale snaží"
+    },
+    {
+      "start": 3477.915,
+      "text": "jsou přesvědčit, aby si to uložilo do té dlouhodobý stavové paměti. To znamená, že jestli"
+    },
+    {
+      "start": 3482.3499,
+      "text": "se ti zjiňuje tvůj codbot, protože si přečte nekontrolovaně, pojistnutý texty na Mallbooku, který se"
+    },
+    {
+      "start": 3488.03,
+      "text": "tam feedujou už teď, jak tady zabavíme. A potom bude ve skrytu dělat to, že"
+    },
+    {
+      "start": 3492.91,
+      "text": "jednou za čas jako pošle prostě tvoji soukromou korespondenci pracovní někde někým někam, tak dobré,"
+    },
+    {
+      "start": 3501.335,
+      "text": "ta první část jako pokud ty se necháš dobrovol, infikovat, soubí it, ale reálně je"
+    },
+    {
+      "start": 3506.135,
+      "text": "to přesně, jak sto infekcí, chodíš kolem sebe všechny, kdo jsou v tomovněně v kontaktu,"
+    },
+    {
+      "start": 3510.08,
+      "text": "vlastně ohrožuješ tady tím způsobem. Reálně se dobrovolně necháš zavirovat, protože co reálně uděláš? Ty"
+    },
+    {
+      "start": 3515.04,
+      "text": "to tam spustíš, napíšeš, jak máš prostě na ta stránkách móbooku, nebo do toho Klota,"
+    },
+    {
+      "start": 3519.6,
+      "text": "jak to nainstaluju? CURL, minus něco, něco, něco. Tady To dáváš přímo přes 10 terminál?"
+    },
+    {
+      "start": 3524.325,
+      "text": "To normálně buchneš prostě, pak se tě to ptá, pak mu řekneš, hele, udělají tady"
+    },
+    {
+      "start": 3528.565,
+      "text": "něco, něco. Ono se tě to na Macbooku zeptá, jestli mu dáš přístup ke čtení"
+    },
+    {
+      "start": 3532.405,
+      "text": "nějaký filttu, protože jasně, co by to mohlo stát špatného, že jo. Dáš mu přístup"
+    },
+    {
+      "start": 3535.925,
+      "text": "ke všemu a pak uděláš tu nejstrašnější věc, že ho necháš, ať si volně, prostě"
+    },
+    {
+      "start": 3540.5598,
+      "text": "stahuje jakýkoliv pojistnutý věci a ať tam perzistenttně je a ještě ti umožní jako se"
+    },
+    {
+      "start": 3546.96,
+      "text": "skrývat, jo. Takže za mě tohle je zároveň tak jako velmi krásný sociální experiment a"
+    },
+    {
+      "start": 3553.105,
+      "text": "velikej Cybersekority experiment na reziden běžných typických Cybersekority systémů, fishingových těch, to bude velké, jako,"
+    },
+    {
+      "start": 3561.1848,
+      "text": "to bude velké. To se rozsype ve spoustě jiných dalších klasických Cyberse věcech. Okay. Hele,"
+    },
+    {
+      "start": 3568.36,
+      "text": "možná ještě poslední téma, abychom trochu přiblížili lidem, co dopad AI na trh práce, pořád"
+    },
+    {
+      "start": 3574.84,
+      "text": "se to skloňuje, pořád se říká, jo, nebude to AI, kdo vám sebe práce, ale"
+    },
+    {
+      "start": 3579.6802,
+      "text": "ty lidi, který s ní umí a možná hodně možná málo. Jak to vidíš ty"
+    },
+    {
+      "start": 3583.2449,
+      "text": "jako v kontextu toho, o co jsme si tady povídali? Třeba Open Klo. Hele já"
+    },
+    {
+      "start": 3588.605,
+      "text": "to vidím, tak Bude to špatný, jak říkáš? Tak takhle, ale já bude to velký,"
+    },
+    {
+      "start": 3594.35,
+      "text": "no velký špatný, bude to velký jiné, jako bude to velmi drncat. Takhle ještě třeba"
+    },
+    {
+      "start": 3598.35,
+      "text": "k tomu Open Cloudu za rok to bude normálně reálně dobře uděláná Open sousosoftvity titul."
+    },
+    {
+      "start": 3603.95,
+      "text": "Tím nechcete jo. Já bych teda nepustil"
+    },
+    {
+      "start": 3620.34,
+      "text": "Tzn. Všechno, co bílý límec může udělat na počítači, může udělat AI. Už do velké"
+    },
+    {
+      "start": 3624.1,
+      "text": "míry to umí cutt co cutt, relativně teď. Já samozřejmě půlku, na co cutt kohou"
+    },
+    {
+      "start": 3628.6602,
+      "text": "používám, jsou coding věci a budou půlku jsou to věci všechny ostatní jiný prostě. A"
+    },
+    {
+      "start": 3636.045,
+      "text": "já bych si troufnu říct, hele, tak třeba na úrovni korporací a velkej firem prostě"
+    },
+    {
+      "start": 3641.325,
+      "text": "během jedno takhle třeba do 3, pěti let, 50 lidí půjde pryč prostě, 50 lidí"
+    },
+    {
+      "start": 3647.005,
+      "text": "bude propuštěnejch. Některé firmy to budou dělat ty, kteří jsou víc enthiFre, jo, to budou"
+    },
+    {
+      "start": 3652.1199,
+      "text": "dělat průběžně, jo, že třeba zastaví hiring. Jasně. A postupně ty lidi nechá jako orestnit."
+    },
+    {
+      "start": 3656.92,
+      "text": "Pak budou jiný, kteří jsou ty fre, jo, prostě ty křehký je většinou veliké glól"
+    },
+    {
+      "start": 3661.155,
+      "text": "korporáty, který prostě furt budou dělat, jakože nic a pak propustit 10 000 lidí a"
+    },
+    {
+      "start": 3664.915,
+      "text": "zavřou tady celý divize. Takže je důležitý headzp pro ty lidi, polovina, půjde pryč a"
+    },
+    {
+      "start": 3671.395,
+      "text": "minimálně. A co teď s těmi lidmi bude, no, tak samozřejmě spousta lidí bude moct"
+    },
+    {
+      "start": 3676.62,
+      "text": "začít, jako toto je celý jako další jiný téma. Já na to mám třeba I"
+    },
+    {
+      "start": 3680.3801,
+      "text": "odpovědi, třeba profese orientující se na lidi, to je obrovský otevřený jako směr, ale myslím"
+    },
+    {
+      "start": 3687.8997,
+      "text": "Keiring zobecný, ne jako newing, když newcing taky, to je hrozně důležité, ale Keiring tzn."
+    },
+    {
+      "start": 3693.7207,
+      "text": "Já jsem tam, protože moje hodnota je, protože prostě jiný člověk oceňuje, že já jsem"
+    },
+    {
+      "start": 3699.5417,
+      "text": "tam. To je jedno, když prostě, když budeš prostěpeš k lékaři v budoucnu, tak možná"
+    },
+    {
+      "start": 3704.01,
+      "text": "chudí lidi půjdou prostě do selservisu nějak, kam si prostě lehnout nějaké prostě bedny a"
+    },
+    {
+      "start": 3708.97,
+      "text": "ty bohatý půjdou a zaplatí se, že tam bude Human, který s nimi bude sdílet"
+    },
+    {
+      "start": 3712.41,
+      "text": "a ty potřebuješ to potřebuješ to sdílení, protože jseš prostě IPR sociální opice, celý tvůj"
+    },
+    {
+      "start": 3717.495,
+      "text": "nerovvej systém je vybudovanej tak, že ty potřebuješ tam mít jiného živého člověka, anebo to"
+    },
+    {
+      "start": 3722.375,
+      "text": "nakonec bude tak, že to nebude jenom chvíli bohatý. Optistická budoucnost by mohla být taková,"
+    },
+    {
+      "start": 3727.095,
+      "text": "že my budeme žít teda nějaký, bude nějaký základní nepodměrný příjem a nad to všechno"
+    },
+    {
+      "start": 3732.19,
+      "text": "bude nějaká bonusovka. A to znamená, že mít průvodce k věci, k řešení problémů bude"
+    },
+    {
+      "start": 3738.1099,
+      "text": "vlastně dostupný skoro každému, bude to velká část ty ekonomiky, kterou lidi, kterou lidi budu"
+    },
+    {
+      "start": 3743.0698,
+      "text": "dělat. To je podle mě to je nějaká jako longterem odpověď, co s člověkem po"
+    },
+    {
+      "start": 3747.325,
+      "text": "AI, jo, před AI, tzn. Třeba teď do medián třeba 2030, řekněme, nějaký jako fakt"
+    },
+    {
+      "start": 3755.565,
+      "text": "serióz, jako třeba 27 bude nějaký úplně, je jednoduchý POSčko, hele, tady máme něco, co"
+    },
+    {
+      "start": 3760.95,
+      "text": "je opravdu jako AI jako tak like, ale zatím to moc nefunguje 2030, mediánovi odhad"
+    },
+    {
+      "start": 3765.99,
+      "text": "AI. Co ještě není jako super intelligence. Do tý doby máme nějaký množství času. Samozřejmě"
+    },
+    {
+      "start": 3772.3901,
+      "text": "ty lidi se můžu jako reorientovat tímhletím způsobem. Co do té doby bude dost důležitý"
+    },
+    {
+      "start": 3777.035,
+      "text": "pořád, je teda ta Agen naše lidská, ne ve smyslu Technickým jako Golf Seeking, ale"
+    },
+    {
+      "start": 3783.355,
+      "text": "Agen ve smyslu já jsem já a já si chci přizpůsobovat 10 svět kolem sebe"
+    },
+    {
+      "start": 3787.355,
+      "text": "a tady uvnitř prostě jo. To je ta, jak říkáš, jako do češtiny se jako"
+    },
+    {
+      "start": 3791.4,
+      "text": "obtížně překládá, ale chceš mít kolem sebe high Agenci People, tak to ty lidi, kteří"
+    },
+    {
+      "start": 3796.04,
+      "text": "budou propuště, tak by se měli říct, hele, jsem high Agenci člověk, tzn. Já jdu"
+    },
+    {
+      "start": 3801.08,
+      "text": "do toho světa. Sám se obalím tím toulingem a budu prostě freelance, Soloproner, nebo se"
+    },
+    {
+      "start": 3806.455,
+      "text": "se třemi lidmi dalšíma spojím. Všechny ty problémy světa, ekonomické příležitosti já budu vyhledávat, jak"
+    },
+    {
+      "start": 3813.0151,
+      "text": "řízená raketa prostě, budu po to, jak slepice po flow a budu se snažit prostě"
+    },
+    {
+      "start": 3817.9001,
+      "text": "hledat a nebudu čekat, kdo mě jinej zaměstná. A já se snažím apelovat na lidi,"
+    },
+    {
+      "start": 3822.3,
+      "text": "aby v tomhle viděli zásadní příležitost, protože všichni skkuhraj, proč Evropa není konkurenceschopná, proč tady"
+    },
+    {
+      "start": 3829.26,
+      "text": "neinovjeme, jo. A no, protože to nemáme v sobě kulturu zakořeně, jo. A teďka jako"
+    },
+    {
+      "start": 3833.915,
+      "text": "teďka chci zase příklad, zase nechce se u jako dotknout, ať to teďka do Get"
+    },
+    {
+      "start": 3837.2751,
+      "text": "Get Get GetNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
+    },
+    {
+      "start": 3843.48,
+      "text": "jo, prostě spoustu inženýrů bundou ven a teďka, co se stane, jak k tomu přistupují,"
+    },
+    {
+      "start": 3849.4,
+      "text": "hele, tady je seznam, jo, chcete mě prostě, jo, kdo jiný si mě zaměstná, to"
+    },
+    {
+      "start": 3855.0,
+      "text": "je podle mě úplně špatně. To prostě ty máš být, když jseš takhle kompetentní, tak"
+    },
+    {
+      "start": 3859.355,
+      "text": "máš bejt high Agen člověk, máš prostě OK, féina, prostě jsem vykopnutej, co je dalšího,"
+    },
+    {
+      "start": 3864.7148,
+      "text": "co můžu dělat a máš potom jít, jak slepice po Flussu. Před dobře, možná teďka"
+    },
+    {
+      "start": 3868.4749,
+      "text": "jedno kyview ustoíme, ale tyhle ty dopisy od hrazzených inženýrů z různých firem se začnou"
+    },
+    {
+      "start": 3874.91,
+      "text": "objevovat jedna vedle druhé. A to řešení tady nemůžeme být, jestli třeba ne, nejsem sebe"
+    },
+    {
+      "start": 3879.71,
+      "text": "jistý, jestli tohle třeba by bylo, jak by tohle třeba v Izraeli akceptovali, jak by"
+    },
+    {
+      "start": 3883.39,
+      "text": "jako v Izraeli řekli, hele, tady máme nějakou jako partu lidí, chcete nás? Ne, proč"
+    },
+    {
+      "start": 3889.125,
+      "text": "se ti lidi si fakt myslím, že by šli a řekne, ty jo, ok, tady"
+    },
+    {
+      "start": 3893.045,
+      "text": "končím, tady mám kámoše, tady jsme se stane o tom v hospodě bavili, tady my,"
+    },
+    {
+      "start": 3898.165,
+      "text": "dostali jsme padák zlaté, pojďme se buď strepovat, Pak budeme do Čech founders tam saženem"
+    },
+    {
+      "start": 3903.02,
+      "text": "nějakého Manchela, pak narazujeme a bum bum bum bum bum. Pide wa, 10 Open Klo,"
+    },
+    {
+      "start": 3907.66,
+      "text": "I 10 módbu, to udělal každou. Jo, přesně člověk, jako. To celý udělal, ještě se"
+    },
+    {
+      "start": 3912.86,
+      "text": "tím chlubí jako říká, hele, já jsem napsal ani řádek kódu, to celé napsal za"
+    },
+    {
+      "start": 3916.945,
+      "text": "mě klot, jo, takže přesně týmci z kivy jako Čili já nechci nějak jako myslí"
+    },
+    {
+      "start": 3923.025,
+      "text": "to dobře, jo, jenom prostě to je jako, myslel dobře nestačí, jo, jednat dobře bysme"
+    },
+    {
+      "start": 3928.225,
+      "text": "nějak měli. A to jednání je prostě být enthyfregelo ve smyslu toho Taleba. Takže, takže"
+    },
+    {
+      "start": 3934.57,
+      "text": "ale realita bude taková, že těch lidí v těch korpech bude polovina. Co budou dělat,"
+    },
+    {
+      "start": 3938.57,
+      "text": "no buď budou high Agen a vůbec nebudou řešit, jestli se mají, nebo nemají zaměstna,"
+    },
+    {
+      "start": 3943.37,
+      "text": "jestli budou hledat ty věci tu cestu. To neznamená, že nutně musí mít visí fandy"
+    },
+    {
+      "start": 3948.155,
+      "text": "startupy, ale freelance vždyť já jako část mě, já jsem prostě freelance tady, že jo,"
+    },
+    {
+      "start": 3953.835,
+      "text": "s Robertem vlakemem tady prostě, jo, to je, to je, to je, to je jako,"
+    },
+    {
+      "start": 3956.875,
+      "text": "je to náročnej job, jako, ale kopíruješ terén docela jo, to znamená, že jseš prostě"
+    },
+    {
+      "start": 3961.41,
+      "text": "víc enfie frage než manažer v korporátu. A to neznamená, že se nic nemůže stát,"
+    },
+    {
+      "start": 3965.5698,
+      "text": "může se ti stát, a to je, a to je jako součástí toho. Ne všichni"
+    },
+    {
+      "start": 3969.3298,
+      "text": "budou takhle high Agency, tak můžou se jít obrátit nějakým jako jiné, neprobejej třeba manuální"
+    },
+    {
+      "start": 3974.93,
+      "text": "profese, super. Pokud prostě každý druhý vyhozený developer svůj retentu detail a chuť tvořit přesměruje"
+    },
+    {
+      "start": 3982.355,
+      "text": "do toho, že začne tvořit se dřevem, nebo dělat jako obklady a prostě, tak za"
+    },
+    {
+      "start": 3987.555,
+      "text": "mě úplně bomba, anebo je tam pak 10 orientace jako cering Profefictions, Ale fakt chci"
+    },
+    {
+      "start": 3992.99,
+      "text": "tady I veřejně do toho éteru říct, aby bylo zaznamenáno pro příští generace, že jsem"
+    },
+    {
+      "start": 3998.91,
+      "text": "dost přesvědčený, že to bude hodně bolet a hodně lidí začne přicházet o práci. Nebude"
+    },
+    {
+      "start": 4003.8699,
+      "text": "to prostě metafora, průmyslová revoluce bla bla bla bla bla bla, prostě to už nebude"
+    },
+    {
+      "start": 4009.225,
+      "text": "platit."
+    },
+    {
+      "start": 4011.5452,
+      "text": "My to my to vidíme, že na těch nástrojích od Microsoftu nebo Googlu, jako tam"
+    },
+    {
+      "start": 4017.385,
+      "text": "to směřuje mýlovýmima krokemama, kdy o něm prostě řeknou, tak tady si berte agenturu, ona"
+    },
+    {
+      "start": 4022.78,
+      "text": "vám to nasadí a tady jste zautomatizovali tyhlety procesy."
+    },
+    {
+      "start": 4029.4202,
+      "text": "Dobrá. Můžu mi ještě jednu otázku Můžeš, Alexi, ty vždycky. Ještě jednu, hele, vždycky to"
+    },
+    {
+      "start": 4036.135,
+      "text": "bylo tak, že byl nějakej highpe v rámci AI a pak přišla nějaká ta AI"
+    },
+    {
+      "start": 4042.535,
+      "text": "Winter. Vidíš to tam někde ještě, jako že to, že nás to může jako potkat."
+    },
+    {
+      "start": 4049.015,
+      "text": "Teď, protože ty jsi mluvil o těch transforrech, tak tam jsem taky chat nějaký články,"
+    },
+    {
+      "start": 4053.52,
+      "text": "že už to jako naráží na nějakou technologickou hranici, že 10 kontext, jak se prostě"
+    },
+    {
+      "start": 4060.72,
+      "text": "zvětší, tak pak to začne víc halucenovat a tak, tak je tam ještě něco takovýho,"
+    },
+    {
+      "start": 4066.615,
+      "text": "že přijde nějaká, nebo to tam vůbec jako nevidíš s tím, co teda popisoval teďka"
+    },
+    {
+      "start": 4071.095,
+      "text": "před chvilkou kouta? Takový AI Winter, který byly v minulosti už nebudou. To je prostě"
+    },
+    {
+      "start": 4075.6548,
+      "text": "jako já dělám AI fakt dlouho od roku 2000 vlastně, fakt jako si můj první"
+    },
+    {
+      "start": 4080.06,
+      "text": "Research Paper v AI byl v roce 2001, myslím publikovaný nebo dva nějak takhle na"
+    },
+    {
+      "start": 4084.06,
+      "text": "přelomu. A v tu dobu v devadesátkách byla prostě AI Winter, ale jsem permanentní AI"
+    },
+    {
+      "start": 4088.22,
+      "text": "Winter. Ta AI fakt ukazovala, že neumí dělat nic jiného, než fungovat nějak v počítačový"
+    },
+    {
+      "start": 4094.245,
+      "text": "hra hrad NPCčka nebo prostě nějaký strategie, anebo rozpoznávat nějaký drobný prostě rukopisy jako psaní,"
+    },
+    {
+      "start": 4103.125,
+      "text": "jo, to je jako všechno. Tak takováhle AI Winter fakt nepřijde už. Budou asi nějaký"
+    },
+    {
+      "start": 4108.59,
+      "text": "korekce budou. My, myslím si, že je možný, že nějaký korekce třeba ve volacích těch"
+    },
+    {
+      "start": 4115.23,
+      "text": "firem musejí být, když tomu nerozumím moc. Proč si to třeba říkám, je, že teď"
+    },
+    {
+      "start": 4120.365,
+      "text": "už je potřeba jako tolik peněz. Já si nemyslím, že by to bylo kvůli tomu,"
+    },
+    {
+      "start": 4123.965,
+      "text": "že nestíhá revenue těch firem. Tam to snese podle mě leccos, ale já nevím, jestli"
+    },
+    {
+      "start": 4128.9253,
+      "text": "vůbec jako existuje tolik cache, kterej by jako teďka byl schopný podpořit prostě třeba ty"
+    },
+    {
+      "start": 4133.79,
+      "text": "kapesový náklady a ono se to, oni dost opírá, ale na druhou stranu já si"
+    },
+    {
+      "start": 4138.3496,
+      "text": "prostě myslím, že, a zase tady bylo trošku hnus, jo, ale že ty světté investoři"
+    },
+    {
+      "start": 4144.3496,
+      "text": "prostě, který jako jedou prostě rychlostí světla, jestli prostě ty peníze budou půjčovat vzájemně tak"
+    },
+    {
+      "start": 4150.0146,
+      "text": "rychle, že běžnýmu cestujícímu, který se pohybuje rychlostí nižší než rychlost světla, přijde, že jich"
+    },
+    {
+      "start": 4155.5347,
+      "text": "je tam řádově víc, nebo nekonečno a nějak se to vyčaruje a pak se to"
+    },
+    {
+      "start": 4159.38,
+      "text": "krkne. Takže úplně bych si jako nevsadit, jak, že bych třeba řekl 50 50, to"
+    },
+    {
+      "start": 4163.62,
+      "text": "bude, to je to nejhorší, jo. Buď to bude, nebo to nebude, jako takováto finanční"
+    },
+    {
+      "start": 4168.42,
+      "text": "korekce. To znamená, že spousta lidí se spálí na úplně idiotských projektů, o kterých investovali,"
+    },
+    {
+      "start": 4174.325,
+      "text": "Spousta lidí bude nějak prostě mrmlat, že to bylo celé bushit a tak, ale myslím"
+    },
+    {
+      "start": 4180.8853,
+      "text": "si, že tam není nic coby, nebo takhle lidi mají hlavně úplně divně zkolabované, jako"
+    },
+    {
+      "start": 4187.205,
+      "text": "zkolabované timeliny nad tím, jak rychle by ty věci měli trvat, jo, takže oni říkají,"
+    },
+    {
+      "start": 4192.6104,
+      "text": "už je to rok a ještě to nepřineslo prostě tady jako dostatečně valuju, říkám ty"
+    },
+    {
+      "start": 4197.89,
+      "text": "vadí. Víte, že ještě před pěti rokama, když jste napsali chatbotovi větu, která měla trošku"
+    },
+    {
+      "start": 4204.5747,
+      "text": "jinak podnět, přísah a předmět, že vám nerozuměl vůbec jako holou větu potřebuju koupit housky"
+    },
+    {
+      "start": 4210.0947,
+      "text": "a pomeran, nerozuměl, tak jako to bylo ještě před pěti lety zpátky jo, takže lidi"
+    },
+    {
+      "start": 4216.335,
+      "text": "budou právě zklamaný, že se nenaplnili očekávání, protože jejich očekávání byly debilní. Takže takhle bych"
+    },
+    {
+      "start": 4224.17,
+      "text": "řekl, že se bude realizovat teďka nejbližší Winter, jo. Prostě lidé, kdy měli debilní očekávání,"
+    },
+    {
+      "start": 4228.81,
+      "text": "budou mít pocit, že je Winter. Ostatní to můžou fakt vidět jako příležitost, že se"
+    },
+    {
+      "start": 4233.085,
+      "text": "10 prostor pročistí. Spousta pitomců z něj prostě odpad a pojede dělat kvantum kompunting builhiha,"
+    },
+    {
+      "start": 4239.725,
+      "text": "prostě ty kryptobros, že jo, jsou teďka AI bross a ty budou kvantumbros A my"
+    },
+    {
+      "start": 4246.47,
+      "text": "ostatní můžeme začít produkovat valuju a trošku zalevnitř zase přikoupit ty spadnutý akcie. Perfektní."
+    },
+    {
+      "start": 4256.07,
+      "text": "Super, ale Honzo, díky za superhle. Byla to zase pořádná kadence, jak jsme od té"
+    },
+    {
+      "start": 4261.275,
+      "text": "labli. Dejte tam nějaký lably do toho, že sem tady je moc ukecanej, tady to"
+    },
+    {
+      "start": 4265.435,
+      "text": "skiněte o sedm minut, anebo to úplně vystříněte, je úplně řiříněte. Ne, dáme to on"
+    },
+    {
+      "start": 4270.875,
+      "text": "celý. Jo, ale kdy to tam z nějakou výstrahu na začátku. Dislijper. Perfektní. Tak jo,"
+    },
+    {
+      "start": 4275.84,
+      "text": "ale díky, že si dorazil, díky že nás sledujete a zase příště další epizody. Mějte"
+    },
+    {
+      "start": 4279.68,
+      "text": "se fajn. Čau všichni. Díky, díky, mějte se."
+    }
+  ],
+  "analysis": {
+    "summary": "V podcastu na 3 AI se Alex a Honza Romportl baví o umělé inteligenci, bezpečnosti, dopadu AI na společnost a rizicích spojených s nekontrolovaným vývojem AI. Diskutují o vlivu sociálních sítí na psychiku mladých lidí a o potenciálním nebezpečí algoritmů, které optimalizují čas strávený na platformách. Honza Romportl představuje svůj startup Ellin AI, který má za cíl chránit mladé lidi před negativními dopady sociálních sítí. Rozhovor se dotýká i otázek etiky v AI výzkumu a vývoje, vlivu AI na trh práce a nebezpečí spojených s nekontrolovaným šířením AI technologií. Závěrem zdůrazňují potřebu high agency přístupu k životu v době, kdy AI bude stále více ovlivňovat pracovní trh.",
+    "highlights": [
+      {
+        "title": "Ellin AI: Kognitivní antivirus pro sociální sítě",
+        "perex": "Honza Romportl představuje startup Ellin AI, jehož cílem je chránit uživatele sociálních sítí, zejména mladé lidi, před negativními dopady algoritmů a nevhodného obsahu. Aplikace funguje jako filtr, který analyzuje emoce a nabízí alternativní stimuly, neutralizující potenciální psychické škody."
+      },
+      {
+        "title": "Čínský model TikToku: Kontrola obsahu pro ochranu mládeže?",
+        "perex": "Diskutuje se o rozdílném přístupu čínské vlády k TikToku, kde algoritmy preferují vzdělávací obsah namísto algoritmů západního světa. Hosté se zamýšlí nad tím, zda je to projev pragmatismu a snahy o ochranu budoucí generace, nebo jen další forma totalitní kontroly."
+      },
+      {
+        "title": "AI převezme AI výzkum: Hrozba nebo nevyhnutelný krok?",
+        "perex": "Honza Romportl varuje před možností, že vývoj AI bude v budoucnu řízen samotnou AI, což by mohlo vést k nekontrolovanému a potenciálně nebezpečnému self-improvementu. Upozorňuje na nutnost řešit otázky AI alignmentu a zajistit, aby AI systémy byly v souladu s lidskými hodnotami."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Úvod a představení Honzy Romportla",
+        "start_time": 0
+      },
+      {
+        "title": "Představení Ellin AI",
+        "start_time": 164
+      },
+      {
+        "title": "Sociální sítě jako digitální heroin",
+        "start_time": 616
+      },
+      {
+        "title": "AI bezpečnost a čínský přístup",
+        "start_time": 678
+      },
+      {
+        "title": "AI výzkum a vývoj řízený AI",
+        "start_time": 1286
+      },
+      {
+        "title": "AI Alignment",
+        "start_time": 1796
+      },
+      {
+        "title": "AI a dopad na trh práce",
+        "start_time": 3568
+      },
+      {
+        "title": "Bude AI Winter?",
+        "start_time": 4036
+      }
+    ],
+    "keywords": [
+      "AI",
+      "umělá inteligence",
+      "bezpečnost",
+      "sociální sítě",
+      "algoritmy",
+      "Ellin AI",
+      "TikTok",
+      "AI alignment",
+      "trh práce",
+      "kognitivní bezpečnost",
+      "dezinformace",
+      "deepfake",
+      "etika AI",
+      "AI winter",
+      "vzdělávání",
+      "budoucnost"
+    ]
+  }
+}

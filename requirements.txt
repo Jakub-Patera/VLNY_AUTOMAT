@@ -14,5 +14,10 @@ opencv-python-headless
 ffmpeg-python
 python-jose[cryptography]
 passlib[bcrypt]
+<<<<<<< HEAD
 gspread>=6.0.0
 google-auth>=2.0.0
+=======
+google-auth-oauthlib
+google-api-python-client
+>>>>>>> origin/main
