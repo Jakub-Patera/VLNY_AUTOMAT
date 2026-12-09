@@ -22,3 +22,7 @@ automation.bak.db
 # Project Data
 uploads/
 static/generated/
+
+# Secrets (Google OAuth) - never commit real credentials/tokens
+data/credentials.json
+data/token.json
